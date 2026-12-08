@@ -4,7 +4,12 @@ GRIDEH-SD is a research software project for investigating reversible data hidin
 
 ## Project status
 
-The Windows CUDA development environment and the read-only dataset integrity audit are implemented. The audit decoded 19,226 PNG files and found eight exact duplicate groups shared by the historical training and validation folders. Dataset cleaning, new splits, modeling, RDH, and the application remain planned. See the [Day 1 report](docs/day_01_report.md) for aggregate results and open prerequisites.
+Day 1 is complete. The Windows CUDA environment, read-only audit, logical cleaning, and
+reproducible group-aware splits are implemented. Of 19,226 valid PNGs, 17,897 were eligible
+after cleaning. The private manifests assign 14,318 images to training, 1,790 to validation,
+and 1,789 to testing. Patient-level independence remains unverified. Modeling, RDH, and the
+application remain planned. See the [Day 1 report](docs/day_01_report.md) for verified
+results and limitations.
 
 No research results or performance claims are available at this stage.
 

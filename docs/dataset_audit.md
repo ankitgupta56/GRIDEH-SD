@@ -10,8 +10,8 @@ format, mode, PNG header bit depth and the presence of decoder metadata.
   grayscale or RGB images with a transparency key are expanded to RGBA for hashing.
   Storage modes otherwise remain distinct, so some visually identical images may hash
   differently. A matching pixel hash can span distinct file encodings.
-- Perceptual hashes are local diagnostics. No similarity threshold, near-duplicate
-  candidate search, or grouping has been applied.
+- The audit records perceptual hashes for the separate
+  [cleaning and split pipeline](dataset_preparation.md).
 - The first folder below a historical partition, or the first folder under the raw
   root, supplies the provisional class label. Folder names are not patient identifiers.
 
@@ -20,7 +20,7 @@ aggregate diagnostics under `artifacts/results/`. Keep the outputs local. The ex
 list includes unsupported file types as well as invalid images.
 
 The local text files were empty. Source, citation, license, research-use permission,
-official benchmark rules, and patient identifiers remain unverified. The presence of
-decoder metadata does not establish identity or provenance. The audit did not screen
-images for burned-in identifying annotations. Use authorization and an appropriate
-privacy review are prerequisites for research use. Never redistribute this dataset.
+official benchmark rules, and patient identifiers were not independently verified. The
+project owner later attested to permission and review of existing split conditions.
+The subsequent offline OCR screen and its limitations are described in the
+[governance policy](data_governance.md). Never redistribute this dataset.
