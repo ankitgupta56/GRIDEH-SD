@@ -1,0 +1,5 @@
+seed: 42
+dataset:
+  raw_dir: "data/raw/New folder (6)"
+compute:
+  device: cuda

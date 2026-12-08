@@ -1,0 +1,70 @@
+# GRIDEH-SD
+
+GRIDEH-SD is a research software project for investigating reversible data hiding (RDH) in medical images using multi-branch convolutional neural networks and class-aware spatial-domain embedding.
+
+## Project status
+
+The repository is in its initial scaffolding phase. The directory structure and project boundaries are established, but no dataset pipeline, model, RDH algorithm, API, user interface, experiment, or deployment has been implemented. Every capability described below is **planned**, not completed or validated.
+
+No research results or performance claims are available at this stage.
+
+## Planned objectives
+
+- Audit and clean medical MRI datasets, detect duplicates, and reduce leakage risk.
+- Produce reproducible 80:10:10 train, validation, and test splits, using patient-level separation where reliable identifiers permit it.
+- Explore and preprocess image data for reproducible experiments.
+- Train and independently evaluate a dual-branch CNN for pixel prediction.
+- Investigate prediction error expansion (PEE), adaptive thresholds, and class-aware spatial-domain embedding.
+- Support reversible text payloads, generated synthetic medical reports, user-entered text, and lossless image payloads when measured capacity permits.
+- Recover cover-image pixels and embedded payloads exactly, subject to future implementation and validation.
+- Evaluate MSE, PSNR, SSIM, embedding capacity, bits per pixel, execution time, and recovery accuracy without fabricating results.
+- Provide a FastAPI backend, a React/TypeScript research dashboard, automated tests, documentation, containers, and public deployment.
+
+## Proposed architecture
+
+```text
+configs/                 Experiment and application configuration
+data/                    Local raw, interim, processed, and split data (ignored)
+notebooks/               Exploratory research notebooks
+src/grideh/              Installable Python research package
+  data/                  Dataset ingestion, auditing, and split logic
+  preprocessing/         Image preprocessing transforms
+  features/              Feature construction
+  models/                Planned model definitions
+  training/              Planned training and tuning workflows
+  evaluation/            Independent evaluation workflows
+  rdh/                   Planned reversible data-hiding algorithms
+  payloads/              Planned payload encoding and decoding
+  metrics/               Research metrics
+  utils/                 Shared utilities
+scripts/                 Reproducible command-line entry points
+experiments/             Experiment definitions and metadata
+artifacts/               Generated checkpoints, logs, figures, and results (ignored)
+backend/                 Planned FastAPI application
+frontend/                Planned React and TypeScript application
+tests/                   Unit, integration, and regression tests
+docs/                    Research and engineering documentation
+deployment/              Planned container and deployment definitions
+.github/workflows/        Planned CI workflows
+```
+
+The `src` layout keeps importable research code separate from notebooks, scripts, tests, and generated outputs. Data and generated artifacts are separated by lifecycle so they can be governed and reproduced without being committed to source control.
+
+## Data and safety policy
+
+Use the existing local dataset at `data/raw/New folder (6)/` as the sole dataset input. Treat the raw images as read-only and write derived files outside `data/raw/`. Verify counts, class distributions, image dimensions, and data quality during the dedicated dataset audit. Create the reproducible 80:10:10 split only after duplicate detection and leakage checks.
+
+Keep raw data and generated medical images out of the public repository. Store generated medical images under the ignored `artifacts/results/` directory.
+
+Datasets, medical images, model weights, generated artifacts, credentials, and environment files are excluded from version control by default. Only data that is properly authorized and appropriately de-identified should ever be used. Secret images must not be silently resized or compressed with lossy methods.
+
+## Development roadmap
+
+Develop all components independently in this workspace. The previous project at `D:\grideh` is out of scope for access, inspection, and reuse. Train the planned CNN from randomly initialized weights and produce every research metric and experimental result through fresh execution.
+
+Work proceeds as separately approved tasks. Likely next phases include project metadata and reproducibility conventions, dataset governance and auditing, preprocessing, model research, RDH implementation, evaluation, application development, testing, and deployment. These phases remain planned.
+
+## Licensing
+
+No open-source license has been assigned. Licensing must be reviewed before public distribution or reuse terms are stated.
+
