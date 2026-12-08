@@ -4,7 +4,7 @@ GRIDEH-SD is a research software project for investigating reversible data hidin
 
 ## Project status
 
-The repository is in its initial scaffolding phase. The directory structure and project boundaries are established, but no dataset pipeline, model, RDH algorithm, API, user interface, experiment, or deployment has been implemented. Every capability described below is **planned**, not completed or validated.
+The Windows CUDA development environment and the read-only dataset integrity audit are implemented. The audit decoded 19,226 PNG files and found eight exact duplicate groups shared by the historical training and validation folders. Dataset cleaning, new splits, modeling, RDH, and the application remain planned. See the [Day 1 report](docs/day_01_report.md) for aggregate results and open prerequisites.
 
 No research results or performance claims are available at this stage.
 
