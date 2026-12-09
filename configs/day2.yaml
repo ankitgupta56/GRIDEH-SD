@@ -1,0 +1,18 @@
+seed: 42
+eda:
+  split: train
+  expensive_images_per_class: 120
+training:
+  patch: 48
+  batch: 64
+  width: 12
+  budget: 3072
+  validation: 1790
+  primary_epochs: 20
+  learning_rate: 0.001
+  baseline_epochs: 20
+  context_ablation_epochs: 8
+  pilot_training_patches: 256
+  pilot_validation_patches: 256
+  tuning_epochs: 3
+  tuning_learning_rates: [0.0005, 0.001, 0.002]

@@ -18,6 +18,7 @@ machine-readable list of core figure IDs and sample counts is in the ignored
 | `rdh_threshold_safe_bpp`, `rdh_threshold_risk`, `rdh_threshold_near` | 14,318 | Threshold curves separate near-zero concentration from safe candidate yield. | Gross candidate rates omit metadata and recovery overhead. |
 | `pca_variance`, `correlation_pearson`, `correlation_spearman` | 14,318 | These plots expose redundancy and changes between linear and rank associations. | Standardized features and selected descriptors define the result. |
 | `cluster_inertia`, `cluster_silhouette`, `cluster_davies_bouldin`, `cluster_stability_ari`, `cluster_pca` | 14,318, with 1,500 for silhouette | k=3 has the highest eligible sampled silhouette and its smallest cluster contains 14.7% of the images. | The fixed feature set and similarity structure shape the result. |
+| `cluster_occupancy`, `cluster_class_mix`, `cluster_rdh`, `cluster_centers` | 14,318 | The highest-contrast cluster has no Glioma-label images and the lowest mean provisional safe BPP. | Clustering and labels can share acquisition confounds. |
 
 Individual examples stay under `artifacts/figures/private_examples/` and may
 contain original image content. They are excluded from the public repository.

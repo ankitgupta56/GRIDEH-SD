@@ -73,10 +73,37 @@ def main():
     frame = pd.read_csv(results / "features.csv")
     summary = compare(frame)
     (results / "group_statistics.json").write_text(json.dumps(summary, indent=2))
+    sizes = frame.groupby("group").size()
+    quality = {
+        "singletons": int((sizes == 1).sum()),
+        "multi_groups": int((sizes > 1).sum()),
+        "max_group_size": int(sizes.max()),
+        "constant": int((frame["std"] == 0).sum()),
+        "near_constant_std_lt_1": int((frame["std"] < 1).sum()),
+        "near_empty_foreground_lt_01": int((frame["foreground"] < 0.01).sum()),
+        "mean_lt_10": int((frame["mean"] < 10).sum()),
+        "mean_gt_245": int((frame["mean"] > 245).sum()),
+        "saturated_gt_01": int((frame["saturated"] > 0.01).sum()),
+        "black_background_zero_gt_half": int((frame["zero"] > 0.5).sum()),
+        "class_imbalance": float(
+            frame.label.value_counts().max() / frame.label.value_counts().min()
+        ),
+        "safe_bpp_t3": {
+            name: float(frame[f"{name}_safe_bpp_3"].mean())
+            for name in ("mean", "median", "directional")
+        },
+        "unsafe_target_t3": {
+            name: float(frame[f"{name}_risk_3"].mean())
+            for name in ("mean", "median", "directional")
+        },
+    }
+    (results / "quality_summary.json").write_text(json.dumps(quality, indent=2))
 
     def save(fig, name):
         fig.tight_layout()
         fig.savefig(figures / f"{name}.png", dpi=220)
+        if name in {"pca_variance", "rdh_threshold_safe_bpp"}:
+            fig.savefig(figures / f"{name}.svg")
         plt.close(fig)
 
     data = frame[list(FEATURES)]
@@ -113,6 +140,53 @@ def main():
         ax.set(title=f"Training {key}", xlabel="Absolute prediction error threshold", ylabel=label)
         ax.legend()
         save(fig, f"rdh_threshold_{key}")
+    clustering = Path("artifacts/results/day2/clustering/summary.json")
+    if clustering.is_file():
+        info = json.loads(clustering.read_text())
+        indices = sorted(info["counts"])
+        fig, ax = plt.subplots()
+        ax.bar(indices, [info["counts"][key] for key in indices])
+        ax.set(title="Training cluster occupancy", xlabel="Cluster", ylabel="Images")
+        save(fig, "cluster_occupancy")
+        fig, ax = plt.subplots()
+        bottom = np.zeros(len(indices))
+        colors = ("#0072B2", "#D55E00", "#009E73")
+        for label, color in zip(sorted(frame.label.unique()), colors, strict=True):
+            values = [info["classes"][key][label] for key in indices]
+            ax.bar(indices, values, bottom=bottom, label=label, color=color)
+            bottom += values
+        ax.set(title="Training class mix by cluster", xlabel="Cluster", ylabel="Images")
+        ax.legend()
+        save(fig, "cluster_class_mix")
+        fig, axes = plt.subplots(1, 2, figsize=(9, 4))
+        for ax, field, label in zip(
+            axes,
+            ("mean_mae", "mean_safe_bpp_3"),
+            ("Classical MAE", "Gross safe BPP at t=3"),
+            strict=True,
+        ):
+            ax.bar(indices, [info["cluster_means"][key][field] for key in indices])
+            ax.set(xlabel="Cluster", ylabel=label)
+        fig.suptitle("Training cluster prediction and capacity diagnostics")
+        save(fig, "cluster_rdh")
+        features = info["features"]
+        centers = pd.DataFrame.from_dict(info["cluster_means"], orient="index").loc[
+            indices, features
+        ]
+        centers = (centers - frame[features].mean()) / frame[features].std(ddof=0)
+        fig, ax = plt.subplots(figsize=(9, 4))
+        image = ax.imshow(centers, aspect="auto", cmap="coolwarm")
+        ax.set(
+            xticks=range(len(features)),
+            xticklabels=features,
+            yticks=range(len(indices)),
+            yticklabels=indices,
+            ylabel="Cluster",
+            title="Standardized training cluster profiles",
+        )
+        ax.tick_params(axis="x", labelrotation=35)
+        fig.colorbar(image, ax=ax, label="Standard deviations from training mean")
+        save(fig, "cluster_centers")
     print(f"Group-level comparisons used {summary['groups']} single-label similarity groups")
 
 

@@ -73,3 +73,11 @@ Work proceeds as separately approved tasks. Likely next phases include project m
 
 No open-source license has been assigned. Licensing must be reviewed before public distribution or reuse terms are stated.
 
+## Day 2 research
+
+The training-only EDA analyzed 14,318 images with a group-aware texture and frequency
+sample of 360. On 1.89 million fixed validation targets, the fresh dual-branch
+model reached integer MAE 0.937, the local-only CNN 0.917, and the classical
+reference median 0.988. See the [Day 2 report](docs/day_02_report.md) and
+[EDA report](docs/eda_report.md). These validation experiments did not open
+test images or perform reversible embedding.
