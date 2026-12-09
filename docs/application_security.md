@@ -21,3 +21,9 @@ No raw dataset images, fitted assets, private outputs, browser traces or
 credentials are published. The external report adapter is opt-in and
 receives only enumerated fictional scenario fields. Checksums are
 integrity checks and do not provide authentication or encryption.
+
+The historical gallery resolves only allowlisted identifiers, checks resolved
+path containment and SHA-256, and withholds local-only items from demo listings
+and direct requests. Medical panels and the older HTML gallery are withheld
+from both profiles. Figure metadata and downloads use the API; artifact
+directories are never mounted directly.

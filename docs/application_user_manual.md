@@ -18,3 +18,9 @@ on unless testing the explicit ablation, and check capacity before embedding.
   capacity. Hover over a block to inspect the reference-only features.
 
 Artifact links expire. Download a result before closing or restarting the app.
+
+In the [figure gallery](historical_gallery.md), filter historical figures by
+day or category and search by title or identifier. Use the figure viewer for
+fullscreen, previous and next navigation, and PNG downloads. The interactive
+tab offers PNG and CSV exports. [Gemini setup](gemini_setup.md) covers the
+optional provider configuration for local use.

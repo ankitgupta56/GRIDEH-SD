@@ -31,9 +31,10 @@ research dashboards register 79 aggregate views, with 2 overview, 23
 dataset, 16 training, 22 evaluation, 12 comparison and 4 Day 3 views.
 Operational previews and region maps are in addition to that count.
 
-The [testing report](day5_testing_report.md) records 47 Python, 3 frontend
-and 8 Chromium tests. The [figure index](day_05_figure_index.md) maps 27
-screenshots. Verification JSON, test reports and audits are under
+The [testing report](day5_testing_report.md) records 56 Python, 3 frontend
+and 11 Chromium tests in the completion pass. The
+[figure index](day_05_figure_index.md) maps the original 27 screenshots and
+19 completion captures. Verification JSON, test reports and audits are under
 `artifacts/results/day5/`. Native medical images, fitted model assets
 and private research files stay outside the publication.
 
@@ -41,8 +42,12 @@ Use the [local setup](local_setup.md) instructions. The local frontend
 runs at `http://127.0.0.1:5173` and its API specification at
 `http://127.0.0.1:8000/docs`. The demo uses ports 4173 and 8001.
 
-The gallery redraws approved aggregates and exports chart PNG and CSV
-files. Historical raster figures remain outside the gallery. Live Gemini and
-additional browser engines were outside the test run. The local build and
-validation provide the starting point for the documented
-[deployment prerequisites](day6_deployment_readiness.md).
+The [historical gallery](historical_gallery.md) serves 216 allowlisted PNGs
+and 12 procedural region panels through the API. The 79 interactive figures
+remain available, with chart PNG and CSV exports. Private medical examples
+remain outside the application gallery.
+
+See the [completion acceptance record](day5_final_acceptance.md),
+[bundle measurements](frontend_performance.md), and
+[deployment prerequisites](day6_deployment_readiness.md). Completion evidence
+is stored under `artifacts/results/day5/completion/`.

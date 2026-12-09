@@ -15,3 +15,7 @@ Aggregate curves are exposed as Recharts views with data tables and PNG
 and CSV exports. The collection excludes patient-level rows and original private
 figure crops. The build script extracts specific permitted aggregate
 columns and never writes group identifiers or source paths to public JSON.
+
+The [historical figure catalog](historical_gallery.md) is tracked separately
+from the 79 interactive views. Its 216 historical PNGs, 12 live procedural
+panels, and browser screenshots are not added to the interactive count.

@@ -30,3 +30,21 @@ Python reports an upstream TestClient deprecation warning.
 Browser execution covered Chromium. Live Gemini requires a separately
 configured key and explicit consent. The offline provider and demo
 provider restriction were exercised.
+
+## Final completion pass
+
+| Check | Result |
+|---|---|
+| Python | 56 passed, 0 failed, 0 skipped |
+| Frontend unit | 3 passed, 0 failed, 0 skipped |
+| Chromium | 11 passed, 0 failed, 0 skipped, 28.2 seconds |
+| Ruff lint and format, pip check | Passed |
+| TypeScript, ESLint and production build | Passed |
+| Full-size gallery API | 228 verified local PNG responses and 201 verified demo PNG responses, including 12 procedural panels in each profile |
+| Predictor sweep | All six predictors recovered synthetic text and cover exactly |
+
+New tests cover profile restrictions, checksum enforcement, containment,
+missing files, thumbnails, figure navigation, fullscreen, downloads,
+computational region terminology, mock provider failures and chart exports.
+The final machine-readable reports are under
+`artifacts/results/day5/completion/`.

@@ -17,3 +17,12 @@ Chromium captured 27 application screenshots. They are local files under
 
 The application inputs are synthetic. Research dashboard captures use
 reviewed aggregates from Days 2–4.
+
+## Completion captures
+
+The 19 new captures are under `artifacts/figures/day5/completion/`. They
+cover historical EDA and training, Day 3 RDH, Day 4 image quality, gallery
+filters, fullscreen and download, file errors, chart exports, the region
+legend and procedural recovery, responsive layouts, themes, offline report
+review and extraction, and exact Unicode recovery. The new manifest is
+`artifacts/results/day5/completion/screenshot-manifest.json`.

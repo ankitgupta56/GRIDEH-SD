@@ -35,4 +35,17 @@
 | 24 Outputs | Verified 27 browser screenshots and machine-readable reports in local artifact directories. |
 | 25 Documentation | Twelve Day 5 documents and this progress file recorded. |
 | 26 Publication | Three reviewed commits pushed and matched against the 178-file GitHub tree. Follow-up chart PNG export passed all eight Chromium workflows. |
-| 27 Acceptance | Core workflows and publication verified. Historical raster gallery thumbnails and live Gemini verification remain open. |
+| 27 Initial acceptance | Core workflows and publication verified. The historical raster and live provider gaps moved to the completion pass below. |
+
+## Final completion pass
+
+- Preflight matched local and remote `f15a64f` and passed 47 Python,
+  three frontend and eight Chromium tests.
+- Historical gallery added 216 reviewed cache-on-disk raster entries and 12
+  procedural computational region panels. The demo excludes 27 local-only
+  entries. Medical panels remain withheld.
+- Dashboard, studio, gallery, and interactive chart code now load on demand.
+  The build no longer preloads the chart library from the initial HTML.
+- Provider failures and consent are verified with mocks. A live request
+  requires an ignored configuration and explicit authorization.
+- Current closure is recorded in [final acceptance](day5_final_acceptance.md).

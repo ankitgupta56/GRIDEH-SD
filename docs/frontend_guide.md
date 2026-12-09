@@ -7,9 +7,11 @@ aggregates and Plotly renders an optional bounded stego surface.
 
 The sidebar collapses on desktop and opens as an overlay on mobile. Theme
 preferences stay in the browser. Charts include accessible data tables,
-hover values, fullscreen controls and aggregate CSV export. The gallery
-filters re-rendered Day 2–4 aggregate figures by day, category and search.
-Historical raster figure directories are not published as a static mount.
+hover values, fullscreen controls and PNG and aggregate CSV export. The
+[gallery](historical_gallery.md) also offers a paginated historical view with
+lazy thumbnails and a full-size viewer. Dashboard, studio and gallery routes
+load on demand. Historical browsing defers chart code until the interactive
+tab is selected.
 
 On Windows use npm.cmd for frontend commands. npm ci follows the checked-in
 lock. npm run build runs TypeScript and creates the production dist directory.

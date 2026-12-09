@@ -12,7 +12,8 @@ Local interactive specification: http://127.0.0.1:8000/docs.
 | POST | /extract | Recover a typed or legacy binary payload and the cover |
 | GET | /artifacts/{token} | Download an expiring session-owned item |
 | GET | /research/{section} | Allowlisted research aggregate data |
-| GET | /research/figure/{figure_id} | Explicit figure allowlist; no artifact directory mount |
+| GET | /research/figures | Historical metadata filtered by active profile |
+| GET | /research/figure/{figure_id} | Allowlisted PNG, thumbnail or attachment |
 
 Multipart embed and capacity kinds are text, image and report. Use sample or
 cover for the cover source, text, secret or approval_id for the payload, and

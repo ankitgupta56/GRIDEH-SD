@@ -14,3 +14,8 @@ policy before enabling external generation.
 The in-memory session store is process-local. Multiple workers require
 a revised session architecture or deliberately sticky single-worker
 routing. A frontend build alone cannot run the Python inference service.
+
+Historical figure PNGs remain local assets. A deployment inventory would
+require a separate publication review and authorization. The deployment
+build should exclude research-only screenshot assets and disable external
+generation in the synthetic profile.

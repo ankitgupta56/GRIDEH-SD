@@ -2,8 +2,8 @@ import { defineConfig } from '@playwright/test'
 
 export default defineConfig({
   testDir: './e2e',
-  outputDir: '../artifacts/results/day5/browser-output',
-  reporter: [['list'], ['json', { outputFile: '../artifacts/results/day5/browser-report.json' }]],
+  outputDir: '../artifacts/results/day5/completion/browser-output',
+  reporter: [['list'], ['json', { outputFile: '../artifacts/results/day5/completion/browser-report.json' }]],
   workers: 1,
   timeout: 60000,
   use: {
