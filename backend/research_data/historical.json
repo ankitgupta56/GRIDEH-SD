@@ -1,0 +1,4079 @@
+[
+  {
+    "id": "eda-class_composition",
+    "path": "eda/class_composition.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Class Composition",
+    "description": "Class composition",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "e4dfd8693454ed83af4fc0f3ce329c5384d203cb4d94bfebc4d55465a72836ae"
+  },
+  {
+    "id": "eda-cluster_centers",
+    "path": "eda/cluster_centers.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Cluster Centers",
+    "description": "Cluster centers",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "82d0dc6736dec44aa009302907c65882fae7518533e4c2dd8e16535eb530e4f5"
+  },
+  {
+    "id": "eda-cluster_class_mix",
+    "path": "eda/cluster_class_mix.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Cluster Class Mix",
+    "description": "Cluster class mix",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "2a43de889dcb7d8ae07f5f24e22532aa9b9be513be4ec0f98d7fa2c965a0edaa"
+  },
+  {
+    "id": "eda-cluster_davies_bouldin",
+    "path": "eda/cluster_davies_bouldin.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Cluster Davies Bouldin",
+    "description": "Cluster davies bouldin",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "367c5898fa872ea2f7567f908e7be6552364b5c4a9043ad464b7662ac64a30ff"
+  },
+  {
+    "id": "eda-cluster_inertia",
+    "path": "eda/cluster_inertia.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Cluster Inertia",
+    "description": "Cluster inertia",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "04b380ce9b64aedc5a825e06b0269951045cc33bab842ed609e2c5ba9a2e4106"
+  },
+  {
+    "id": "eda-cluster_occupancy",
+    "path": "eda/cluster_occupancy.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Cluster Occupancy",
+    "description": "Cluster occupancy",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "a86d863d09e4bd271a6ab22b8afb90a7e9272b9195e7a9abd2eae4dc5429e577"
+  },
+  {
+    "id": "eda-cluster_pca",
+    "path": "eda/cluster_pca.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Cluster Pca",
+    "description": "Cluster pca",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "4e5a872d6e714e6e7df45b15ba3d00e64e085709da8abeb441b487972748bd84"
+  },
+  {
+    "id": "eda-cluster_rdh",
+    "path": "eda/cluster_rdh.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Cluster Rdh",
+    "description": "Cluster rdh",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "0f0be24513841da4c3fc308f6c964babc0755e5a6d896874211c13f0d7d72a02"
+  },
+  {
+    "id": "eda-cluster_silhouette",
+    "path": "eda/cluster_silhouette.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Cluster Silhouette",
+    "description": "Cluster silhouette",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "71370488324de1477cff3398a6824382fcce0ab3fba454c72fcb4ca3f32fb6b7"
+  },
+  {
+    "id": "eda-cluster_stability_ari",
+    "path": "eda/cluster_stability_ari.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Cluster Stability Ari",
+    "description": "Cluster stability ari",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "a292ed217ec4fe546f2631db927ef973fdcfaedd6f492ef9d3d833abfe4c1ede"
+  },
+  {
+    "id": "eda-correlation_pearson",
+    "path": "eda/correlation_pearson.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Correlation Pearson",
+    "description": "Correlation pearson",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "ba5e310546bf869d7d9e9fa036ba6d0a8bd1dca376881b487dee439c157857bd"
+  },
+  {
+    "id": "eda-correlation_spearman",
+    "path": "eda/correlation_spearman.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Correlation Spearman",
+    "description": "Correlation spearman",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "dd6240c1dd519fd1b6d50f1cf121916aeafa830e956fe0de393adc90d86ca34e"
+  },
+  {
+    "id": "eda-distribution_border_mean",
+    "path": "eda/distribution_border_mean.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Border Mean",
+    "description": "Distribution border mean",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "551bd3109b9786c115506530429b6f4281f9ded2433912a192a5bba530c579c6"
+  },
+  {
+    "id": "eda-distribution_bytes",
+    "path": "eda/distribution_bytes.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Bytes",
+    "description": "Distribution bytes",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "9daa0a6b346841b35a5b4a69f4f4be59427031b5aef8fded64f8d873535c6fbb"
+  },
+  {
+    "id": "eda-distribution_contrast",
+    "path": "eda/distribution_contrast.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Contrast",
+    "description": "Distribution contrast",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "bcc375a2af6f02bb9c190865b4f58b398ec732e49c0f618ddefc3b3136dbb502"
+  },
+  {
+    "id": "eda-distribution_corr_h",
+    "path": "eda/distribution_corr_h.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Corr H",
+    "description": "Distribution corr h",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "d0643f34344d65e0aa40a5f30a0e2d58daecdbb9c0a41800bdb4b91c60413377"
+  },
+  {
+    "id": "eda-distribution_edge_density",
+    "path": "eda/distribution_edge_density.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Edge Density",
+    "description": "Distribution edge density",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "c83d8ccae3f5eaec33a543a7102e040694a85b880d54d3168c08738493dceba4"
+  },
+  {
+    "id": "eda-distribution_entropy",
+    "path": "eda/distribution_entropy.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Entropy",
+    "description": "Distribution entropy",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "e7dff56787c2b59debf43e8d4c82f7311c18a2d63d65331d08e65b68d1d5cdb0"
+  },
+  {
+    "id": "eda-distribution_foreground",
+    "path": "eda/distribution_foreground.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Foreground",
+    "description": "Distribution foreground",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "aa153a4f6c0c43c107491cf401f2238e64fafb166d4dbe7fa39bbd69cfc2705d"
+  },
+  {
+    "id": "eda-distribution_glcm_contrast",
+    "path": "eda/distribution_glcm_contrast.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Glcm Contrast",
+    "description": "Distribution glcm contrast",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "56cfd5766220041bd9010ad22d53ed9e994e20a7246f2cd7399fc6ef60633998"
+  },
+  {
+    "id": "eda-distribution_glcm_homogeneity",
+    "path": "eda/distribution_glcm_homogeneity.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Glcm Homogeneity",
+    "description": "Distribution glcm homogeneity",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "f29e4521be6224abdc5cb0c33bfb569bd67ad84cc35925aab177babf9e551dd3"
+  },
+  {
+    "id": "eda-distribution_gradient_mean",
+    "path": "eda/distribution_gradient_mean.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Gradient Mean",
+    "description": "Distribution gradient mean",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "d8e71b5fbf436d03a5f95a6193d5dfd8aee43d76e47ee819c2626ab4c5fa6df5"
+  },
+  {
+    "id": "eda-distribution_height",
+    "path": "eda/distribution_height.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Height",
+    "description": "Distribution height",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "358a10ba407c3949fbf45c61aafcae6e067d0bc01e415e81b45ba8b154380617"
+  },
+  {
+    "id": "eda-distribution_high_frequency",
+    "path": "eda/distribution_high_frequency.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution High Frequency",
+    "description": "Distribution high frequency",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "92c1bf667da6a0d8ff9eb5316278cdec444dc23a0735a3d4ab71562fe281a9da"
+  },
+  {
+    "id": "eda-distribution_kurtosis",
+    "path": "eda/distribution_kurtosis.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Kurtosis",
+    "description": "Distribution kurtosis",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "15a822413c699abe00345b26116febfa1169e34981b04f732227159dc9828377"
+  },
+  {
+    "id": "eda-distribution_lbp_entropy",
+    "path": "eda/distribution_lbp_entropy.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Lbp Entropy",
+    "description": "Distribution lbp entropy",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "072ae6c07e322eb1d95236b8fcba75e80c4cb783021edf60bf0abb0281133ffe"
+  },
+  {
+    "id": "eda-distribution_local_variance_7",
+    "path": "eda/distribution_local_variance_7.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Local Variance 7",
+    "description": "Distribution local variance 7",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "e36f00d600c08174f598a83e2f322e860b682078752df4efc5b2205f10d31f91"
+  },
+  {
+    "id": "eda-distribution_mean",
+    "path": "eda/distribution_mean.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Mean",
+    "description": "Distribution mean",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "7c957bdad17742ebfe34d2b0490d55d37193bf5209c4352f91dffa73373a63c0"
+  },
+  {
+    "id": "eda-distribution_mean_mae",
+    "path": "eda/distribution_mean_mae.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Mean Mae",
+    "description": "Distribution mean mae",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "1dc16788059adf8a503ad3a5e04b734511c1af462c9330c13e34013f24cd8ded"
+  },
+  {
+    "id": "eda-distribution_median",
+    "path": "eda/distribution_median.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Median",
+    "description": "Distribution median",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "74a584b175b6afc39e0d40ba294f0f104d2d75d3028148e43057973fd46d26ee"
+  },
+  {
+    "id": "eda-distribution_pixels",
+    "path": "eda/distribution_pixels.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Pixels",
+    "description": "Distribution pixels",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "639e9d60a4d3bed771f193ab05d4822b25b388552b9a25a52164d764586ea570"
+  },
+  {
+    "id": "eda-distribution_saturated",
+    "path": "eda/distribution_saturated.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Saturated",
+    "description": "Distribution saturated",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "8997cf7734e4052b6798e0b205b3327df5542c12426f0aa6aff327111ed78b33"
+  },
+  {
+    "id": "eda-distribution_sharpness",
+    "path": "eda/distribution_sharpness.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Sharpness",
+    "description": "Distribution sharpness",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "9071959ffff4ecfd4951472578ee6652eff555f62188bc8ff71df12856e5c04a"
+  },
+  {
+    "id": "eda-distribution_skewness",
+    "path": "eda/distribution_skewness.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Skewness",
+    "description": "Distribution skewness",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "d50273b81f695ad54726715e82e00055c78b33949816e104785fd0a3cc87f339"
+  },
+  {
+    "id": "eda-distribution_spectral_entropy",
+    "path": "eda/distribution_spectral_entropy.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Spectral Entropy",
+    "description": "Distribution spectral entropy",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "dbb912cdc3d9c95081dac39de4beaf4ec7b3dbe36ec06e9e1850115ea98c7c36"
+  },
+  {
+    "id": "eda-distribution_std",
+    "path": "eda/distribution_std.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Std",
+    "description": "Distribution std",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "0bb42cd12bb740a1a1daff46ff956a1084cee0c6d07a137256c7761780b594af"
+  },
+  {
+    "id": "eda-distribution_width",
+    "path": "eda/distribution_width.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Width",
+    "description": "Distribution width",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "5f8f7d49666ad71037c9a97a1a7d6da9abaf171854b427533b915e55f574c9e5"
+  },
+  {
+    "id": "eda-distribution_zero",
+    "path": "eda/distribution_zero.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Distribution Zero",
+    "description": "Distribution zero",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "7d10fc06df841c36c328dd80cf607f510467bb3950b7fefa4ca36e4c76c33f48"
+  },
+  {
+    "id": "eda-group_sizes",
+    "path": "eda/group_sizes.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Group Sizes",
+    "description": "Group sizes",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "7fcce1656e53a9559a837989dcc24ae0dc67d75d2aa3af664f1011b060037bc5"
+  },
+  {
+    "id": "eda-histogram_foreground",
+    "path": "eda/histogram_foreground.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Histogram Foreground",
+    "description": "Histogram foreground",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "d27f8ba6bcb6b05c8be36bbc52e73c241ce824c1a3329c61e9be93b47c6efef9"
+  },
+  {
+    "id": "eda-histogram_intensity",
+    "path": "eda/histogram_intensity.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Histogram Intensity",
+    "description": "Histogram intensity",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "940ee90a958b4f594352961b4ad17c675baa7ba270322d9fb5baef463f4de2df"
+  },
+  {
+    "id": "eda-histogram_intensity_cdf",
+    "path": "eda/histogram_intensity_cdf.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Histogram Intensity Cdf",
+    "description": "Histogram intensity cdf",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "ec959a9f2b4185762c8c7481099bcaa5cc931ac7691996415a64bae49f7b0ac6"
+  },
+  {
+    "id": "eda-pca_variance",
+    "path": "eda/pca_variance.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Pca Variance",
+    "description": "Pca variance",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "4d3647dac0380215e08961bd4c65899786c1f73d78017cf360db156168dd3574"
+  },
+  {
+    "id": "eda-radial_spectra",
+    "path": "eda/radial_spectra.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Radial Spectra",
+    "description": "Radial spectra",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "591e2ff7d1dc9e93d92f7aafd2b88ca72688e11d27d3420bee7f239d90626098"
+  },
+  {
+    "id": "eda-rdh_directional_error",
+    "path": "eda/rdh_directional_error.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Rdh Directional Error",
+    "description": "Rdh directional error",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "b33cf65f296c2ded0ccefd3251c2d542ad1a9cb0ec72b232b2d38af8e7966dd6"
+  },
+  {
+    "id": "eda-rdh_mean_error",
+    "path": "eda/rdh_mean_error.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Rdh Mean Error",
+    "description": "Rdh mean error",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "0defb6bb6adb325fd6a7d22cb43e6e3ed90abc32159dd0350a08bb082dd8b912"
+  },
+  {
+    "id": "eda-rdh_median_error",
+    "path": "eda/rdh_median_error.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Rdh Median Error",
+    "description": "Rdh median error",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "4db8cf5d9bc9acdf86cae6bcc8e7933348a21fc8bb1279169b7eb04d08cb6197"
+  },
+  {
+    "id": "eda-rdh_threshold_near",
+    "path": "eda/rdh_threshold_near.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Rdh Threshold Near",
+    "description": "Rdh threshold near",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "7848c72448709b3dcb36dcb8dff24a0ff9bc839b89ce7a2623dfe5dc651bf89a"
+  },
+  {
+    "id": "eda-rdh_threshold_risk",
+    "path": "eda/rdh_threshold_risk.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Rdh Threshold Risk",
+    "description": "Rdh threshold risk",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "f5355261353182aaf6e8ba937770d8ca4353eb81b500d8d9f6cacb8e4f68f393"
+  },
+  {
+    "id": "eda-rdh_threshold_safe_bpp",
+    "path": "eda/rdh_threshold_safe_bpp.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Rdh Threshold Safe Bpp",
+    "description": "Rdh threshold safe bpp",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "0d6b477d74c377f7432b70d53ac3e26cd1bbf5d56784eb73f42604de99b3bcc6"
+  },
+  {
+    "id": "eda-scatter_contrast_entropy",
+    "path": "eda/scatter_contrast_entropy.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Scatter Contrast Entropy",
+    "description": "Scatter contrast entropy",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "027f6ab12d01955466a4428e0adf40ab4aa442d1abbd15f2e663efb4b0c3ad1a"
+  },
+  {
+    "id": "eda-scatter_entropy_mean_safe_bpp_3",
+    "path": "eda/scatter_entropy_mean_safe_bpp_3.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Scatter Entropy Mean Safe Bpp 3",
+    "description": "Scatter entropy mean safe bpp 3",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "cc22cb6815951db52d50e8c1fa379e1bcf16957ecd56622d7fd9857e589bdcdc"
+  },
+  {
+    "id": "eda-scatter_foreground_entropy",
+    "path": "eda/scatter_foreground_entropy.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Scatter Foreground Entropy",
+    "description": "Scatter foreground entropy",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "2581557d5bb0271a4ac20990fa233dbf157f2a6f485b6888707521f7b831ad7c"
+  },
+  {
+    "id": "eda-scatter_high_frequency_mean_mae",
+    "path": "eda/scatter_high_frequency_mean_mae.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Scatter High Frequency Mean Mae",
+    "description": "Scatter high frequency mean mae",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "9d094f90e6acdda1eee8d6f92b405d8124831bc34fbfc689554b7e7ec095c610"
+  },
+  {
+    "id": "eda-scatter_local_variance_7_mean_safe_bpp_3",
+    "path": "eda/scatter_local_variance_7_mean_safe_bpp_3.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Scatter Local Variance 7 Mean Safe Bpp 3",
+    "description": "Scatter local variance 7 mean safe bpp 3",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "372e6327e01767cb83a8efbffe1d32fbe6075cdda1e083b07611b4763b93131c"
+  },
+  {
+    "id": "eda-scatter_pixels_bytes",
+    "path": "eda/scatter_pixels_bytes.png",
+    "day": "Day 2",
+    "category": "Dataset EDA",
+    "title": "Scatter Pixels Bytes",
+    "description": "Scatter pixels bytes",
+    "observation": "The exploratory scope is the training split or a seeded training subset.",
+    "metric": "Axes describe file-intensity, texture, similarity-group or candidate statistics.",
+    "source": "docs/eda_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "44b457153c01c82d5acf0ed5c4351d008ee217fcdaf1cd90c2fb73d4f8206937"
+  },
+  {
+    "id": "day2_training-comparison_mae",
+    "path": "day2_training/comparison_mae.png",
+    "day": "Day 2",
+    "category": "CNN training",
+    "title": "Comparison Mae",
+    "description": "Comparison mae",
+    "observation": "Comparison of training and fixed validation measurements.",
+    "metric": "Prediction errors use native pixel intensities; safe fractions are per candidate.",
+    "source": "artifacts/results/day2",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "3b895c527fe93c898e4036f580c446843c8f49bf13ee9c72001de7b4d8c3609b"
+  },
+  {
+    "id": "day2_training-comparison_rmse",
+    "path": "day2_training/comparison_rmse.png",
+    "day": "Day 2",
+    "category": "CNN training",
+    "title": "Comparison Rmse",
+    "description": "Comparison rmse",
+    "observation": "Comparison of training and fixed validation measurements.",
+    "metric": "Prediction errors use native pixel intensities; safe fractions are per candidate.",
+    "source": "artifacts/results/day2",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "dfd5fc85d97d75b8940d2c6ac5106d208cbf24044bce9a080988adb582076bd3"
+  },
+  {
+    "id": "day2_training-comparison_safe_fraction_t3",
+    "path": "day2_training/comparison_safe_fraction_t3.png",
+    "day": "Day 2",
+    "category": "CNN training",
+    "title": "Comparison Safe Fraction T3",
+    "description": "Comparison safe fraction t3",
+    "observation": "Comparison of training and fixed validation measurements.",
+    "metric": "Prediction errors use native pixel intensities; safe fractions are per candidate.",
+    "source": "artifacts/results/day2",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "0520218c503c2fc1451dc27f62fc2e30f1aef4024bfd2c975adfb44409efe46c"
+  },
+  {
+    "id": "day2_training-comparison_within_3",
+    "path": "day2_training/comparison_within_3.png",
+    "day": "Day 2",
+    "category": "CNN training",
+    "title": "Comparison Within 3",
+    "description": "Comparison within 3",
+    "observation": "Comparison of training and fixed validation measurements.",
+    "metric": "Prediction errors use native pixel intensities; safe fractions are per candidate.",
+    "source": "artifacts/results/day2",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "3aa2d90dd1ce2c100b428eff879862953fae43318114643716a1f642c7352ea4"
+  },
+  {
+    "id": "day2_training-comparison_zero",
+    "path": "day2_training/comparison_zero.png",
+    "day": "Day 2",
+    "category": "CNN training",
+    "title": "Comparison Zero",
+    "description": "Comparison zero",
+    "observation": "Comparison of training and fixed validation measurements.",
+    "metric": "Prediction errors use native pixel intensities; safe fractions are per candidate.",
+    "source": "artifacts/results/day2",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "da7410305c02f26ceec3951e6b84c362c287f71876278f157047fe96616d6239"
+  },
+  {
+    "id": "day2_training-cumulative_errors",
+    "path": "day2_training/cumulative_errors.png",
+    "day": "Day 2",
+    "category": "CNN training",
+    "title": "Cumulative Errors",
+    "description": "Cumulative errors",
+    "observation": "Comparison of training and fixed validation measurements.",
+    "metric": "Prediction errors use native pixel intensities; safe fractions are per candidate.",
+    "source": "artifacts/results/day2",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "a4f088b028d5b9ee4cb2a675b253529ab6abb0490e81d5e6a0b1b78115c651fc"
+  },
+  {
+    "id": "day2_training-epoch_seconds",
+    "path": "day2_training/epoch_seconds.png",
+    "day": "Day 2",
+    "category": "CNN training",
+    "title": "Epoch Seconds",
+    "description": "Epoch seconds",
+    "observation": "Comparison of training and fixed validation measurements.",
+    "metric": "Prediction errors use native pixel intensities; safe fractions are per candidate.",
+    "source": "artifacts/results/day2",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "62e1fdf2c3ff254a9120bac70f2979366510bf7a1448f304968781f4909bc6ae"
+  },
+  {
+    "id": "day2_training-gpu_memory",
+    "path": "day2_training/gpu_memory.png",
+    "day": "Day 2",
+    "category": "CNN training",
+    "title": "Gpu Memory",
+    "description": "Gpu memory",
+    "observation": "Comparison of training and fixed validation measurements.",
+    "metric": "Prediction errors use native pixel intensities; safe fractions are per candidate.",
+    "source": "artifacts/results/day2",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "7e8ac13c72ad688de477ad2452a33e817c72a04634679908b9597635201594f3"
+  },
+  {
+    "id": "day2_training-learning_rate",
+    "path": "day2_training/learning_rate.png",
+    "day": "Day 2",
+    "category": "CNN training",
+    "title": "Learning Rate",
+    "description": "Learning rate",
+    "observation": "Comparison of training and fixed validation measurements.",
+    "metric": "Prediction errors use native pixel intensities; safe fractions are per candidate.",
+    "source": "artifacts/results/day2",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "c30e772d00e81894774e8241fef0fdea17f7a6dec803198fd3a3c68024f2ad63"
+  },
+  {
+    "id": "day2_training-loss",
+    "path": "day2_training/loss.png",
+    "day": "Day 2",
+    "category": "CNN training",
+    "title": "Loss",
+    "description": "Loss",
+    "observation": "Comparison of training and fixed validation measurements.",
+    "metric": "Prediction errors use native pixel intensities; safe fractions are per candidate.",
+    "source": "artifacts/results/day2",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "8fd10fd111e7762cb35d2753b4bae83a34ab691d86dcbea7fdc83139ac058475"
+  },
+  {
+    "id": "day2_training-mae",
+    "path": "day2_training/mae.png",
+    "day": "Day 2",
+    "category": "CNN training",
+    "title": "Mae",
+    "description": "Mae",
+    "observation": "Comparison of training and fixed validation measurements.",
+    "metric": "Prediction errors use native pixel intensities; safe fractions are per candidate.",
+    "source": "artifacts/results/day2",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "e2ab5a2d9ebb17423c77b8655aee8cf41eebffe40ca65afade6e4de052a27ab2"
+  },
+  {
+    "id": "day2_training-residual_histograms",
+    "path": "day2_training/residual_histograms.png",
+    "day": "Day 2",
+    "category": "CNN training",
+    "title": "Residual Histograms",
+    "description": "Residual histograms",
+    "observation": "Comparison of training and fixed validation measurements.",
+    "metric": "Prediction errors use native pixel intensities; safe fractions are per candidate.",
+    "source": "artifacts/results/day2",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "65e8b4cf7e299ecdbc1ca1af9191950c03601004e722af2b43ca6d5b8722da2a"
+  },
+  {
+    "id": "day2_training-rmse",
+    "path": "day2_training/rmse.png",
+    "day": "Day 2",
+    "category": "CNN training",
+    "title": "Rmse",
+    "description": "Rmse",
+    "observation": "Comparison of training and fixed validation measurements.",
+    "metric": "Prediction errors use native pixel intensities; safe fractions are per candidate.",
+    "source": "artifacts/results/day2",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "37d7038dbd1a38226533a29f10f7b238b3cb5e3115b06dd41ea11beec4d46897"
+  },
+  {
+    "id": "d3-region_proportions",
+    "path": "day3/region_proportions.png",
+    "day": "Day 3",
+    "category": "Computational regions",
+    "title": "Region Proportions",
+    "description": "Region proportions",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "760367898445c90d24ec1ea6637ef36c5808256bbafa4959ccebb3c35892724e"
+  },
+  {
+    "id": "d3-region_class_proportions",
+    "path": "day3/region_class_proportions.png",
+    "day": "Day 3",
+    "category": "Computational regions",
+    "title": "Region Class Proportions",
+    "description": "Region class proportions",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "169360c438ca6f90bb759b2099e598f4a23b5b132628849aa10ae524a5bbb90d"
+  },
+  {
+    "id": "d3-region_prediction_error",
+    "path": "day3/region_prediction_error.png",
+    "day": "Day 3",
+    "category": "Computational regions",
+    "title": "Region Prediction Error",
+    "description": "Region prediction error",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "cc4b29fd7744aa6b06824966820c812122ae1972cc28ee72b1b5d932b431c211"
+  },
+  {
+    "id": "d3-training_cluster_counts",
+    "path": "day3/training_cluster_counts.png",
+    "day": "Day 3",
+    "category": "Computational regions",
+    "title": "Training Cluster Counts",
+    "description": "Training cluster counts",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "d357efc44946e2b2497d8348786e6527dc1b97743fab5947946a8309f1fd2c5d"
+  },
+  {
+    "id": "d3-cluster_centroids",
+    "path": "day3/cluster_centroids.png",
+    "day": "Day 3",
+    "category": "Computational regions",
+    "title": "Cluster Centroids",
+    "description": "Cluster centroids",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "f550b737825bf1a34333aae5adf5eb0a17dbfa37eacb83b6ec6460078562626c"
+  },
+  {
+    "id": "d3-geometry_silhouette",
+    "path": "day3/geometry_silhouette.png",
+    "day": "Day 3",
+    "category": "Computational regions",
+    "title": "Geometry Silhouette",
+    "description": "Geometry silhouette",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "c14d4e1d0cfaad1a72c0dd3603650e2e8f8ff2ea583ffcab0a6ae0383eb9ea49"
+  },
+  {
+    "id": "d3-geometry_stability",
+    "path": "day3/geometry_stability.png",
+    "day": "Day 3",
+    "category": "Computational regions",
+    "title": "Geometry Stability",
+    "description": "Geometry stability",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "9ea92934f98b7da733d64316ef9fb6e19213ce52234b7412c093f6514baa8474"
+  },
+  {
+    "id": "d3-rate_psnr",
+    "path": "day3/rate_psnr.png",
+    "day": "Day 3",
+    "category": "RDH validation",
+    "title": "Rate Psnr",
+    "description": "Rate psnr",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "09327b1084cf1108d88a03ead6034d7b272dc0c348b47fd5e15e41155047dae7"
+  },
+  {
+    "id": "d3-rate_ssim",
+    "path": "day3/rate_ssim.png",
+    "day": "Day 3",
+    "category": "RDH validation",
+    "title": "Rate Ssim",
+    "description": "Rate ssim",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "e310ccf21d15c652274b55eb7a745125d129848d5c7533593764cc8ab769a5a6"
+  },
+  {
+    "id": "d3-rate_mse",
+    "path": "day3/rate_mse.png",
+    "day": "Day 3",
+    "category": "RDH validation",
+    "title": "Rate Mse",
+    "description": "Rate mse",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "f4e3934ee3417670dec68a57b9f0342a3eaff11f7e420c49ebb032200d80c24a"
+  },
+  {
+    "id": "d3-rate_metadata_png_bytes",
+    "path": "day3/rate_metadata_png_bytes.png",
+    "day": "Day 3",
+    "category": "RDH validation",
+    "title": "Rate Metadata Png Bytes",
+    "description": "Rate metadata png bytes",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "d77f929e09273296dadc5f16d4fba869b64a3e2fcdd36e4e57252d9c12712001"
+  },
+  {
+    "id": "d3-rate_accepted",
+    "path": "day3/rate_accepted.png",
+    "day": "Day 3",
+    "category": "RDH validation",
+    "title": "Rate Accepted",
+    "description": "Rate accepted",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "7f3ba57ce7bb377f90a8bd150fb8c3a8f9b516045ec7d089dbc79d2f4585f5bc"
+  },
+  {
+    "id": "d3-rate_embed_seconds",
+    "path": "day3/rate_embed_seconds.png",
+    "day": "Day 3",
+    "category": "RDH validation",
+    "title": "Rate Embed Seconds",
+    "description": "Rate embed seconds",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "3cba5639de55ceca99660ce5f99679df662d503a0dcebef94eaaf79acf65dc95"
+  },
+  {
+    "id": "d3-rate_extract_seconds",
+    "path": "day3/rate_extract_seconds.png",
+    "day": "Day 3",
+    "category": "RDH validation",
+    "title": "Rate Extract Seconds",
+    "description": "Rate extract seconds",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "422c14db9f55b7e56ada2b57e5f19d41adec48f6814a9678a0d997695ed5b139"
+  },
+  {
+    "id": "d3-max_capacity",
+    "path": "day3/max_capacity.png",
+    "day": "Day 3",
+    "category": "RDH validation",
+    "title": "Max Capacity",
+    "description": "Max capacity",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "8b105525eea05f32e6d4eee3529bc884c28f120d6fffd10e7ed396514d26dfc3"
+  },
+  {
+    "id": "d3-max_metadata",
+    "path": "day3/max_metadata.png",
+    "day": "Day 3",
+    "category": "RDH validation",
+    "title": "Max Metadata",
+    "description": "Max metadata",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "fd30387b257a2cb1c7161c7df9a2b286fa9a9e9c0291861118d2a083251b4357"
+  },
+  {
+    "id": "d3-max_compression",
+    "path": "day3/max_compression.png",
+    "day": "Day 3",
+    "category": "RDH validation",
+    "title": "Max Compression",
+    "description": "Max compression",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "88486375250f6b4db5b0acc9f1eb0e26da162af8f36f44b80947d6417dffc845"
+  },
+  {
+    "id": "d3-max_overhead_bpp",
+    "path": "day3/max_overhead_bpp.png",
+    "day": "Day 3",
+    "category": "RDH validation",
+    "title": "Max Overhead Bpp",
+    "description": "Max overhead bpp",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "3b2c0890bded2bc628bfa3eedfc5a9fa286ced0a9444f3f455564984de2e6854"
+  },
+  {
+    "id": "d3-hia_preservation",
+    "path": "day3/hia_preservation.png",
+    "day": "Day 3",
+    "category": "Computational regions",
+    "title": "Hia Preservation",
+    "description": "Hia preservation",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "568dbf40bf49a2215afed34fe128d74bce43c166b9f2886664dd11ce00992764"
+  },
+  {
+    "id": "d3-exact_recovery",
+    "path": "day3/exact_recovery.png",
+    "day": "Day 3",
+    "category": "RDH validation",
+    "title": "Exact Recovery",
+    "description": "Exact recovery",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "90eb3fa82a5012dc7aac5249ac59bbf37366c601890652b24d7e39de8409aa3d"
+  },
+  {
+    "id": "d3-maximum_rejection",
+    "path": "day3/maximum_rejection.png",
+    "day": "Day 3",
+    "category": "RDH validation",
+    "title": "Maximum Rejection",
+    "description": "Maximum rejection",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "2c4c0575014e01690496a1ebd2eee468c909426b1e18010c18a1fab4e1347be3"
+  },
+  {
+    "id": "d3-region_allocation",
+    "path": "day3/region_allocation.png",
+    "day": "Day 3",
+    "category": "Computational regions",
+    "title": "Region Allocation",
+    "description": "Region allocation",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "56990bebb2b025e74c36bdade70ad7fe0d321f918b1b2c943c228f162b051734"
+  },
+  {
+    "id": "d3-region_modifications",
+    "path": "day3/region_modifications.png",
+    "day": "Day 3",
+    "category": "Computational regions",
+    "title": "Region Modifications",
+    "description": "Region modifications",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "edc5b11f1352c000cb58f138e24cd44adc7b7d5761d221fe27fbf0278e58c90f"
+  },
+  {
+    "id": "d3-region_distortion",
+    "path": "day3/region_distortion.png",
+    "day": "Day 3",
+    "category": "Computational regions",
+    "title": "Region Distortion",
+    "description": "Region distortion",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "a3d83ab0399d22a63d41691c5cd806ddc4dcc32fb1e76c7e1293ababd6327de0"
+  },
+  {
+    "id": "d3-region_safe_counts",
+    "path": "day3/region_safe_counts.png",
+    "day": "Day 3",
+    "category": "Computational regions",
+    "title": "Region Safe Counts",
+    "description": "Region safe counts",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "9a483c557676616d850a9161a6cec950a502ab5752b5d215ee2ee7a84ea40c5b"
+  },
+  {
+    "id": "d3-threshold_capacity",
+    "path": "day3/threshold_capacity.png",
+    "day": "Day 3",
+    "category": "RDH validation",
+    "title": "Threshold Capacity",
+    "description": "Threshold capacity",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "b1415ae6ceeaafd4fd4c7af0236310da0b9db76d2661f6d1b65d59dedc428b25"
+  },
+  {
+    "id": "d3-pareto",
+    "path": "day3/pareto.png",
+    "day": "Day 3",
+    "category": "RDH validation",
+    "title": "Pareto",
+    "description": "Pareto",
+    "observation": "Region fitting used training data. Embedding measurements use validation.",
+    "metric": "Proportions are pixel or request shares. Error is in 8-bit intensity units.",
+    "source": "docs/day_03_figure_index.md",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "aff86795286ffbd6885e9e5f015c27d9e0bf74968b4ec21381b57e8455e32a66"
+  },
+  {
+    "id": "d3-example_local",
+    "path": "day3/synthetic/example_local.png",
+    "day": "Day 3",
+    "category": "Synthetic examples",
+    "title": "Example Local",
+    "description": "Saved procedural cover from the Day 3 experiment.",
+    "observation": "The input is generated by the synthetic runner.",
+    "metric": "8-bit grayscale intensity.",
+    "source": "scripts/run_rdh_synthetic.py",
+    "format": "png",
+    "privacy": "synthetic",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "cf80571c3374e003ce0833c96be6691d8bef1a5b1fea64f98c63a5fa36646c98"
+  },
+  {
+    "id": "d3-latest_synthetic",
+    "path": "day3/synthetic/latest_synthetic.png",
+    "day": "Day 3",
+    "category": "Synthetic examples",
+    "title": "Latest Synthetic",
+    "description": "Saved procedural cover from the Day 3 experiment.",
+    "observation": "The input is generated by the synthetic runner.",
+    "metric": "8-bit grayscale intensity.",
+    "source": "scripts/run_rdh_synthetic.py",
+    "format": "png",
+    "privacy": "synthetic",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "c1f08c4a1e671e0720ee2b8b73f4c9be1efe106bbac37d4a9ecce5474825a5d4"
+  },
+  {
+    "id": "D4-001",
+    "path": "day4/text_embedding/raw_bytes_by_characters_pattern.png",
+    "day": "Day 4",
+    "category": "Text Embedding",
+    "title": "Raw Bytes By Characters Pattern",
+    "description": "252 recorded observations in the source table.",
+    "observation": "Mean over the measured development requests; no test covers.",
+    "metric": "characters, raw_bytes, pattern",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "73f746681c71402ce18eb3de438b9b5dd0860361055585e1d5e155a6e6e6fdae"
+  },
+  {
+    "id": "D4-002",
+    "path": "day4/text_embedding/required_bytes_by_raw_bytes_pattern.png",
+    "day": "Day 4",
+    "category": "Text Embedding",
+    "title": "Required Bytes By Raw Bytes Pattern",
+    "description": "252 recorded observations in the source table.",
+    "observation": "Mean over the measured development requests; no test covers.",
+    "metric": "raw_bytes, required_bytes, pattern",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "d5a3c79bbba6136e9f6b00852de85b27df3f75d78a123053a36f04d02a887b58"
+  },
+  {
+    "id": "D4-003",
+    "path": "day4/text_embedding/compression_ratio_by_raw_bytes_pattern.png",
+    "day": "Day 4",
+    "category": "Text Embedding",
+    "title": "Compression Ratio By Raw Bytes Pattern",
+    "description": "228 recorded observations in the source table.",
+    "observation": "Mean over the measured development requests; no test covers.",
+    "metric": "raw_bytes, compression_ratio, pattern",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "37746731d5ccf7e28f8e6bd516a16796cb86605049a4165e334f4d478bae66d9"
+  },
+  {
+    "id": "D4-004",
+    "path": "day4/text_embedding/rejection_by_characters_pattern.png",
+    "day": "Day 4",
+    "category": "Text Embedding",
+    "title": "Rejection By Characters Pattern",
+    "description": "252 recorded observations in the source table.",
+    "observation": "Mean over the measured development requests; no test covers.",
+    "metric": "characters, rejection, pattern",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "f6ba13f0c1aa16eb9b759304a55a0e9d5f5a4110be53516cdfbc341ca24e52cd"
+  },
+  {
+    "id": "D4-005",
+    "path": "day4/text_embedding/scatter_embedded_bpp_psnr.png",
+    "day": "Day 4",
+    "category": "Text Embedding",
+    "title": "Scatter Embedded Bpp Psnr",
+    "description": "226 recorded observations in the source table.",
+    "observation": "Accepted typed requests only; payload size includes the envelope.",
+    "metric": "embedded_bpp, psnr, compressed_requested",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "2a4a6b0ce4f81b4e1b01fe3e4fa2d50e59d3d23f5145affb3c96a0afa425b2db"
+  },
+  {
+    "id": "D4-006",
+    "path": "day4/text_embedding/scatter_embedded_bpp_ssim.png",
+    "day": "Day 4",
+    "category": "Text Embedding",
+    "title": "Scatter Embedded Bpp Ssim",
+    "description": "226 recorded observations in the source table.",
+    "observation": "Accepted typed requests only; payload size includes the envelope.",
+    "metric": "embedded_bpp, ssim, compressed_requested",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "9b0e5e98a99652229e07fb223bfff742c370ad133441ae73be90243125b52ec3"
+  },
+  {
+    "id": "D4-007",
+    "path": "day4/text_embedding/scatter_embedded_bpp_embed_seconds.png",
+    "day": "Day 4",
+    "category": "Text Embedding",
+    "title": "Scatter Embedded Bpp Embed Seconds",
+    "description": "226 recorded observations in the source table.",
+    "observation": "Accepted typed requests only; payload size includes the envelope.",
+    "metric": "embedded_bpp, embed_seconds, compressed_requested",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "10e8bf87338d01b8ad0bed51fd992b52bcf86a664a5d17d9dfd555730ac8780d"
+  },
+  {
+    "id": "D4-008",
+    "path": "day4/text_embedding/scatter_embedded_bpp_extract_seconds.png",
+    "day": "Day 4",
+    "category": "Text Embedding",
+    "title": "Scatter Embedded Bpp Extract Seconds",
+    "description": "226 recorded observations in the source table.",
+    "observation": "Accepted typed requests only; payload size includes the envelope.",
+    "metric": "embedded_bpp, extract_seconds, compressed_requested",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "67dff608fae4ceca738e825b73614e3ee5568197cb1b24aebe78672e6dacd1b7"
+  },
+  {
+    "id": "D4-009",
+    "path": "day4/text_embedding/scatter_embedded_bpp_capacity_utilization.png",
+    "day": "Day 4",
+    "category": "Text Embedding",
+    "title": "Scatter Embedded Bpp Capacity Utilization",
+    "description": "226 recorded observations in the source table.",
+    "observation": "Accepted typed requests only; payload size includes the envelope.",
+    "metric": "embedded_bpp, capacity_utilization, compressed_requested",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "f9f43317891656bacb0f6171aee6ece72495c1074e0d6efa9b0f4c53b0041e95"
+  },
+  {
+    "id": "D4-010",
+    "path": "day4/image_embedding/required_bytes_by_side_pattern.png",
+    "day": "Day 4",
+    "category": "Image Embedding",
+    "title": "Required Bytes By Side Pattern",
+    "description": "384 recorded observations in the source table.",
+    "observation": "Mean over the measured development requests; no test covers.",
+    "metric": "side, required_bytes, pattern",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "fc1182fd51c0d40882cf80d4d91495f76e9f57a9e660a07d3c8935e03aac14ab"
+  },
+  {
+    "id": "D4-011",
+    "path": "day4/image_embedding/acceptance_by_side_pattern.png",
+    "day": "Day 4",
+    "category": "Image Embedding",
+    "title": "Acceptance By Side Pattern",
+    "description": "384 recorded observations in the source table.",
+    "observation": "Mean over the measured development requests; no test covers.",
+    "metric": "side, acceptance, pattern",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "d80f7942a63a18ea90af01bb9c316a0647314cd7431e7280897051b3f62f9f07"
+  },
+  {
+    "id": "D4-012",
+    "path": "day4/image_embedding/compression_ratio_by_channels_pattern.png",
+    "day": "Day 4",
+    "category": "Image Embedding",
+    "title": "Compression Ratio By Channels Pattern",
+    "description": "384 recorded observations in the source table.",
+    "observation": "Mean over the measured development requests; no test covers.",
+    "metric": "channels, compression_ratio, pattern",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "d7c706a7816008bee981b4dc2152f7e83e1f1b91e454ab288e8bc0523022435a"
+  },
+  {
+    "id": "D4-013",
+    "path": "day4/image_embedding/acceptance_by_size_ratio_pattern.png",
+    "day": "Day 4",
+    "category": "Image Embedding",
+    "title": "Acceptance By Size Ratio Pattern",
+    "description": "384 recorded observations in the source table.",
+    "observation": "Mean over the measured development requests; no test covers.",
+    "metric": "size_ratio, acceptance, pattern",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "9e7a9c2ba15d4564c071066158875fb60dbc5d081227ca14061224fe671da971"
+  },
+  {
+    "id": "D4-014",
+    "path": "day4/image_embedding/stored_bytes_by_secret_pixels_pattern.png",
+    "day": "Day 4",
+    "category": "Image Embedding",
+    "title": "Stored Bytes By Secret Pixels Pattern",
+    "description": "384 recorded observations in the source table.",
+    "observation": "Mean over the measured development requests; no test covers.",
+    "metric": "secret_pixels, stored_bytes, pattern",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "133f233a3ed44eb817caa194104e5fdf4f6c51fdb0ca90c2ee95f8a6fe5491c4"
+  },
+  {
+    "id": "D4-015",
+    "path": "day4/image_embedding/scatter_embedded_bpp_psnr.png",
+    "day": "Day 4",
+    "category": "Image Embedding",
+    "title": "Scatter Embedded Bpp Psnr",
+    "description": "286 recorded observations in the source table.",
+    "observation": "Accepted typed requests only; payload size includes the envelope.",
+    "metric": "embedded_bpp, psnr, compressed_requested",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "61ae0b581c94e8479ef516554da8b14888f54b3ee5d78175f5a7f657de467e99"
+  },
+  {
+    "id": "D4-016",
+    "path": "day4/image_embedding/scatter_embedded_bpp_ssim.png",
+    "day": "Day 4",
+    "category": "Image Embedding",
+    "title": "Scatter Embedded Bpp Ssim",
+    "description": "286 recorded observations in the source table.",
+    "observation": "Accepted typed requests only; payload size includes the envelope.",
+    "metric": "embedded_bpp, ssim, compressed_requested",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "8e1285c6d233607b93e7a6d660e5f19a6ed5309bce8618b9589f0f1955e13c4c"
+  },
+  {
+    "id": "D4-017",
+    "path": "day4/image_embedding/scatter_embedded_bpp_embed_seconds.png",
+    "day": "Day 4",
+    "category": "Image Embedding",
+    "title": "Scatter Embedded Bpp Embed Seconds",
+    "description": "286 recorded observations in the source table.",
+    "observation": "Accepted typed requests only; payload size includes the envelope.",
+    "metric": "embedded_bpp, embed_seconds, compressed_requested",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "cf3caa934f0be2a2f3042fced16e94c9abd5605ee284b5db68c35de2ffed5df6"
+  },
+  {
+    "id": "D4-018",
+    "path": "day4/image_embedding/scatter_embedded_bpp_extract_seconds.png",
+    "day": "Day 4",
+    "category": "Image Embedding",
+    "title": "Scatter Embedded Bpp Extract Seconds",
+    "description": "286 recorded observations in the source table.",
+    "observation": "Accepted typed requests only; payload size includes the envelope.",
+    "metric": "embedded_bpp, extract_seconds, compressed_requested",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "ec1fcbd8f971a835bc3183c636c04ee24f6974790cc8411b7cc503fae46d807d"
+  },
+  {
+    "id": "D4-019",
+    "path": "day4/image_embedding/scatter_embedded_bpp_capacity_utilization.png",
+    "day": "Day 4",
+    "category": "Image Embedding",
+    "title": "Scatter Embedded Bpp Capacity Utilization",
+    "description": "286 recorded observations in the source table.",
+    "observation": "Accepted typed requests only; payload size includes the envelope.",
+    "metric": "embedded_bpp, capacity_utilization, compressed_requested",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "4a061ad8a454c5ef3d278999d6b5f589e7a267b3ed4a9830c6b3a0995719d665"
+  },
+  {
+    "id": "D4-020",
+    "path": "day4/synthetic_reports/required_bytes_by_characters.png",
+    "day": "Day 4",
+    "category": "Synthetic Reports",
+    "title": "Required Bytes By Characters",
+    "description": "60 recorded observations in the source table.",
+    "observation": "Mean over the measured development requests; no test covers.",
+    "metric": "characters, required_bytes",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "e8babb5b1f3c86ca233a2d417b8d94e49500185aaa57ebb180fbbc0e1dddd5a9"
+  },
+  {
+    "id": "D4-021",
+    "path": "day4/synthetic_reports/compression_ratio_by_raw_bytes.png",
+    "day": "Day 4",
+    "category": "Synthetic Reports",
+    "title": "Compression Ratio By Raw Bytes",
+    "description": "60 recorded observations in the source table.",
+    "observation": "Mean over the measured development requests; no test covers.",
+    "metric": "raw_bytes, compression_ratio",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "78ac7de0a2e9ffe6c6d3d01ca52451c3e6400811e9e521f09e08561041e1ea6c"
+  },
+  {
+    "id": "D4-022",
+    "path": "day4/synthetic_reports/generation_seconds_by_raw_bytes.png",
+    "day": "Day 4",
+    "category": "Synthetic Reports",
+    "title": "Generation Seconds By Raw Bytes",
+    "description": "60 recorded observations in the source table.",
+    "observation": "Mean over the measured development requests; no test covers.",
+    "metric": "raw_bytes, generation_seconds",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "572a06f2eee23ec0d5b5fe44efdce0949f188ad1f6c9c95686da49b735efb2b8"
+  },
+  {
+    "id": "D4-023",
+    "path": "day4/synthetic_reports/scatter_embedded_bpp_psnr.png",
+    "day": "Day 4",
+    "category": "Synthetic Reports",
+    "title": "Scatter Embedded Bpp Psnr",
+    "description": "60 recorded observations in the source table.",
+    "observation": "Accepted typed requests only; payload size includes the envelope.",
+    "metric": "embedded_bpp, psnr, compressed_requested",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "e7d2bf7d30e28ab4d348934a7308ddce720a213eee771028e0b57a2f991f72ff"
+  },
+  {
+    "id": "D4-024",
+    "path": "day4/synthetic_reports/scatter_embedded_bpp_ssim.png",
+    "day": "Day 4",
+    "category": "Synthetic Reports",
+    "title": "Scatter Embedded Bpp Ssim",
+    "description": "60 recorded observations in the source table.",
+    "observation": "Accepted typed requests only; payload size includes the envelope.",
+    "metric": "embedded_bpp, ssim, compressed_requested",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "a9e6d7c8efb3d3e176b457af2b4b898a43eebf17a9914a0e4891126712479d23"
+  },
+  {
+    "id": "D4-025",
+    "path": "day4/synthetic_reports/scatter_embedded_bpp_embed_seconds.png",
+    "day": "Day 4",
+    "category": "Synthetic Reports",
+    "title": "Scatter Embedded Bpp Embed Seconds",
+    "description": "60 recorded observations in the source table.",
+    "observation": "Accepted typed requests only; payload size includes the envelope.",
+    "metric": "embedded_bpp, embed_seconds, compressed_requested",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "e0376d107f157ba2e0e8be5ed03af0830d46c4de507112b92d3f376f726f65f7"
+  },
+  {
+    "id": "D4-026",
+    "path": "day4/synthetic_reports/scatter_embedded_bpp_extract_seconds.png",
+    "day": "Day 4",
+    "category": "Synthetic Reports",
+    "title": "Scatter Embedded Bpp Extract Seconds",
+    "description": "60 recorded observations in the source table.",
+    "observation": "Accepted typed requests only; payload size includes the envelope.",
+    "metric": "embedded_bpp, extract_seconds, compressed_requested",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "8195d855b2e2b09e2eeddd12e884d2cbf039f8b4483311ce04bf0294ea72eb42"
+  },
+  {
+    "id": "D4-027",
+    "path": "day4/synthetic_reports/scatter_embedded_bpp_capacity_utilization.png",
+    "day": "Day 4",
+    "category": "Synthetic Reports",
+    "title": "Scatter Embedded Bpp Capacity Utilization",
+    "description": "60 recorded observations in the source table.",
+    "observation": "Accepted typed requests only; payload size includes the envelope.",
+    "metric": "embedded_bpp, capacity_utilization, compressed_requested",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "716393beb496fa701940c3cc3dbdc03ce137137451ff3792017d5dd80dd9ab75"
+  },
+  {
+    "id": "D4-028",
+    "path": "day4/image_quality/psnr_by_requested_bpp_method.png",
+    "day": "Day 4",
+    "category": "Image Quality",
+    "title": "Psnr By Requested Bpp Method",
+    "description": "2444 recorded observations in the source table.",
+    "observation": "Matched 36-cover cohort; quality metrics condition on acceptance.",
+    "metric": "requested_bpp, psnr, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "64fa445e45a2ed161a53c3c80291d5c730ad46ed42c262ca1be1140db150c569"
+  },
+  {
+    "id": "D4-029",
+    "path": "day4/image_quality/ssim_by_requested_bpp_method.png",
+    "day": "Day 4",
+    "category": "Image Quality",
+    "title": "Ssim By Requested Bpp Method",
+    "description": "2444 recorded observations in the source table.",
+    "observation": "Matched 36-cover cohort; quality metrics condition on acceptance.",
+    "metric": "requested_bpp, ssim, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "b29469e3dacbb5364e70617a54de880808903dc933ee1924cc569cc028be6b0b"
+  },
+  {
+    "id": "D4-030",
+    "path": "day4/image_quality/mse_by_requested_bpp_method.png",
+    "day": "Day 4",
+    "category": "Image Quality",
+    "title": "Mse By Requested Bpp Method",
+    "description": "2444 recorded observations in the source table.",
+    "observation": "Matched 36-cover cohort; quality metrics condition on acceptance.",
+    "metric": "requested_bpp, mse, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "64f3513d4f53563c33dffd1b4aef859c60ef9b5af20872e7979e5133071aa9eb"
+  },
+  {
+    "id": "D4-031",
+    "path": "day4/image_quality/rmse_by_requested_bpp_method.png",
+    "day": "Day 4",
+    "category": "Image Quality",
+    "title": "Rmse By Requested Bpp Method",
+    "description": "2444 recorded observations in the source table.",
+    "observation": "Matched 36-cover cohort; quality metrics condition on acceptance.",
+    "metric": "requested_bpp, rmse, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "3f477cdf7087e59f103b292d319937daeadce470e6e7de5b42bfdff9e6a61ec4"
+  },
+  {
+    "id": "D4-032",
+    "path": "day4/image_quality/mae_by_requested_bpp_method.png",
+    "day": "Day 4",
+    "category": "Image Quality",
+    "title": "Mae By Requested Bpp Method",
+    "description": "2444 recorded observations in the source table.",
+    "observation": "Matched 36-cover cohort; quality metrics condition on acceptance.",
+    "metric": "requested_bpp, mae, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "cdd77eeffa31e3749f2d2d2f50e11337dbcd7b2424f1a4801931b910e4a3b514"
+  },
+  {
+    "id": "D4-033",
+    "path": "day4/image_quality/modified_fraction_by_requested_bpp_method.png",
+    "day": "Day 4",
+    "category": "Image Quality",
+    "title": "Modified Fraction By Requested Bpp Method",
+    "description": "2444 recorded observations in the source table.",
+    "observation": "Matched 36-cover cohort; quality metrics condition on acceptance.",
+    "metric": "requested_bpp, modified_fraction, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "69e0885521b3f59b7fcd53db0eecb4316e5f1db365890c5da1f2d913e0548fd8"
+  },
+  {
+    "id": "D4-034",
+    "path": "day4/image_quality/max_absolute_by_requested_bpp_method.png",
+    "day": "Day 4",
+    "category": "Image Quality",
+    "title": "Max Absolute By Requested Bpp Method",
+    "description": "2444 recorded observations in the source table.",
+    "observation": "Matched 36-cover cohort; quality metrics condition on acceptance.",
+    "metric": "requested_bpp, max_absolute, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "57825568661f8881bd0f6f58b598f28b0b451ac50334d9a40321bd4b8651016f"
+  },
+  {
+    "id": "D4-035",
+    "path": "day4/image_quality/histogram_total_variation_by_requested_bpp_method.png",
+    "day": "Day 4",
+    "category": "Image Quality",
+    "title": "Histogram Total Variation By Requested Bpp Method",
+    "description": "2444 recorded observations in the source table.",
+    "observation": "Matched 36-cover cohort; quality metrics condition on acceptance.",
+    "metric": "requested_bpp, histogram_total_variation, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "cc2918d077c9a878cd4798d7b0267f6decb24c7da33bb28f4e518a14f4d5ce93"
+  },
+  {
+    "id": "D4-036",
+    "path": "day4/capacity/metadata_bpp_by_requested_bpp_method.png",
+    "day": "Day 4",
+    "category": "Capacity",
+    "title": "Metadata Bpp By Requested Bpp Method",
+    "description": "2444 recorded observations in the source table.",
+    "observation": "Matched 36-cover cohort; quality metrics condition on acceptance.",
+    "metric": "requested_bpp, metadata_bpp, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "02df88cbcd8598c4ffb38b521c81f63daf573e50b368e65acbf8fd112438ba23"
+  },
+  {
+    "id": "D4-037",
+    "path": "day4/runtime/embed_seconds_by_requested_bpp_method.png",
+    "day": "Day 4",
+    "category": "Runtime",
+    "title": "Embed Seconds By Requested Bpp Method",
+    "description": "2444 recorded observations in the source table.",
+    "observation": "Matched 36-cover cohort; quality metrics condition on acceptance.",
+    "metric": "requested_bpp, embed_seconds, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "99b284dfaa2b310832df686e97970271510a4529d705dd5a7ec9d65eb7231fa7"
+  },
+  {
+    "id": "D4-038",
+    "path": "day4/runtime/extract_seconds_by_requested_bpp_method.png",
+    "day": "Day 4",
+    "category": "Runtime",
+    "title": "Extract Seconds By Requested Bpp Method",
+    "description": "2444 recorded observations in the source table.",
+    "observation": "Matched 36-cover cohort; quality metrics condition on acceptance.",
+    "metric": "requested_bpp, extract_seconds, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "05c202834319afa8ae70320700d071d8f8d4dc8b5062ac434a90c44b34bd27be"
+  },
+  {
+    "id": "D4-039",
+    "path": "day4/reversibility/acceptance_by_requested_bpp_method.png",
+    "day": "Day 4",
+    "category": "Reversibility",
+    "title": "Acceptance By Requested Bpp Method",
+    "description": "2628 recorded observations in the source table.",
+    "observation": "Matched 36-cover cohort; quality metrics condition on acceptance.",
+    "metric": "requested_bpp, acceptance, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "6761852e139a33001cbf7165fae484628f6551f7babcadb2a5af74f11ecddb49"
+  },
+  {
+    "id": "D4-040",
+    "path": "day4/image_quality/hist_psnr.png",
+    "day": "Day 4",
+    "category": "Image Quality",
+    "title": "Hist Psnr",
+    "description": "1777 recorded observations in the source table.",
+    "observation": "Primary method at requested 0.10 user BPP.",
+    "metric": "psnr",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "4c9eb2db9b1f462559fc1258e6a8e51de8bd4976db9d9f5b215f50c792c0d5f4"
+  },
+  {
+    "id": "D4-041",
+    "path": "day4/image_quality/hist_ssim.png",
+    "day": "Day 4",
+    "category": "Image Quality",
+    "title": "Hist Ssim",
+    "description": "1777 recorded observations in the source table.",
+    "observation": "Primary method at requested 0.10 user BPP.",
+    "metric": "ssim",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "74c5ea25ac719f95fa31e0ebcd3e90f8f37fd8e488645f329e5b5b9322bf8d84"
+  },
+  {
+    "id": "D4-042",
+    "path": "day4/image_quality/ecdf_mse.png",
+    "day": "Day 4",
+    "category": "Image Quality",
+    "title": "Ecdf Mse",
+    "description": "1777 recorded observations in the source table.",
+    "observation": "Primary method at requested 0.10 user BPP.",
+    "metric": "mse",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "6a1344e2391f1e573576332f945c70bc5a1ec2a63a6d945a0104f5b2c12dde59"
+  },
+  {
+    "id": "D4-043",
+    "path": "day4/image_quality/hist_modified_fraction.png",
+    "day": "Day 4",
+    "category": "Image Quality",
+    "title": "Hist Modified Fraction",
+    "description": "1777 recorded observations in the source table.",
+    "observation": "Primary method at requested 0.10 user BPP.",
+    "metric": "modified_fraction",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "0834ac681ae19787f6f23e828bb0552a9b369fd8c0e06a1c3a19ce80fef3d4bf"
+  },
+  {
+    "id": "D4-044",
+    "path": "day4/classwise/max_user_bpp_by_class.png",
+    "day": "Day 4",
+    "category": "Classwise",
+    "title": "Max User Bpp By Class",
+    "description": "1777 recorded observations in the source table.",
+    "observation": "Primary method at 0.10 BPP; quality is conditional on successful embedding.",
+    "metric": "class, max_user_bpp",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "4872b1c96f5c7a246adda11a07ba2d02f5b33cfae099c21e40d5211d351105bc"
+  },
+  {
+    "id": "D4-045",
+    "path": "day4/classwise/psnr_by_class.png",
+    "day": "Day 4",
+    "category": "Classwise",
+    "title": "Psnr By Class",
+    "description": "1777 recorded observations in the source table.",
+    "observation": "Primary method at 0.10 BPP; quality is conditional on successful embedding.",
+    "metric": "class, psnr",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "d1063ab9f10c019334e93a5d39b4fcbbc6c34ecb937d4534f93c229c72baead2"
+  },
+  {
+    "id": "D4-046",
+    "path": "day4/classwise/ssim_by_class.png",
+    "day": "Day 4",
+    "category": "Classwise",
+    "title": "Ssim By Class",
+    "description": "1777 recorded observations in the source table.",
+    "observation": "Primary method at 0.10 BPP; quality is conditional on successful embedding.",
+    "metric": "class, ssim",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "bdf587d1477bb8c0811a84554328a7bc6b2e2bec67f047e3c2db3790ab8e60fe"
+  },
+  {
+    "id": "D4-047",
+    "path": "day4/classwise/metadata_bpp_by_class.png",
+    "day": "Day 4",
+    "category": "Classwise",
+    "title": "Metadata Bpp By Class",
+    "description": "1777 recorded observations in the source table.",
+    "observation": "Primary method at 0.10 BPP; quality is conditional on successful embedding.",
+    "metric": "class, metadata_bpp",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "4e4637b20eb3f3dfec88190d6f4783aa6752387a404e53742a8394999d5591d7"
+  },
+  {
+    "id": "D4-048",
+    "path": "day4/classwise/acceptance_by_class.png",
+    "day": "Day 4",
+    "category": "Classwise",
+    "title": "Acceptance By Class",
+    "description": "1789 recorded observations in the source table.",
+    "observation": "Primary method at 0.10 BPP; quality is conditional on successful embedding.",
+    "metric": "class, acceptance",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "acab94b6138dada7c4e1febdd0b65083b3f9ebac09968a9c9eeca8a0760e9502"
+  },
+  {
+    "id": "D4-049",
+    "path": "day4/predictor_comparison/prediction_mae_by_method.png",
+    "day": "Day 4",
+    "category": "Predictor Comparison",
+    "title": "Prediction Mae By Method",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Same covers and 0.10 BPP requests across frozen methods.",
+    "metric": "method, prediction_mae",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "787da2c806aa32e57537eefeb09a1157a22108f4a035b9f10410db7e1c51c876"
+  },
+  {
+    "id": "D4-050",
+    "path": "day4/predictor_comparison/prediction_rmse_by_method.png",
+    "day": "Day 4",
+    "category": "Predictor Comparison",
+    "title": "Prediction Rmse By Method",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Same covers and 0.10 BPP requests across frozen methods.",
+    "metric": "method, prediction_rmse",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "4419ee834ab3eb163ade746737a49e37e7b29fd0ca846435b2af2d3cf400fb7a"
+  },
+  {
+    "id": "D4-051",
+    "path": "day4/predictor_comparison/prediction_entropy_by_method.png",
+    "day": "Day 4",
+    "category": "Predictor Comparison",
+    "title": "Prediction Entropy By Method",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Same covers and 0.10 BPP requests across frozen methods.",
+    "metric": "method, prediction_entropy",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "702093486f389affb631cb4a6302a94c057874cc2d2b0a15550be1283f6d2f8c"
+  },
+  {
+    "id": "D4-052",
+    "path": "day4/predictor_comparison/max_user_bpp_by_method.png",
+    "day": "Day 4",
+    "category": "Predictor Comparison",
+    "title": "Max User Bpp By Method",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Same covers and 0.10 BPP requests across frozen methods.",
+    "metric": "method, max_user_bpp",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "1adc9d8e09d86f274774c92804376ca02886b5890ee4f234769a16fc1771c4f8"
+  },
+  {
+    "id": "D4-053",
+    "path": "day4/predictor_comparison/metadata_bpp_by_method.png",
+    "day": "Day 4",
+    "category": "Predictor Comparison",
+    "title": "Metadata Bpp By Method",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Same covers and 0.10 BPP requests across frozen methods.",
+    "metric": "method, metadata_bpp",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "989e3565114c3b78fd1fa8bf55ce3a66cd496898f81555bc130733fbbf0acaac"
+  },
+  {
+    "id": "D4-054",
+    "path": "day4/predictor_comparison/file_growth_bytes_by_method.png",
+    "day": "Day 4",
+    "category": "Predictor Comparison",
+    "title": "File Growth Bytes By Method",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Same covers and 0.10 BPP requests across frozen methods.",
+    "metric": "method, file_growth_bytes",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "274ac5562c15ebc294ace45f506e8154150583e7f3eefa0e369dd5acebcf4661"
+  },
+  {
+    "id": "D4-055",
+    "path": "day4/predictor_comparison/extract_seconds_by_method.png",
+    "day": "Day 4",
+    "category": "Predictor Comparison",
+    "title": "Extract Seconds By Method",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Same covers and 0.10 BPP requests across frozen methods.",
+    "metric": "method, extract_seconds",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "cbfcf52bc50ac981680b0678250af77946b96e789f30d1c09271d934a6972381"
+  },
+  {
+    "id": "D4-056",
+    "path": "day4/reversibility/references_preserved_by_method.png",
+    "day": "Day 4",
+    "category": "Reversibility",
+    "title": "References Preserved By Method",
+    "description": "2768 recorded observations in the source table.",
+    "observation": "Exact invariants and recovery errors among accepted cases.",
+    "metric": "method, references_preserved",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "a56a951e52226e0cb375c60af78db1b47fa1af7a8472d0c8719ba26236cb5ef1"
+  },
+  {
+    "id": "D4-057",
+    "path": "day4/reversibility/hia_preserved_by_method.png",
+    "day": "Day 4",
+    "category": "Reversibility",
+    "title": "Hia Preserved By Method",
+    "description": "2768 recorded observations in the source table.",
+    "observation": "Exact invariants and recovery errors among accepted cases.",
+    "metric": "method, hia_preserved",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "a2154aceeff3cc0f7325004317bfb1eb65848e5da7c989406701ac9fee6ef8b9"
+  },
+  {
+    "id": "D4-058",
+    "path": "day4/reversibility/pixel_mismatches_by_method.png",
+    "day": "Day 4",
+    "category": "Reversibility",
+    "title": "Pixel Mismatches By Method",
+    "description": "2768 recorded observations in the source table.",
+    "observation": "Exact invariants and recovery errors among accepted cases.",
+    "metric": "method, pixel_mismatches",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "7070b8c23935e7eed7bd9e223e5117ec060ff43a4952eb84a71bf9819ae313b7"
+  },
+  {
+    "id": "D4-059",
+    "path": "day4/reversibility/payload_bit_error_rate_by_method.png",
+    "day": "Day 4",
+    "category": "Reversibility",
+    "title": "Payload Bit Error Rate By Method",
+    "description": "2768 recorded observations in the source table.",
+    "observation": "Exact invariants and recovery errors among accepted cases.",
+    "metric": "method, payload_bit_error_rate",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "b1be0d5440a3897aac7551cdda6c4f287f2d75cfcfa2cd26f3816e5fad210439"
+  },
+  {
+    "id": "D4-060",
+    "path": "day4/capacity/scatter_safe_bpp_gross_bpp.png",
+    "day": "Day 4",
+    "category": "Capacity",
+    "title": "Scatter Safe Bpp Gross Bpp",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Measured 0.10-BPP accepted cases in the matched cohort.",
+    "metric": "safe_bpp, gross_bpp, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "938ca9df2e5724035179dbfcef437630ab41f1c6b44243bcd3302cb6fc89be87"
+  },
+  {
+    "id": "D4-061",
+    "path": "day4/capacity/scatter_user_bpp_embedded_bpp.png",
+    "day": "Day 4",
+    "category": "Capacity",
+    "title": "Scatter User Bpp Embedded Bpp",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Measured 0.10-BPP accepted cases in the matched cohort.",
+    "metric": "user_bpp, embedded_bpp, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "42e4ac25a29456a1330dbe0c3b0d6622621f136623809010e2c196ca74e08636"
+  },
+  {
+    "id": "D4-062",
+    "path": "day4/capacity/scatter_original_png_bytes_stego_png_bytes.png",
+    "day": "Day 4",
+    "category": "Capacity",
+    "title": "Scatter Original Png Bytes Stego Png Bytes",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Measured 0.10-BPP accepted cases in the matched cohort.",
+    "metric": "original_png_bytes, stego_png_bytes, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "2224768daf657375edec4682206373ce19a9eb1c0b3b075841f9a5ab7121f74b"
+  },
+  {
+    "id": "D4-063",
+    "path": "day4/capacity/scatter_raw_map_bytes_compressed_map_bytes.png",
+    "day": "Day 4",
+    "category": "Capacity",
+    "title": "Scatter Raw Map Bytes Compressed Map Bytes",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Measured 0.10-BPP accepted cases in the matched cohort.",
+    "metric": "raw_map_bytes, compressed_map_bytes, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "4969215a9d19ce4bb99fb880b590fd8662c77042ff8f6130d106689e643cbade"
+  },
+  {
+    "id": "D4-064",
+    "path": "day4/capacity/scatter_metadata_bpp_max_user_bpp.png",
+    "day": "Day 4",
+    "category": "Capacity",
+    "title": "Scatter Metadata Bpp Max User Bpp",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Measured 0.10-BPP accepted cases in the matched cohort.",
+    "metric": "metadata_bpp, max_user_bpp, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "814bb37bb03a8055d30ccdad025181a8dceb0920daec31f6f0f5981f33609322"
+  },
+  {
+    "id": "D4-065",
+    "path": "day4/capacity/scatter_utilization_file_growth_bytes.png",
+    "day": "Day 4",
+    "category": "Capacity",
+    "title": "Scatter Utilization File Growth Bytes",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Measured 0.10-BPP accepted cases in the matched cohort.",
+    "metric": "utilization, file_growth_bytes, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "e0e84dc805dc0c8275b4a7db66ae72ba9745f24238e3f9509a25c464202b3bfd"
+  },
+  {
+    "id": "D4-066",
+    "path": "day4/runtime/scatter_user_bpp_extract_seconds.png",
+    "day": "Day 4",
+    "category": "Runtime",
+    "title": "Scatter User Bpp Extract Seconds",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Measured 0.10-BPP accepted cases in the matched cohort.",
+    "metric": "user_bpp, extract_seconds, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "f12d2e1c147a2790b5b3523df8707e7d603f38ca3f993d447400a81852aa4271"
+  },
+  {
+    "id": "D4-067",
+    "path": "day4/runtime/scatter_pixels_embed_seconds.png",
+    "day": "Day 4",
+    "category": "Runtime",
+    "title": "Scatter Pixels Embed Seconds",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Measured 0.10-BPP accepted cases in the matched cohort.",
+    "metric": "pixels, embed_seconds, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "0751228a5ec577fd2e22c77c774b2423c73a9dc5f3622701b470c4f146e0130e"
+  },
+  {
+    "id": "D4-068",
+    "path": "day4/capacity/ecdf_max_user_bpp.png",
+    "day": "Day 4",
+    "category": "Capacity",
+    "title": "Ecdf Max User Bpp",
+    "description": "1789 recorded observations in the source table.",
+    "observation": "Whole-byte, envelope-adjusted user capacity for the primary method.",
+    "metric": "max_user_bpp",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "817fa789b50e1c3a3a8fd802bfdb84d0d29fc12098193b87e85c997fc1a62d9b"
+  },
+  {
+    "id": "D4-069",
+    "path": "day4/runtime/predict_seconds_by_resolution_method.png",
+    "day": "Day 4",
+    "category": "Runtime",
+    "title": "Predict Seconds By Resolution Method",
+    "description": "2077 recorded observations in the source table.",
+    "observation": "Observed runtime by native cover resolution at 0.10 BPP.",
+    "metric": "resolution, predict_seconds, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "9bb0d7daee21e042c231f0be2cfa9ffcfa30729b99054a8557ce7ce74488fce2"
+  },
+  {
+    "id": "D4-070",
+    "path": "day4/runtime/region_seconds_by_resolution_method.png",
+    "day": "Day 4",
+    "category": "Runtime",
+    "title": "Region Seconds By Resolution Method",
+    "description": "2077 recorded observations in the source table.",
+    "observation": "Observed runtime by native cover resolution at 0.10 BPP.",
+    "metric": "resolution, region_seconds, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "8e691b361a12f0cccc0a66fa4fb06846c24f5188d32f7c023a8af3a08dd0cd20"
+  },
+  {
+    "id": "D4-071",
+    "path": "day4/runtime/capacity_seconds_by_resolution_method.png",
+    "day": "Day 4",
+    "category": "Runtime",
+    "title": "Capacity Seconds By Resolution Method",
+    "description": "2077 recorded observations in the source table.",
+    "observation": "Observed runtime by native cover resolution at 0.10 BPP.",
+    "metric": "resolution, capacity_seconds, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "72c0cf9067c2e8a9f45d211160a7128905889749c444553c589d730d4c38f6cb"
+  },
+  {
+    "id": "D4-072",
+    "path": "day4/runtime/extract_seconds_by_resolution_method.png",
+    "day": "Day 4",
+    "category": "Runtime",
+    "title": "Extract Seconds By Resolution Method",
+    "description": "2065 recorded observations in the source table.",
+    "observation": "Observed runtime by native cover resolution at 0.10 BPP.",
+    "metric": "resolution, extract_seconds, method",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "5c3788460607205ea0146114a1e93808bee828a025630d42fe902418a0b0afe0"
+  },
+  {
+    "id": "D4-073",
+    "path": "day4/regions/area_by_region.png",
+    "day": "Day 4",
+    "category": "Computational regions",
+    "title": "Area By Region",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Computational regions, matched covers and 0.10 BPP.",
+    "metric": "area_by_region",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "b87a4ca0c3f7038ef3e14ab6d9a7652a89ad6701c880fe4f301a842010e00c3b"
+  },
+  {
+    "id": "D4-074",
+    "path": "day4/regions/safe_by_region.png",
+    "day": "Day 4",
+    "category": "Computational regions",
+    "title": "Safe By Region",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Computational regions, matched covers and 0.10 BPP.",
+    "metric": "safe_by_region",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "416441d12102c5b29dea8a8824326898727c6eb255c6e8fcefc9b63532559db3"
+  },
+  {
+    "id": "D4-075",
+    "path": "day4/regions/payload_by_region.png",
+    "day": "Day 4",
+    "category": "Computational regions",
+    "title": "Payload By Region",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Computational regions, matched covers and 0.10 BPP.",
+    "metric": "payload_by_region",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "b72f248650584d3e09963c6350f388ff408b7799c2140cca97ada3cb77f27191"
+  },
+  {
+    "id": "D4-076",
+    "path": "day4/regions/modified_by_region.png",
+    "day": "Day 4",
+    "category": "Computational regions",
+    "title": "Modified By Region",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Computational regions, matched covers and 0.10 BPP.",
+    "metric": "modified_by_region",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "f4f612268e1724c7f63950e8781e219449f1958d2fff762484fcf1f5339893ea"
+  },
+  {
+    "id": "D4-077",
+    "path": "day4/regions/mae_by_region.png",
+    "day": "Day 4",
+    "category": "Computational regions",
+    "title": "Mae By Region",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Computational regions, matched covers and 0.10 BPP.",
+    "metric": "mae_by_region",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "e8e93999f1aaa17f0695e10db4aa8dbfa416dfa4e75e4ef8cf1ac4f6d0479570"
+  },
+  {
+    "id": "D4-078",
+    "path": "day4/regions/prediction_mae_by_region.png",
+    "day": "Day 4",
+    "category": "Computational regions",
+    "title": "Prediction Mae By Region",
+    "description": "324 recorded observations in the source table.",
+    "observation": "Computational regions, matched covers and 0.10 BPP.",
+    "metric": "prediction_mae_by_region",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "e0232522a4558623e474c7ee2fa42daa352c25fa25c7895fb0d32b69e624e6fc"
+  },
+  {
+    "id": "D4-079",
+    "path": "day4/regions/class_area_share.png",
+    "day": "Day 4",
+    "category": "Computational regions",
+    "title": "Class Area Share",
+    "description": "1777 recorded observations in the source table.",
+    "observation": "Primary accepted covers at requested 0.10 BPP.",
+    "metric": "LIA, MIA, HIA",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "7566cd47174f0960fed3c2ee80772620bed618d3205987962bff31940502b053"
+  },
+  {
+    "id": "D4-080",
+    "path": "day4/statistical_analysis/paired_extract_seconds.png",
+    "day": "Day 4",
+    "category": "Statistical Analysis",
+    "title": "Paired Extract Seconds",
+    "description": "8 recorded observations in the source table.",
+    "observation": "Bootstrap resamples distinct matched cover groups.",
+    "metric": "extract_seconds",
+    "source": "Day 4 \u00b7 paired_statistics.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "a8e36e38a7497e1ae936c2c5b39036a49824898b107df1dffc658fa9ee2d33f0"
+  },
+  {
+    "id": "D4-081",
+    "path": "day4/statistical_analysis/paired_max_user_bpp.png",
+    "day": "Day 4",
+    "category": "Statistical Analysis",
+    "title": "Paired Max User Bpp",
+    "description": "8 recorded observations in the source table.",
+    "observation": "Bootstrap resamples distinct matched cover groups.",
+    "metric": "max_user_bpp",
+    "source": "Day 4 \u00b7 paired_statistics.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "2bf28249fbe26cb3e598102756a832c8cc47cb1133d85845bc3c120aac3f9a72"
+  },
+  {
+    "id": "D4-082",
+    "path": "day4/statistical_analysis/paired_metadata_bpp.png",
+    "day": "Day 4",
+    "category": "Statistical Analysis",
+    "title": "Paired Metadata Bpp",
+    "description": "8 recorded observations in the source table.",
+    "observation": "Bootstrap resamples distinct matched cover groups.",
+    "metric": "metadata_bpp",
+    "source": "Day 4 \u00b7 paired_statistics.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "b9e76eee6662e9019b6b4c9e863dd86ba89c65e700f465db33be2385ef3f0432"
+  },
+  {
+    "id": "D4-083",
+    "path": "day4/statistical_analysis/paired_mse.png",
+    "day": "Day 4",
+    "category": "Statistical Analysis",
+    "title": "Paired Mse",
+    "description": "8 recorded observations in the source table.",
+    "observation": "Bootstrap resamples distinct matched cover groups.",
+    "metric": "mse",
+    "source": "Day 4 \u00b7 paired_statistics.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "12076f7eb55639a91b077e3ad655b071cb36afb7b0c7368a5dcdce005584da53"
+  },
+  {
+    "id": "D4-084",
+    "path": "day4/statistical_analysis/paired_psnr.png",
+    "day": "Day 4",
+    "category": "Statistical Analysis",
+    "title": "Paired Psnr",
+    "description": "8 recorded observations in the source table.",
+    "observation": "Bootstrap resamples distinct matched cover groups.",
+    "metric": "psnr",
+    "source": "Day 4 \u00b7 paired_statistics.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "c759ebb31ba676d9873751a5fc78c69500d6576d2f0fac0fe56363483f11a003"
+  },
+  {
+    "id": "D4-085",
+    "path": "day4/statistical_analysis/pareto_max_user_bpp_mse.png",
+    "day": "Day 4",
+    "category": "Statistical Analysis",
+    "title": "Pareto Max User Bpp Mse",
+    "description": "9 recorded observations in the source table.",
+    "observation": "Nondominated method means at 0.10 BPP, conditional on acceptance.",
+    "metric": "max_user_bpp, mse",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "f1fc11188f181a1cc6c119813bedc0594baa1e7d6a5e2ac83a3bca041db881c2"
+  },
+  {
+    "id": "D4-086",
+    "path": "day4/statistical_analysis/pareto_max_user_bpp_metadata_bpp.png",
+    "day": "Day 4",
+    "category": "Statistical Analysis",
+    "title": "Pareto Max User Bpp Metadata Bpp",
+    "description": "9 recorded observations in the source table.",
+    "observation": "Nondominated method means at 0.10 BPP, conditional on acceptance.",
+    "metric": "max_user_bpp, metadata_bpp",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "54e3215739c79f0eb3b8b238d9b8e6cf7f5d66fbb8828b926a8251eebb8fb5ec"
+  },
+  {
+    "id": "D4-087",
+    "path": "day4/statistical_analysis/pareto_extract_seconds_mse.png",
+    "day": "Day 4",
+    "category": "Statistical Analysis",
+    "title": "Pareto Extract Seconds Mse",
+    "description": "9 recorded observations in the source table.",
+    "observation": "Nondominated method means at 0.10 BPP, conditional on acceptance.",
+    "metric": "extract_seconds, mse",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "da81bbc9ae8b5f495082d8f994685e2a943eabb11f59a4a3d17781e7f2737e84"
+  },
+  {
+    "id": "D4-088",
+    "path": "day4/statistical_analysis/pareto_max_user_bpp_hia_preserved.png",
+    "day": "Day 4",
+    "category": "Statistical Analysis",
+    "title": "Pareto Max User Bpp Hia Preserved",
+    "description": "9 recorded observations in the source table.",
+    "observation": "Nondominated method means at 0.10 BPP, conditional on acceptance.",
+    "metric": "max_user_bpp, hia_preserved",
+    "source": "Day 4 \u00b7 independent_test/cases.csv",
+    "format": "png",
+    "privacy": "aggregate",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "f23a00cc2aa9494c7baf8ff54cd34bb64f4d6252aa8d59155906a9d1e5895f67"
+  },
+  {
+    "id": "D4-098",
+    "path": "day4/synthetic_examples/synthetic_text.png",
+    "day": "Day 4",
+    "category": "Synthetic Examples",
+    "title": "Synthetic Text",
+    "description": "1 recorded observations in the source table.",
+    "observation": "Saved validation PNG round trip with computational regions.",
+    "metric": "original, stego, recovered, region, distortion",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "synthetic",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "cafc53ca962d9a33afc4e34ed3b52953f3b039e8edc15481c8920f046545a714"
+  },
+  {
+    "id": "D4-099",
+    "path": "day4/synthetic_examples/synthetic_image.png",
+    "day": "Day 4",
+    "category": "Synthetic Examples",
+    "title": "Synthetic Image",
+    "description": "1 recorded observations in the source table.",
+    "observation": "Saved validation PNG round trip with computational regions.",
+    "metric": "original, stego, recovered, region, distortion",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "synthetic",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "c0b89ac9534f4f824fb639e804b5546130f758899a195a77e6a9bea826c0cc1b"
+  },
+  {
+    "id": "D4-100",
+    "path": "day4/synthetic_examples/synthetic_report.png",
+    "day": "Day 4",
+    "category": "Synthetic Examples",
+    "title": "Synthetic Report",
+    "description": "1 recorded observations in the source table.",
+    "observation": "Saved validation PNG round trip with computational regions.",
+    "metric": "original, stego, recovered, region, distortion",
+    "source": "Day 4 \u00b7 payload_cases.csv",
+    "format": "png",
+    "privacy": "synthetic",
+    "profiles": [
+      "local",
+      "demo"
+    ],
+    "download": true,
+    "sha256": "9ff9f3aa80cdd804ead8646c38f892d16b9dc0a07b46b1069776e8cf9a1976cb"
+  },
+  {
+    "id": "d5-bounded-intensity-surface",
+    "path": "day5/bounded-intensity-surface.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Bounded Intensity Surface",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "c202bbd0af2a3c842068b92dcb9aad563291367d831b27d2a0ec597b49b43d0c"
+  },
+  {
+    "id": "d5-capacity-rejected",
+    "path": "day5/capacity-rejected.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Capacity Rejected",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "ebb4abf13f6c2c43e2ddf3e92332e0892889e9c86fff1a0852556518d4341c82"
+  },
+  {
+    "id": "d5-capacity",
+    "path": "day5/capacity.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Capacity",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "e6fedd1759adb70ee516d532af623a6c26bee4829dd7669d2a3a9145ee87a50c"
+  },
+  {
+    "id": "d5-computed-regions",
+    "path": "day5/computed-regions.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Computed Regions",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "2252786054dad7af683b402b2db17aef2853372c02eb8f34f9866f358ab79689"
+  },
+  {
+    "id": "d5-corrupt-rejected",
+    "path": "day5/corrupt-rejected.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Corrupt Rejected",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "f5f16ea971c007e2d2e08aef488cc88cceb9b2f08436331c5fdaf98e4c02ee4a"
+  },
+  {
+    "id": "d5-dataset",
+    "path": "day5/dataset.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Dataset",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "c209d82041775af423359f727805211397c70f1c6390fb27a582a4e05d4043e2"
+  },
+  {
+    "id": "d5-dual-cnn-recovery",
+    "path": "day5/dual-cnn-recovery.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Dual Cnn Recovery",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "6e8cfdd92db2c4a73b6d14baea1136814ef5983aac0e948cbb22d273671e3535"
+  },
+  {
+    "id": "d5-evaluation",
+    "path": "day5/evaluation.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Evaluation",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "5353646aa5e769a2c2b8f951ccbd477d38d3ce8eecb4bb219315d53cdaf5e190"
+  },
+  {
+    "id": "d5-gallery",
+    "path": "day5/gallery.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Gallery",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "9eb8869c30cfea5ded7ee3edde7a1fff50886a03b27fd8913f67eb2beb13bf03"
+  },
+  {
+    "id": "d5-image-embedded",
+    "path": "day5/image-embedded.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Image Embedded",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "cd2a390315f9655fab7aff2ba689c92ccdf51cf9aa1fc67b9be3104c212c9b86"
+  },
+  {
+    "id": "d5-image-recovered",
+    "path": "day5/image-recovered.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Image Recovered",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "41a801501ef10130c9e948d348dad6056bd600a9a9c93d25af54df18bfb368fe"
+  },
+  {
+    "id": "d5-landing",
+    "path": "day5/landing.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Landing",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "daa67c61e2690615ab3610aa6e061271a3866eda5b58c2d32a509189399b7f6f"
+  },
+  {
+    "id": "d5-light-landing",
+    "path": "day5/light-landing.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Light Landing",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "ea46b5f98be51239e7398318296833f9658bd4a3d88b06ca4698203f0d08ff36"
+  },
+  {
+    "id": "d5-methods",
+    "path": "day5/methods.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Methods",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "29f94ae6d27e2ee531e4899038ff38e91db1cad8470f4a3a363d3eae44bd33aa"
+  },
+  {
+    "id": "d5-mobile-navigation",
+    "path": "day5/mobile-navigation.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Mobile Navigation",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 390 \u00d7 844 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "b28dfc0c2a4cedf1bdff806f92379b34e9f6ee2e9e797884b3ae7b3bcf5269fc"
+  },
+  {
+    "id": "d5-mobile-text",
+    "path": "day5/mobile-text.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Mobile Text",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 390 \u00d7 844 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "c38df297ae017d8d5cfb7658b22605cea2ae9f8b84ed0749bb38f12d2d8c7915"
+  },
+  {
+    "id": "d5-models",
+    "path": "day5/models.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Models",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "fc822836b754dc3604bded02e4a2629199ec2a3ff72a4ab0403de1c40668164c"
+  },
+  {
+    "id": "d5-native-upload-verified",
+    "path": "day5/native-upload-verified.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Native Upload Verified",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "8b37fb58e5c5dfd541d98f1c35f6251c3528b7bcf93b2c3a8af73464d1d4410f"
+  },
+  {
+    "id": "d5-overview",
+    "path": "day5/overview.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Overview",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "e8bf41f043252cc6271923ea2f484b9c53eae4ed209ab41ba80aef984abade8b"
+  },
+  {
+    "id": "d5-public-demo",
+    "path": "day5/public-demo.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Public Demo",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "27829b3306810db81bba09bf75399de7adf320b82c387ccd05b1978584708138"
+  },
+  {
+    "id": "d5-report-extracted",
+    "path": "day5/report-extracted.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Report Extracted",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "bf9654e1ff37b02e9d03b62a20964770fb82abbd718c63de079f099b29002623"
+  },
+  {
+    "id": "d5-report-reviewed",
+    "path": "day5/report-reviewed.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Report Reviewed",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "32c22a3fc07a6125998b8f4fc0ae231d81e3f16b53e1c8c6a6a2479d7a19a2f1"
+  },
+  {
+    "id": "d5-settings",
+    "path": "day5/settings.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Settings",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "4fce9d15b4507eb78d45a2e0307e91dfd3635d2024bbe01da18ccd7d611a7bf5"
+  },
+  {
+    "id": "d5-tablet-overview",
+    "path": "day5/tablet-overview.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Tablet Overview",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 820 \u00d7 1024 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "b178a9ea0dabe9f27bd21a006fa067d3404d585c7695fb7a4cd18f8a24fe5f76"
+  },
+  {
+    "id": "d5-text-exact",
+    "path": "day5/text-exact.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Text Exact",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "7651851ac8b240492795e19682d42cebb18ea9b333c3dcb141d80a9d92f5f3a9"
+  },
+  {
+    "id": "d5-text-extracted",
+    "path": "day5/text-extracted.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Text Extracted",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "a8aca3158ece15f0584281e5722512f0a9d9ca18394f3384f13edd52a3ea447e"
+  },
+  {
+    "id": "d5-training",
+    "path": "day5/training.png",
+    "day": "Day 5",
+    "category": "Application screenshots",
+    "title": "Training",
+    "description": "Recorded Chromium application state.",
+    "observation": "The verification captures use synthetic inputs or reviewed aggregates.",
+    "metric": "Screenshot dimensions 1280 \u00d7 720 pixels.",
+    "source": "artifacts/results/day5/screenshot-manifest.json",
+    "format": "png",
+    "privacy": "local-only",
+    "profiles": [
+      "local"
+    ],
+    "download": true,
+    "sha256": "f58e10241f52375b32bbff6ad1cbfa96d02e53c2d2ea2dd605b16fd228de2622"
+  }
+]

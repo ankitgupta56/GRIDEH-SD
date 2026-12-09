@@ -29,6 +29,7 @@ from grideh.payloads.service import embed_typed, fit_payload, png_bytes
 from grideh.rdh.codec import KEY, decode_header, prepare, recover_png
 
 from .assets import ROOT, SAMPLES, Registry, sample, sample_png, secret_sample
+from .gallery import Gallery
 from .imaging import analyze, change_metrics, details, file_png
 from .schemas import Approval, Generate, Options, Result
 from .security import MAX_FILE, Boundary, File, Problem, Store, WorkPool, bad_png, decode_png
@@ -481,6 +482,12 @@ def create_app(mode=None, registry=None, store=None):
             headers={"Content-Disposition": f'inline; filename="{value.name}"'},
         )
 
+    gallery = Gallery(mode)
+
+    @routes.get("/research/figures")
+    def historical_figures():
+        return gallery.listing()
+
     @routes.get("/research/{section}")
     async def research(section: str):
         if section not in {
@@ -504,16 +511,15 @@ def create_app(mode=None, registry=None, store=None):
         return json.loads(path.read_text(encoding="utf-8"))
 
     @routes.get("/research/figure/{figure_id}")
-    async def research_figure(figure_id: str):
-        registry_file = ROOT / "backend/research_data/gallery.json"
-        collection = (
-            json.loads(registry_file.read_text(encoding="utf-8")) if registry_file.is_file() else {}
-        )
-        for item in collection.get("figures", []):
-            if item["id"] == figure_id:
-                path = ROOT / "backend/research_data/figures" / f"{figure_id}.png"
-                if path.is_file():
-                    return Response(path.read_bytes(), media_type="image/png")
+    def research_figure(figure_id: str, thumbnail: bool = False, download: bool = False):
+        data = gallery.image(figure_id, thumbnail)
+        if data is not None:
+            disposition = "attachment" if download else "inline"
+            return Response(
+                data,
+                media_type="image/png",
+                headers={"Content-Disposition": f'{disposition}; filename="{figure_id}.png"'},
+            )
         raise Problem(
             "FIGURE_UNAVAILABLE",
             "The approved figure is unavailable.",
