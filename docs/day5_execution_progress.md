@@ -49,3 +49,7 @@
 - Provider failures and consent are verified with mocks. A live request
   requires an ignored configuration and explicit authorization.
 - Current closure is recorded in [final acceptance](day5_final_acceptance.md).
+- The ignored Gemini configuration and credential-free tracked template
+  were verified. One explicitly authorized fictional generation attempt
+  returned HTTP 502 with `REPORT_PROVIDER`. No report was produced for
+  user approval or recovery. No retry was sent.

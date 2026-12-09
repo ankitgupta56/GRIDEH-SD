@@ -22,5 +22,7 @@ pattern and bounded length. The demo profile disables Gemini.
 
 Controlled mocks verify consent rejection, absent configuration, invalid key,
 unsupported model, throttling, timeout, network failure and invalid response.
-The live test requires both configured credentials and separate authorization
-to send one fictional request.
+One authorized live request was attempted with configured credentials.
+The application returned HTTP 502 with `REPORT_PROVIDER` and no report.
+The sanitized error does not identify the provider or network cause.
+Another live attempt requires separate authorization.

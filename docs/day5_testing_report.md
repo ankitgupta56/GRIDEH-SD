@@ -48,3 +48,9 @@ missing files, thumbnails, figure navigation, fullscreen, downloads,
 computational region terminology, mock provider failures and chart exports.
 The final machine-readable reports are under
 `artifacts/results/day5/completion/`.
+
+The subsequent single authorized live Gemini test returned HTTP 502
+(`REPORT_PROVIDER`). The app exposed no underlying provider status or
+transport details. Since generation returned no report, the remaining
+live-report steps were not run. The offline report round trip remains
+verified. See `gemini-live/verification.json` under the completion results.
