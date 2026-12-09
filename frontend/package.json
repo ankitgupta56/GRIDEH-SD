@@ -1,0 +1,37 @@
+{
+  "name": "grideh-sd-studio",
+  "private": true,
+  "type": "module",
+  "version": "0.5.0",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "lint": "eslint src",
+    "test": "vitest run src",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5",
+    "lucide-react": "^0.577",
+    "plotly.js-dist-min": "^3",
+    "react": "^19",
+    "react-dom": "^19",
+    "react-router-dom": "^7",
+    "recharts": "^3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9",
+    "@playwright/test": "^1",
+    "@tailwindcss/vite": "^4",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^5",
+    "eslint": "^9",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "typescript-eslint": "^8",
+    "vite": "^7",
+    "vitest": "^5.1.2"
+  }
+}
