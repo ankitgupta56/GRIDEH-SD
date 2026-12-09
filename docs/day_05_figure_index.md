@@ -1,0 +1,19 @@
+# Day 5 figure index
+
+Chromium captured 27 application screenshots. They are local files under
+`artifacts/figures/day5/`. The manifest, including captured dimensions, is
+`artifacts/results/day5/screenshot-manifest.json`.
+
+| Coverage | PNG basenames |
+|---|---|
+| Landing and overview | landing, light-landing, overview, tablet-overview |
+| Text | text-exact, text-extracted, native-upload-verified |
+| Image | image-embedded, image-recovered |
+| Reports | report-reviewed, report-extracted |
+| Validation | capacity, capacity-rejected, corrupt-rejected |
+| Analysis and models | computed-regions, bounded-intensity-surface, models, dual-cnn-recovery |
+| Research | dataset, training, evaluation, gallery, methods |
+| Modes and responsive layout | public-demo, settings, mobile-navigation, mobile-text |
+
+The application inputs are synthetic. Research dashboard captures use
+reviewed aggregates from Days 2–4.

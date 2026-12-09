@@ -1,0 +1,37 @@
+# Day 5 execution progress
+
+- Phase 1 complete. Day 4 commit and local/remote main matched before work.
+  The preflight research suite passed 42 tests. The existing README and Day 1
+  document edits are outside the Day 5 staging scope.
+- Phases 2–5 partially implemented at the interruption. Backend modules,
+  reviewed aggregate exports, npm manifests and installed dependencies survived.
+  Frontend application files, API tests and browser verification were pending.
+- Phases 6–27 pending at resume. No Day 5 application, screenshots, or
+  publication had been verified at that checkpoint.
+
+## Completion checkpoints
+
+| Phase | Evidence recorded |
+|---|---|
+| 2 Architecture | React, Vite, Tailwind and FastAPI integrated through the same-origin API proxy. |
+| 3 Asset registry | All six available predictors passed exact synthetic recovery through the API. Chromium also exercised the dual CNN. |
+| 4 Application modes | Browser verified local research and isolated synthetic demo. |
+| 5 API | Upload middleware corrected; API integration tests passed. |
+| 6 Design system | Dark/light themes and desktop, tablet and mobile layouts captured in the browser. |
+| 7 Pages | Fifteen navigation destinations implemented. |
+| 8 Landing and overview | Synthetic phantom, workflow steps and verified aggregate cards are wired. |
+| 9 Text | Unicode embed, download, upload and recovery passed in Chromium. |
+| 10 Image | Synthetic RGB embed and exact cover and secret recovery passed. |
+| 11 Reports | Offline generation, session approval, embedding and extraction passed. |
+| 12 Recovery | Valid, oversized and malformed input workflows exercised. |
+| 13 Regions | Computed masks, grid and statistics displayed. |
+| 14 Comparisons | Slider, pixel preview, masks, intensity and prediction histograms implemented. |
+| 15–17 Analytics | Approved dataset, training and held-out aggregates render in browser. |
+| 18–19 Figures | 79 registered interactive aggregate views plus computed operational views. |
+| 20 Security | Origin, upload, expiry and demo checks exercised. Both scoped dependency audits reported zero known vulnerabilities. |
+| 21 API tests | Full Python suite passed 47 tests, including five API integration tests. |
+| 22 Browser tests | Eight Chromium tests and three frontend unit tests passed. TypeScript, lint and the production build passed. |
+| 23 Startup | Local and demo Windows launchers passed HTTP readiness and shutdown checks. |
+| 24 Outputs | Verified 27 browser screenshots and machine-readable reports in local artifact directories. |
+| 25 Documentation | Twelve Day 5 documents and this progress file recorded. |
+| 26–27 Publication and acceptance | Final source review, remote verification and acceptance recorded in the execution report. |

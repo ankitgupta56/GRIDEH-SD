@@ -1,0 +1,12 @@
+# Synthetic demo profile
+
+Set GRIDEH_APP_MODE=demo or use the demo launcher. This profile uses its
+own procedural covers and region parameters. It permits classical
+predictors and synthetic secrets, disables uploads, and recovers only
+session-owned stego artifacts created by the demo. Gemini generation
+is disabled in this mode.
+
+Research aggregates retain their original split labels and denominators.
+Demo previews are not examples from the medical dataset. Private fitted
+research assets are not required. The local demo was verified through
+real browser requests. Hosting and internet exposure were not attempted.
