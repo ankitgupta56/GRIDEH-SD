@@ -1,0 +1,65 @@
+{
+  "charts": [
+    {
+      "id": "request-acceptance",
+      "title": "Independent embedding requests",
+      "source": "docs/independent_test_results.md",
+      "scope": "20,482 requests across primary and matched methods",
+      "rows": [
+        {
+          "name": "Accepted and recovered",
+          "requests": 19032
+        },
+        {
+          "name": "Capacity rejected",
+          "requests": 1450
+        }
+      ],
+      "series": [
+        "requests"
+      ],
+      "unit": "requests",
+      "chart": "donut",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "integrity",
+      "title": "Independent recovery checks",
+      "source": "docs/day_04_report.md",
+      "scope": "19,032 accepted requests; HIA count applies to protected policies only",
+      "rows": [
+        {
+          "name": "Exact cover and payload",
+          "requests": 19032
+        },
+        {
+          "name": "Reference preserved",
+          "requests": 19032
+        },
+        {
+          "name": "Protected HIA preserved",
+          "requests": 18960
+        }
+      ],
+      "series": [
+        "requests"
+      ],
+      "unit": "requests",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    }
+  ],
+  "counts": {
+    "eligible": 17897,
+    "train": 14318,
+    "validation": 1790,
+    "test": 1789,
+    "requests": 20482,
+    "accepted": 19032,
+    "rejected": 1450,
+    "research_tests": 42,
+    "matched_covers": 36
+  }
+}

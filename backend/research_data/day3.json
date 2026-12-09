@@ -1,0 +1,184 @@
+{
+  "charts": [
+    {
+      "id": "day3-psnr",
+      "title": "Development method PSNR",
+      "source": "docs/rdh_baseline_comparison.md",
+      "scope": "24 development validation covers per method at requested 0.10 BPP",
+      "rows": [
+        {
+          "name": "A",
+          "psnr": 59.73847235
+        },
+        {
+          "name": "B",
+          "psnr": 59.5523534
+        },
+        {
+          "name": "C",
+          "psnr": 59.24560488
+        },
+        {
+          "name": "D",
+          "psnr": 59.60554441
+        },
+        {
+          "name": "E",
+          "psnr": 59.40637567
+        },
+        {
+          "name": "F",
+          "psnr": 59.109093
+        },
+        {
+          "name": "G",
+          "psnr": 59.17241253
+        },
+        {
+          "name": "H",
+          "psnr": 58.8618007
+        },
+        {
+          "name": "I",
+          "psnr": 59.40637567
+        }
+      ],
+      "series": [
+        "psnr"
+      ],
+      "unit": "dB",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "day3-ssim",
+      "title": "Development method SSIM",
+      "source": "docs/rdh_baseline_comparison.md",
+      "scope": "24 development validation covers per method at requested 0.10 BPP",
+      "rows": [
+        {
+          "name": "A",
+          "ssim": 0.99917741
+        },
+        {
+          "name": "B",
+          "ssim": 0.99916589
+        },
+        {
+          "name": "C",
+          "ssim": 0.99912081
+        },
+        {
+          "name": "D",
+          "ssim": 0.99914887
+        },
+        {
+          "name": "E",
+          "ssim": 0.99913096
+        },
+        {
+          "name": "F",
+          "ssim": 0.99908589
+        },
+        {
+          "name": "G",
+          "ssim": 0.99908211
+        },
+        {
+          "name": "H",
+          "ssim": 0.99903349
+        },
+        {
+          "name": "I",
+          "ssim": 0.99913096
+        }
+      ],
+      "series": [
+        "ssim"
+      ],
+      "unit": "SSIM",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "day3-metadata_bytes",
+      "title": "Development PNG recovery overhead",
+      "source": "docs/rdh_baseline_comparison.md",
+      "scope": "24 development validation covers per method at requested 0.10 BPP",
+      "rows": [
+        {
+          "name": "A",
+          "metadata_bytes": 2904.33333333
+        },
+        {
+          "name": "B",
+          "metadata_bytes": 2124.66666667
+        },
+        {
+          "name": "C",
+          "metadata_bytes": 2163.83333333
+        },
+        {
+          "name": "D",
+          "metadata_bytes": 2842.0
+        },
+        {
+          "name": "E",
+          "metadata_bytes": 2055.83333333
+        },
+        {
+          "name": "F",
+          "metadata_bytes": 2094.83333333
+        },
+        {
+          "name": "G",
+          "metadata_bytes": 1675.66666667
+        },
+        {
+          "name": "H",
+          "metadata_bytes": 1707.16666667
+        },
+        {
+          "name": "I",
+          "metadata_bytes": 2054.5
+        }
+      ],
+      "series": [
+        "metadata_bytes"
+      ],
+      "unit": "bytes",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "day3-region-fit",
+      "title": "Reference-only region fit silhouette",
+      "source": "docs/region_classification.md",
+      "scope": "5,760 training blocks per fitted size",
+      "rows": [
+        {
+          "name": 8,
+          "silhouette": 0.73300145
+        },
+        {
+          "name": 16,
+          "silhouette": 0.70514564
+        },
+        {
+          "name": 32,
+          "silhouette": 0.66978772
+        }
+      ],
+      "series": [
+        "silhouette"
+      ],
+      "unit": "silhouette",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    }
+  ]
+}

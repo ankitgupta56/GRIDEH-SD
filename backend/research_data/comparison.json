@@ -1,0 +1,630 @@
+{
+  "charts": [
+    {
+      "id": "matched-max_user_bpp",
+      "title": "Matched max user bpp",
+      "source": "docs/day4_predictor_comparison.md",
+      "scope": "36 matched covers per method at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "A",
+          "max_user_bpp": 0.40628539
+        },
+        {
+          "name": "B",
+          "max_user_bpp": 0.41825246
+        },
+        {
+          "name": "C",
+          "max_user_bpp": 0.41745309
+        },
+        {
+          "name": "D",
+          "max_user_bpp": 0.40656284
+        },
+        {
+          "name": "E",
+          "max_user_bpp": 0.41868869
+        },
+        {
+          "name": "F",
+          "max_user_bpp": 0.41790458
+        },
+        {
+          "name": "G",
+          "max_user_bpp": 0.42680879
+        },
+        {
+          "name": "H",
+          "max_user_bpp": 0.42640934
+        },
+        {
+          "name": "I",
+          "max_user_bpp": 0.45780902
+        }
+      ],
+      "series": [
+        "max_user_bpp"
+      ],
+      "unit": "bits/pixel",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "matched-psnr",
+      "title": "Matched psnr",
+      "source": "docs/day4_predictor_comparison.md",
+      "scope": "36 matched covers per method at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "A",
+          "psnr": 59.97608423
+        },
+        {
+          "name": "B",
+          "psnr": 59.70950804
+        },
+        {
+          "name": "C",
+          "psnr": 59.42323602
+        },
+        {
+          "name": "D",
+          "psnr": 59.92156628
+        },
+        {
+          "name": "E",
+          "psnr": 59.62296562
+        },
+        {
+          "name": "F",
+          "psnr": 59.33682011
+        },
+        {
+          "name": "G",
+          "psnr": 59.32377438
+        },
+        {
+          "name": "H",
+          "psnr": 59.03192674
+        },
+        {
+          "name": "I",
+          "psnr": 59.62296562
+        }
+      ],
+      "series": [
+        "psnr"
+      ],
+      "unit": "dB",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "matched-ssim",
+      "title": "Matched ssim",
+      "source": "docs/day4_predictor_comparison.md",
+      "scope": "36 matched covers per method at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "A",
+          "ssim": 0.99907438
+        },
+        {
+          "name": "B",
+          "ssim": 0.99904754
+        },
+        {
+          "name": "C",
+          "ssim": 0.99900116
+        },
+        {
+          "name": "D",
+          "ssim": 0.99906235
+        },
+        {
+          "name": "E",
+          "ssim": 0.99903108
+        },
+        {
+          "name": "F",
+          "ssim": 0.99898309
+        },
+        {
+          "name": "G",
+          "ssim": 0.99898716
+        },
+        {
+          "name": "H",
+          "ssim": 0.99893731
+        },
+        {
+          "name": "I",
+          "ssim": 0.99903108
+        }
+      ],
+      "series": [
+        "ssim"
+      ],
+      "unit": "SSIM",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "matched-mse",
+      "title": "Matched mse",
+      "source": "docs/day4_predictor_comparison.md",
+      "scope": "36 matched covers per method at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "A",
+          "mse": 0.06638793
+        },
+        {
+          "name": "B",
+          "mse": 0.07100348
+        },
+        {
+          "name": "C",
+          "mse": 0.07603416
+        },
+        {
+          "name": "D",
+          "mse": 0.06737722
+        },
+        {
+          "name": "E",
+          "mse": 0.07283926
+        },
+        {
+          "name": "F",
+          "mse": 0.07795647
+        },
+        {
+          "name": "G",
+          "mse": 0.08043055
+        },
+        {
+          "name": "H",
+          "mse": 0.08608011
+        },
+        {
+          "name": "I",
+          "mse": 0.07283926
+        }
+      ],
+      "series": [
+        "mse"
+      ],
+      "unit": "intensity\u00b2",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "matched-metadata_png_bytes",
+      "title": "Matched metadata png bytes",
+      "source": "docs/day4_predictor_comparison.md",
+      "scope": "36 matched covers per method at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "A",
+          "metadata_png_bytes": 2737.0
+        },
+        {
+          "name": "B",
+          "metadata_png_bytes": 2168.44444444
+        },
+        {
+          "name": "C",
+          "metadata_png_bytes": 2194.33333333
+        },
+        {
+          "name": "D",
+          "metadata_png_bytes": 2685.88888889
+        },
+        {
+          "name": "E",
+          "metadata_png_bytes": 2116.33333333
+        },
+        {
+          "name": "F",
+          "metadata_png_bytes": 2139.33333333
+        },
+        {
+          "name": "G",
+          "metadata_png_bytes": 1663.22222222
+        },
+        {
+          "name": "H",
+          "metadata_png_bytes": 1682.33333333
+        },
+        {
+          "name": "I",
+          "metadata_png_bytes": 2114.77777778
+        }
+      ],
+      "series": [
+        "metadata_png_bytes"
+      ],
+      "unit": "bytes",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "matched-prediction_mae",
+      "title": "Matched prediction mae",
+      "source": "docs/day4_predictor_comparison.md",
+      "scope": "36 matched covers per method at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "A",
+          "prediction_mae": 0.80291172
+        },
+        {
+          "name": "B",
+          "prediction_mae": 0.71382606
+        },
+        {
+          "name": "C",
+          "prediction_mae": 0.72479421
+        },
+        {
+          "name": "D",
+          "prediction_mae": 0.80291172
+        },
+        {
+          "name": "E",
+          "prediction_mae": 0.71382606
+        },
+        {
+          "name": "F",
+          "prediction_mae": 0.72479421
+        },
+        {
+          "name": "G",
+          "prediction_mae": 0.71382606
+        },
+        {
+          "name": "H",
+          "prediction_mae": 0.72479421
+        },
+        {
+          "name": "I",
+          "prediction_mae": 0.71382606
+        }
+      ],
+      "series": [
+        "prediction_mae"
+      ],
+      "unit": "intensity levels",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "matched-prediction_rmse",
+      "title": "Matched prediction rmse",
+      "source": "docs/day4_predictor_comparison.md",
+      "scope": "36 matched covers per method at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "A",
+          "prediction_rmse": 1.57302677
+        },
+        {
+          "name": "B",
+          "prediction_rmse": 1.33442727
+        },
+        {
+          "name": "C",
+          "prediction_rmse": 1.35784976
+        },
+        {
+          "name": "D",
+          "prediction_rmse": 1.57302677
+        },
+        {
+          "name": "E",
+          "prediction_rmse": 1.33442727
+        },
+        {
+          "name": "F",
+          "prediction_rmse": 1.35784976
+        },
+        {
+          "name": "G",
+          "prediction_rmse": 1.33442727
+        },
+        {
+          "name": "H",
+          "prediction_rmse": 1.35784976
+        },
+        {
+          "name": "I",
+          "prediction_rmse": 1.33442727
+        }
+      ],
+      "series": [
+        "prediction_rmse"
+      ],
+      "unit": "intensity levels",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "matched-prediction_entropy",
+      "title": "Matched prediction entropy",
+      "source": "docs/day4_predictor_comparison.md",
+      "scope": "36 matched covers per method at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "A",
+          "prediction_entropy": 1.74192851
+        },
+        {
+          "name": "B",
+          "prediction_entropy": 1.60072648
+        },
+        {
+          "name": "C",
+          "prediction_entropy": 1.61247737
+        },
+        {
+          "name": "D",
+          "prediction_entropy": 1.74192851
+        },
+        {
+          "name": "E",
+          "prediction_entropy": 1.60072648
+        },
+        {
+          "name": "F",
+          "prediction_entropy": 1.61247737
+        },
+        {
+          "name": "G",
+          "prediction_entropy": 1.60072648
+        },
+        {
+          "name": "H",
+          "prediction_entropy": 1.61247737
+        },
+        {
+          "name": "I",
+          "prediction_entropy": 1.60072648
+        }
+      ],
+      "series": [
+        "prediction_entropy"
+      ],
+      "unit": "bits",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "matched-embed_seconds",
+      "title": "Matched embed seconds",
+      "source": "docs/day4_predictor_comparison.md",
+      "scope": "36 matched covers per method at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "A",
+          "embed_seconds": 0.01187208
+        },
+        {
+          "name": "B",
+          "embed_seconds": 0.01176897
+        },
+        {
+          "name": "C",
+          "embed_seconds": 0.01162408
+        },
+        {
+          "name": "D",
+          "embed_seconds": 0.01145367
+        },
+        {
+          "name": "E",
+          "embed_seconds": 0.0109414
+        },
+        {
+          "name": "F",
+          "embed_seconds": 0.01117301
+        },
+        {
+          "name": "G",
+          "embed_seconds": 0.01131665
+        },
+        {
+          "name": "H",
+          "embed_seconds": 0.01083308
+        },
+        {
+          "name": "I",
+          "embed_seconds": 0.01222991
+        }
+      ],
+      "series": [
+        "embed_seconds"
+      ],
+      "unit": "seconds",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "matched-extract_seconds",
+      "title": "Matched extract seconds",
+      "source": "docs/day4_predictor_comparison.md",
+      "scope": "36 matched covers per method at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "A",
+          "extract_seconds": 0.00778414
+        },
+        {
+          "name": "B",
+          "extract_seconds": 0.00821225
+        },
+        {
+          "name": "C",
+          "extract_seconds": 0.00751658
+        },
+        {
+          "name": "D",
+          "extract_seconds": 0.00780556
+        },
+        {
+          "name": "E",
+          "extract_seconds": 0.00778717
+        },
+        {
+          "name": "F",
+          "extract_seconds": 0.00784306
+        },
+        {
+          "name": "G",
+          "extract_seconds": 0.00808808
+        },
+        {
+          "name": "H",
+          "extract_seconds": 0.00783597
+        },
+        {
+          "name": "I",
+          "extract_seconds": 0.00798276
+        }
+      ],
+      "series": [
+        "extract_seconds"
+      ],
+      "unit": "seconds",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "matched-file_growth_bytes",
+      "title": "Matched file growth bytes",
+      "source": "docs/day4_predictor_comparison.md",
+      "scope": "36 matched covers per method at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "A",
+          "file_growth_bytes": 8849.80555556
+        },
+        {
+          "name": "B",
+          "file_growth_bytes": 8461.83333333
+        },
+        {
+          "name": "C",
+          "file_growth_bytes": 8593.44444444
+        },
+        {
+          "name": "D",
+          "file_growth_bytes": 8827.02777778
+        },
+        {
+          "name": "E",
+          "file_growth_bytes": 8465.30555556
+        },
+        {
+          "name": "F",
+          "file_growth_bytes": 8579.41666667
+        },
+        {
+          "name": "G",
+          "file_growth_bytes": 8150.77777778
+        },
+        {
+          "name": "H",
+          "file_growth_bytes": 8256.02777778
+        },
+        {
+          "name": "I",
+          "file_growth_bytes": 8463.75
+        }
+      ],
+      "series": [
+        "file_growth_bytes"
+      ],
+      "unit": "bytes",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "paired-mse",
+      "title": "Paired MSE difference and bootstrap bounds",
+      "source": "docs/day4_statistical_analysis.md",
+      "scope": "36 matched similarity groups; 2,000 bootstrap draws",
+      "rows": [
+        {
+          "name": "B",
+          "mean_difference": 0.00461554,
+          "lower": 0.00285442,
+          "upper": 0.00658486
+        },
+        {
+          "name": "C",
+          "mean_difference": 0.00964622,
+          "lower": 0.00759738,
+          "upper": 0.01195114
+        },
+        {
+          "name": "D",
+          "mean_difference": 0.00098929,
+          "lower": 0.00012458,
+          "upper": 0.00242906
+        },
+        {
+          "name": "E",
+          "mean_difference": 0.00645132,
+          "lower": 0.00365226,
+          "upper": 0.00984554
+        },
+        {
+          "name": "F",
+          "mean_difference": 0.01156854,
+          "lower": 0.008461,
+          "upper": 0.01515009
+        },
+        {
+          "name": "G",
+          "mean_difference": 0.01404261,
+          "lower": 0.00726988,
+          "upper": 0.02275451
+        },
+        {
+          "name": "H",
+          "mean_difference": 0.01969218,
+          "lower": 0.01231374,
+          "upper": 0.02891137
+        },
+        {
+          "name": "I",
+          "mean_difference": 0.00645132,
+          "lower": 0.00356591,
+          "upper": 0.00983296
+        }
+      ],
+      "series": [
+        "mean_difference",
+        "lower",
+        "upper"
+      ],
+      "unit": "intensity\u00b2",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    }
+  ]
+}

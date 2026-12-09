@@ -1,0 +1,926 @@
+{
+  "charts": [
+    {
+      "id": "rate-acceptance",
+      "title": "Acceptance by requested payload rate",
+      "source": "docs/independent_test_results.md",
+      "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+      "rows": [
+        {
+          "name": "0.01",
+          "acceptance": 0.99944103
+        },
+        {
+          "name": "0.025",
+          "acceptance": 0.99944103
+        },
+        {
+          "name": "0.05",
+          "acceptance": 0.99944103
+        },
+        {
+          "name": "0.1",
+          "acceptance": 0.99329234
+        },
+        {
+          "name": "0.15",
+          "acceptance": 0.97037451
+        },
+        {
+          "name": "0.2",
+          "acceptance": 0.91950811
+        },
+        {
+          "name": "0.25",
+          "acceptance": 0.8451649
+        },
+        {
+          "name": "0.3",
+          "acceptance": 0.82057015
+        },
+        {
+          "name": "0.4",
+          "acceptance": 0.73113471
+        },
+        {
+          "name": "max",
+          "acceptance": 1.0
+        }
+      ],
+      "series": [
+        "acceptance"
+      ],
+      "unit": "fraction",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "rate-psnr",
+      "title": "Primary rate\u2013distortion: PSNR",
+      "source": "docs/independent_test_results.md",
+      "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+      "rows": [
+        {
+          "name": "0.01",
+          "psnr": 69.99487375
+        },
+        {
+          "name": "0.025",
+          "psnr": 66.10956616
+        },
+        {
+          "name": "0.05",
+          "psnr": 63.05134485
+        },
+        {
+          "name": "0.1",
+          "psnr": 59.9331084
+        },
+        {
+          "name": "0.15",
+          "psnr": 58.11750744
+        },
+        {
+          "name": "0.2",
+          "psnr": 56.87105325
+        },
+        {
+          "name": "0.25",
+          "psnr": 55.90744428
+        },
+        {
+          "name": "0.3",
+          "psnr": 55.12099666
+        },
+        {
+          "name": "0.4",
+          "psnr": 53.94727548
+        },
+        {
+          "name": "max",
+          "psnr": 54.00697541
+        }
+      ],
+      "series": [
+        "psnr"
+      ],
+      "unit": "dB",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "rate-ssim",
+      "title": "Primary rate\u2013distortion: SSIM",
+      "source": "docs/independent_test_results.md",
+      "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+      "rows": [
+        {
+          "name": "0.01",
+          "ssim": 0.99989676
+        },
+        {
+          "name": "0.025",
+          "ssim": 0.99974235
+        },
+        {
+          "name": "0.05",
+          "ssim": 0.99948684
+        },
+        {
+          "name": "0.1",
+          "ssim": 0.9990104
+        },
+        {
+          "name": "0.15",
+          "ssim": 0.99857191
+        },
+        {
+          "name": "0.2",
+          "ssim": 0.99813776
+        },
+        {
+          "name": "0.25",
+          "ssim": 0.99775646
+        },
+        {
+          "name": "0.3",
+          "ssim": 0.99734019
+        },
+        {
+          "name": "0.4",
+          "ssim": 0.99647423
+        },
+        {
+          "name": "max",
+          "ssim": 0.99645198
+        }
+      ],
+      "series": [
+        "ssim"
+      ],
+      "unit": "SSIM",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "rate-mse",
+      "title": "Primary rate\u2013distortion: MSE",
+      "source": "docs/independent_test_results.md",
+      "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+      "rows": [
+        {
+          "name": "0.01",
+          "mse": 0.00662456
+        },
+        {
+          "name": "0.025",
+          "mse": 0.01620116
+        },
+        {
+          "name": "0.05",
+          "mse": 0.03276643
+        },
+        {
+          "name": "0.1",
+          "mse": 0.06706327
+        },
+        {
+          "name": "0.15",
+          "mse": 0.10166505
+        },
+        {
+          "name": "0.2",
+          "mse": 0.13518752
+        },
+        {
+          "name": "0.25",
+          "mse": 0.16867992
+        },
+        {
+          "name": "0.3",
+          "mse": 0.20208346
+        },
+        {
+          "name": "0.4",
+          "mse": 0.26443417
+        },
+        {
+          "name": "max",
+          "mse": 0.26935928
+        }
+      ],
+      "series": [
+        "mse"
+      ],
+      "unit": "intensity\u00b2",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "rate-rmse",
+      "title": "Primary rate\u2013distortion: RMSE",
+      "source": "docs/independent_test_results.md",
+      "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+      "rows": [
+        {
+          "name": "0.01",
+          "rmse": 0.0810204
+        },
+        {
+          "name": "0.025",
+          "rmse": 0.1267276
+        },
+        {
+          "name": "0.05",
+          "rmse": 0.18022646
+        },
+        {
+          "name": "0.1",
+          "rmse": 0.25796244
+        },
+        {
+          "name": "0.15",
+          "rmse": 0.31777672
+        },
+        {
+          "name": "0.2",
+          "rmse": 0.36663254
+        },
+        {
+          "name": "0.25",
+          "rmse": 0.4095967
+        },
+        {
+          "name": "0.3",
+          "rmse": 0.44836971
+        },
+        {
+          "name": "0.4",
+          "rmse": 0.5130691
+        },
+        {
+          "name": "max",
+          "rmse": 0.51426144
+        }
+      ],
+      "series": [
+        "rmse"
+      ],
+      "unit": "intensity",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "rate-user_bpp",
+      "title": "Realized user BPP",
+      "source": "docs/independent_test_results.md",
+      "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+      "rows": [
+        {
+          "name": "0.01",
+          "user_bpp": 0.00998142
+        },
+        {
+          "name": "0.025",
+          "user_bpp": 0.02499388
+        },
+        {
+          "name": "0.05",
+          "user_bpp": 0.04998874
+        },
+        {
+          "name": "0.1",
+          "user_bpp": 0.09997838
+        },
+        {
+          "name": "0.15",
+          "user_bpp": 0.14999165
+        },
+        {
+          "name": "0.2",
+          "user_bpp": 0.19998142
+        },
+        {
+          "name": "0.25",
+          "user_bpp": 0.24999945
+        },
+        {
+          "name": "0.3",
+          "user_bpp": 0.29998854
+        },
+        {
+          "name": "0.4",
+          "user_bpp": 0.39999154
+        },
+        {
+          "name": "max",
+          "user_bpp": 0.40071158
+        }
+      ],
+      "series": [
+        "user_bpp"
+      ],
+      "unit": "bits/pixel",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "rate-metadata_bpp",
+      "title": "Recovery metadata cost",
+      "source": "docs/independent_test_results.md",
+      "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+      "rows": [
+        {
+          "name": "0.01",
+          "metadata_bpp": 0.02629234
+        },
+        {
+          "name": "0.025",
+          "metadata_bpp": 0.03391367
+        },
+        {
+          "name": "0.05",
+          "metadata_bpp": 0.04814588
+        },
+        {
+          "name": "0.1",
+          "metadata_bpp": 0.0808634
+        },
+        {
+          "name": "0.15",
+          "metadata_bpp": 0.11304469
+        },
+        {
+          "name": "0.2",
+          "metadata_bpp": 0.13466455
+        },
+        {
+          "name": "0.25",
+          "metadata_bpp": 0.14862234
+        },
+        {
+          "name": "0.3",
+          "metadata_bpp": 0.16825881
+        },
+        {
+          "name": "0.4",
+          "metadata_bpp": 0.19475452
+        },
+        {
+          "name": "max",
+          "metadata_bpp": 0.2439882
+        }
+      ],
+      "series": [
+        "metadata_bpp"
+      ],
+      "unit": "bits/pixel",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "rate-file_growth_bytes",
+      "title": "Actual PNG file growth",
+      "source": "docs/independent_test_results.md",
+      "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+      "rows": [
+        {
+          "name": "0.01",
+          "file_growth_bytes": 1805.52404922
+        },
+        {
+          "name": "0.025",
+          "file_growth_bytes": 3220.05480984
+        },
+        {
+          "name": "0.05",
+          "file_growth_bytes": 5481.06655481
+        },
+        {
+          "name": "0.1",
+          "file_growth_bytes": 9933.06190208
+        },
+        {
+          "name": "0.15",
+          "file_growth_bytes": 14261.72407834
+        },
+        {
+          "name": "0.2",
+          "file_growth_bytes": 18324.71367781
+        },
+        {
+          "name": "0.25",
+          "file_growth_bytes": 21881.0978836
+        },
+        {
+          "name": "0.3",
+          "file_growth_bytes": 25462.4993188
+        },
+        {
+          "name": "0.4",
+          "file_growth_bytes": 33080.06422018
+        },
+        {
+          "name": "max",
+          "file_growth_bytes": 34202.57853549
+        }
+      ],
+      "series": [
+        "file_growth_bytes"
+      ],
+      "unit": "bytes",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "rate-embed_seconds",
+      "title": "Embedding runtime",
+      "source": "docs/independent_test_results.md",
+      "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+      "rows": [
+        {
+          "name": "0.01",
+          "embed_seconds": 0.01378311
+        },
+        {
+          "name": "0.025",
+          "embed_seconds": 0.01408277
+        },
+        {
+          "name": "0.05",
+          "embed_seconds": 0.01450253
+        },
+        {
+          "name": "0.1",
+          "embed_seconds": 0.01567587
+        },
+        {
+          "name": "0.15",
+          "embed_seconds": 0.01718533
+        },
+        {
+          "name": "0.2",
+          "embed_seconds": 0.01920592
+        },
+        {
+          "name": "0.25",
+          "embed_seconds": 0.02166508
+        },
+        {
+          "name": "0.3",
+          "embed_seconds": 0.02386873
+        },
+        {
+          "name": "0.4",
+          "embed_seconds": 0.02865352
+        },
+        {
+          "name": "max",
+          "embed_seconds": 0.02679745
+        }
+      ],
+      "series": [
+        "embed_seconds"
+      ],
+      "unit": "seconds",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "rate-extract_seconds",
+      "title": "Reopened PNG recovery runtime",
+      "source": "docs/independent_test_results.md",
+      "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+      "rows": [
+        {
+          "name": "0.01",
+          "extract_seconds": 0.00909201
+        },
+        {
+          "name": "0.025",
+          "extract_seconds": 0.0093523
+        },
+        {
+          "name": "0.05",
+          "extract_seconds": 0.00946465
+        },
+        {
+          "name": "0.1",
+          "extract_seconds": 0.0098555
+        },
+        {
+          "name": "0.15",
+          "extract_seconds": 0.01018191
+        },
+        {
+          "name": "0.2",
+          "extract_seconds": 0.01048402
+        },
+        {
+          "name": "0.25",
+          "extract_seconds": 0.01080505
+        },
+        {
+          "name": "0.3",
+          "extract_seconds": 0.01110027
+        },
+        {
+          "name": "0.4",
+          "extract_seconds": 0.01154599
+        },
+        {
+          "name": "max",
+          "extract_seconds": 0.01157311
+        }
+      ],
+      "series": [
+        "extract_seconds"
+      ],
+      "unit": "seconds",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "heldout-class-max_user_bpp",
+      "title": "Primary capacity by class",
+      "source": "docs/day4_classwise_analysis.md",
+      "scope": "1,789 primary covers at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "Glioma",
+          "max_user_bpp": 0.45214473
+        },
+        {
+          "name": "Meningioma",
+          "max_user_bpp": 0.37251725
+        },
+        {
+          "name": "Pituitary tumor",
+          "max_user_bpp": 0.37499826
+        }
+      ],
+      "series": [
+        "max_user_bpp"
+      ],
+      "unit": "bits/pixel",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "heldout-class-psnr",
+      "title": "PSNR by class",
+      "source": "docs/day4_classwise_analysis.md",
+      "scope": "1,789 primary covers at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "Glioma",
+          "psnr": 60.06488337
+        },
+        {
+          "name": "Meningioma",
+          "psnr": 60.08411435
+        },
+        {
+          "name": "Pituitary tumor",
+          "psnr": 59.64413062
+        }
+      ],
+      "series": [
+        "psnr"
+      ],
+      "unit": "dB",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "heldout-class-ssim",
+      "title": "SSIM by class",
+      "source": "docs/day4_classwise_analysis.md",
+      "scope": "1,789 primary covers at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "Glioma",
+          "ssim": 0.99911592
+        },
+        {
+          "name": "Meningioma",
+          "ssim": 0.9988638
+        },
+        {
+          "name": "Pituitary tumor",
+          "ssim": 0.99904468
+        }
+      ],
+      "series": [
+        "ssim"
+      ],
+      "unit": "SSIM",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "heldout-class-mse",
+      "title": "MSE by class",
+      "source": "docs/day4_classwise_analysis.md",
+      "scope": "1,789 primary covers at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "Glioma",
+          "mse": 0.06477408
+        },
+        {
+          "name": "Meningioma",
+          "mse": 0.06465265
+        },
+        {
+          "name": "Pituitary tumor",
+          "mse": 0.0718722
+        }
+      ],
+      "series": [
+        "mse"
+      ],
+      "unit": "intensity\u00b2",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "heldout-class-metadata_png_bytes",
+      "title": "Metadata by class",
+      "source": "docs/day4_classwise_analysis.md",
+      "scope": "1,789 primary covers at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "Glioma",
+          "metadata_png_bytes": 2029.90081301
+        },
+        {
+          "name": "Meningioma",
+          "metadata_png_bytes": 2868.14680484
+        },
+        {
+          "name": "Pituitary tumor",
+          "metadata_png_bytes": 3363.75471698
+        }
+      ],
+      "series": [
+        "metadata_png_bytes"
+      ],
+      "unit": "bytes",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "heldout-class-acceptance",
+      "title": "Acceptance by class",
+      "source": "docs/day4_classwise_analysis.md",
+      "scope": "1,789 primary covers at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "Glioma",
+          "acceptance": 1.0
+        },
+        {
+          "name": "Meningioma",
+          "acceptance": 0.99484536
+        },
+        {
+          "name": "Pituitary tumor",
+          "acceptance": 0.9847973
+        }
+      ],
+      "series": [
+        "acceptance"
+      ],
+      "unit": "fraction",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "regions-area_by_region",
+      "title": "Primary area by region",
+      "source": "docs/day4_regionwise_analysis.md",
+      "scope": "Accepted primary requests at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "Glioma",
+          "LIA": 33571.36910569,
+          "MIA": 238723.83739837,
+          "HIA": 10017.92520325
+        },
+        {
+          "name": "Meningioma",
+          "LIA": 38569.1537133,
+          "MIA": 206218.33506045,
+          "HIA": 42350.21070812
+        },
+        {
+          "name": "Pituitary tumor",
+          "LIA": 30515.58319039,
+          "MIA": 210114.45797599,
+          "HIA": 35860.10291595
+        }
+      ],
+      "series": [
+        "LIA",
+        "MIA",
+        "HIA"
+      ],
+      "unit": "pixels",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "regions-mae_by_region",
+      "title": "Primary mae by region",
+      "source": "docs/day4_regionwise_analysis.md",
+      "scope": "Accepted primary requests at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "Glioma",
+          "LIA": 0.093611,
+          "MIA": 0.05232491,
+          "HIA": 0.0
+        },
+        {
+          "name": "Meningioma",
+          "LIA": 0.18307052,
+          "MIA": 0.05297441,
+          "HIA": 0.0
+        },
+        {
+          "name": "Pituitary tumor",
+          "LIA": 0.17683985,
+          "MIA": 0.06457721,
+          "HIA": 0.0
+        }
+      ],
+      "series": [
+        "LIA",
+        "MIA",
+        "HIA"
+      ],
+      "unit": "intensity",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "regions-safe_by_region",
+      "title": "Primary safe by region",
+      "source": "docs/day4_regionwise_analysis.md",
+      "scope": "Accepted primary requests at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "Glioma",
+          "LIA": 16600.80162602,
+          "MIA": 111814.20650407,
+          "HIA": 0.0
+        },
+        {
+          "name": "Meningioma",
+          "LIA": 18490.83937824,
+          "MIA": 90068.56303972,
+          "HIA": 0.0
+        },
+        {
+          "name": "Pituitary tumor",
+          "LIA": 14700.57461407,
+          "MIA": 91794.84048027,
+          "HIA": 0.0
+        }
+      ],
+      "series": [
+        "LIA",
+        "MIA",
+        "HIA"
+      ],
+      "unit": "bits",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "regions-payload_by_region",
+      "title": "Primary payload by region",
+      "source": "docs/day4_regionwise_analysis.md",
+      "scope": "Accepted primary requests at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "Glioma",
+          "LIA": 5018.85203252,
+          "MIA": 23638.55284553,
+          "HIA": 0.0
+        },
+        {
+          "name": "Meningioma",
+          "LIA": 9596.52677029,
+          "MIA": 19543.45250432,
+          "HIA": 0.0
+        },
+        {
+          "name": "Pituitary tumor",
+          "LIA": 6571.03773585,
+          "MIA": 21504.17324185,
+          "HIA": 0.0
+        }
+      ],
+      "series": [
+        "LIA",
+        "MIA",
+        "HIA"
+      ],
+      "unit": "bits",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "regions-modified_by_region",
+      "title": "Primary modified by region",
+      "source": "docs/day4_regionwise_analysis.md",
+      "scope": "Accepted primary requests at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "Glioma",
+          "LIA": 2523.36260163,
+          "MIA": 12743.54796748,
+          "HIA": 0.0
+        },
+        {
+          "name": "Meningioma",
+          "LIA": 4828.62003454,
+          "MIA": 10699.89464594,
+          "HIA": 0.0
+        },
+        {
+          "name": "Pituitary tumor",
+          "LIA": 3329.47512864,
+          "MIA": 12083.80445969,
+          "HIA": 0.0
+        }
+      ],
+      "series": [
+        "LIA",
+        "MIA",
+        "HIA"
+      ],
+      "unit": "pixels",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "regions-prediction_mae_by_region",
+      "title": "Primary prediction mae by region",
+      "source": "docs/day4_regionwise_analysis.md",
+      "scope": "Accepted primary requests at 0.10 user BPP",
+      "rows": [
+        {
+          "name": "Glioma",
+          "LIA": 0.0537888,
+          "MIA": 0.37738561,
+          "HIA": 1.50299047
+        },
+        {
+          "name": "Meningioma",
+          "LIA": 0.32860963,
+          "MIA": 0.87788247,
+          "HIA": 2.90546734
+        },
+        {
+          "name": "Pituitary tumor",
+          "LIA": 0.36413532,
+          "MIA": 0.8587142,
+          "HIA": 2.11599476
+        }
+      ],
+      "series": [
+        "LIA",
+        "MIA",
+        "HIA"
+      ],
+      "unit": "intensity",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    }
+  ]
+}

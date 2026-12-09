@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "request-acceptance",
+    "title": "Independent embedding requests",
+    "source": "docs/independent_test_results.md",
+    "scope": "20,482 requests across primary and matched methods",
+    "series": [
+      "requests"
+    ],
+    "unit": "requests",
+    "chart": "donut",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "overview"
+  },
+  {
+    "id": "integrity",
+    "title": "Independent recovery checks",
+    "source": "docs/day_04_report.md",
+    "scope": "19,032 accepted requests; HIA count applies to protected policies only",
+    "series": [
+      "requests"
+    ],
+    "unit": "requests",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "overview"
+  },
+  {
+    "id": "split-by-class",
+    "title": "Dataset split by supplied label",
+    "source": "docs/day_01_report.md",
+    "scope": "17,897 eligible images",
+    "series": [
+      "train",
+      "validation",
+      "test"
+    ],
+    "unit": "images",
+    "chart": "stack",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "eligible-class",
+    "title": "Eligible covers by class",
+    "source": "docs/day_01_report.md",
+    "scope": "17,897 eligible images",
+    "series": [
+      "images"
+    ],
+    "unit": "images",
+    "chart": "donut",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "cleaning",
+    "title": "Logical exclusions by reason",
+    "source": "docs/day_01_report.md",
+    "scope": "1,333 exclusions",
+    "series": [
+      "images"
+    ],
+    "unit": "images",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "resolutions",
+    "title": "Training cover resolution",
+    "source": "docs/eda_report.md",
+    "scope": "14,318 training covers",
+    "series": [
+      "images"
+    ],
+    "unit": "images",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "historical",
+    "title": "Historical partition",
+    "source": "docs/eda_report.md",
+    "scope": "14,318 training covers",
+    "series": [
+      "images"
+    ],
+    "unit": "images",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "quality_flags",
+    "title": "Training quality flags",
+    "source": "docs/eda_report.md",
+    "scope": "14,318 training covers",
+    "series": [
+      "images"
+    ],
+    "unit": "images",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "class-mean",
+    "title": "Class average intensity",
+    "source": "docs/eda_report.md",
+    "scope": "14,318 training covers",
+    "series": [
+      "mean"
+    ],
+    "unit": "intensity",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "class-entropy",
+    "title": "Class entropy",
+    "source": "docs/eda_report.md",
+    "scope": "14,318 training covers",
+    "series": [
+      "entropy"
+    ],
+    "unit": "bits",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "class-sharpness",
+    "title": "Class Laplacian variance",
+    "source": "docs/eda_report.md",
+    "scope": "14,318 training covers",
+    "series": [
+      "sharpness"
+    ],
+    "unit": "variance",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "class-foreground",
+    "title": "Class foreground occupancy",
+    "source": "docs/eda_report.md",
+    "scope": "14,318 training covers",
+    "series": [
+      "foreground"
+    ],
+    "unit": "fraction",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "class-corr_h",
+    "title": "Horizontal adjacent-pixel correlation",
+    "source": "docs/eda_report.md",
+    "scope": "360 group-aware samples",
+    "series": [
+      "corr_h"
+    ],
+    "unit": "correlation",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "class-edge_density",
+    "title": "Sobel edge density",
+    "source": "docs/eda_report.md",
+    "scope": "360 group-aware samples",
+    "series": [
+      "edge_density"
+    ],
+    "unit": "fraction",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "class-high_frequency",
+    "title": "High-band spectral power",
+    "source": "docs/eda_report.md",
+    "scope": "360 group-aware samples",
+    "series": [
+      "high_frequency"
+    ],
+    "unit": "power fraction",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "class-mean_mae",
+    "title": "Classical reference-mean MAE",
+    "source": "docs/eda_report.md",
+    "scope": "14,318 training covers",
+    "series": [
+      "mean_mae"
+    ],
+    "unit": "intensity levels",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "class-median_mae",
+    "title": "Classical reference-median MAE",
+    "source": "docs/eda_report.md",
+    "scope": "14,318 training covers",
+    "series": [
+      "median_mae"
+    ],
+    "unit": "intensity levels",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "class-mean_safe_bpp_3",
+    "title": "Theoretical safe targets at threshold 3",
+    "source": "docs/eda_report.md",
+    "scope": "14,318 training covers",
+    "series": [
+      "mean_safe_bpp_3"
+    ],
+    "unit": "candidate BPP",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "spectra",
+    "title": "Radial training spectra",
+    "source": "docs/eda_report.md",
+    "scope": "120 training covers per class",
+    "series": [
+      "Glioma",
+      "Meningioma",
+      "Pituitary tumor"
+    ],
+    "unit": "relative energy",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "cluster-silhouette",
+    "title": "Training K-means silhouette",
+    "source": "docs/clustering_methodology.md",
+    "scope": "14,318 training covers; silhouette sample 1,500",
+    "series": [
+      "silhouette"
+    ],
+    "unit": "score",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "cluster-inertia",
+    "title": "Training K-means inertia",
+    "source": "docs/clustering_methodology.md",
+    "scope": "14,318 training covers; silhouette sample 1,500",
+    "series": [
+      "inertia"
+    ],
+    "unit": "sum of squared distances",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "cluster-davies_bouldin",
+    "title": "Training K-means davies bouldin",
+    "source": "docs/clustering_methodology.md",
+    "scope": "14,318 training covers; silhouette sample 1,500",
+    "series": [
+      "davies_bouldin"
+    ],
+    "unit": "index",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "cluster-stability_ari",
+    "title": "Training K-means stability ari",
+    "source": "docs/clustering_methodology.md",
+    "scope": "14,318 training covers; silhouette sample 1,500",
+    "series": [
+      "stability_ari"
+    ],
+    "unit": "adjusted Rand index",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "cluster-share",
+    "title": "Training texture cluster occupancy",
+    "source": "docs/clustering_methodology.md",
+    "scope": "14,318 training covers",
+    "series": [
+      "images"
+    ],
+    "unit": "images",
+    "chart": "donut",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "pca",
+    "title": "Training PCA explained variance",
+    "source": "docs/eda_report.md",
+    "scope": "14,318 training covers",
+    "series": [
+      "fraction"
+    ],
+    "unit": "fraction",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "dataset"
+  },
+  {
+    "id": "train-loss",
+    "title": "Dual CNN training and validation loss",
+    "source": "docs/day_02_report.md",
+    "scope": "Dual CNN: 20 epochs; validation minimum MAE at epoch 17",
+    "series": [
+      "train_loss",
+      "val_loss"
+    ],
+    "unit": "Smooth L1",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "training"
+  },
+  {
+    "id": "train-mae",
+    "title": "Dual CNN validation integer MAE",
+    "source": "docs/day_02_report.md",
+    "scope": "Dual CNN: 20 epochs; validation minimum MAE at epoch 17",
+    "series": [
+      "val_mae"
+    ],
+    "unit": "intensity levels",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "training"
+  },
+  {
+    "id": "train-rmse",
+    "title": "Dual CNN validation integer RMSE",
+    "source": "docs/day_02_report.md",
+    "scope": "Dual CNN: 20 epochs; validation minimum MAE at epoch 17",
+    "series": [
+      "val_rmse"
+    ],
+    "unit": "intensity levels",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "training"
+  },
+  {
+    "id": "train-lr",
+    "title": "Learning rate by epoch",
+    "source": "docs/day_02_report.md",
+    "scope": "Dual CNN: 20 epochs; validation minimum MAE at epoch 17",
+    "series": [
+      "lr"
+    ],
+    "unit": "AdamW rate",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "training"
+  },
+  {
+    "id": "train-time",
+    "title": "Epoch runtime",
+    "source": "docs/day_02_report.md",
+    "scope": "Dual CNN: 20 epochs; validation minimum MAE at epoch 17",
+    "series": [
+      "seconds"
+    ],
+    "unit": "seconds",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "training"
+  },
+  {
+    "id": "train-gpu",
+    "title": "Peak GPU tensor allocations",
+    "source": "docs/day_02_report.md",
+    "scope": "Dual CNN: 20 epochs; validation minimum MAE at epoch 17",
+    "series": [
+      "gpu_bytes"
+    ],
+    "unit": "bytes",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "training"
+  },
+  {
+    "id": "train-coverage",
+    "title": "Cumulative training coverage",
+    "source": "docs/day_02_report.md",
+    "scope": "Dual CNN: 20 epochs; validation minimum MAE at epoch 17",
+    "series": [
+      "training_images_cumulative"
+    ],
+    "unit": "images",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "training"
+  },
+  {
+    "id": "train-exact",
+    "title": "Validation exact pixel predictions",
+    "source": "docs/day_02_report.md",
+    "scope": "Dual CNN: 20 epochs; validation minimum MAE at epoch 17",
+    "series": [
+      "val_zero"
+    ],
+    "unit": "fraction",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "training"
+  },
+  {
+    "id": "lr-tuning",
+    "title": "Controlled learning-rate trials",
+    "source": "docs/day_02_report.md",
+    "scope": "Three trials, 3 epochs each; fixed validation patches",
+    "series": [
+      "mae"
+    ],
+    "unit": "MAE",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "training"
+  },
+  {
+    "id": "predictor-mae",
+    "title": "Validation mae",
+    "source": "docs/baseline_comparison.md",
+    "scope": "1,893,820 fixed validation targets",
+    "series": [
+      "mae"
+    ],
+    "unit": "intensity levels",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "training"
+  },
+  {
+    "id": "predictor-rmse",
+    "title": "Validation rmse",
+    "source": "docs/baseline_comparison.md",
+    "scope": "1,893,820 fixed validation targets",
+    "series": [
+      "rmse"
+    ],
+    "unit": "intensity levels",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "training"
+  },
+  {
+    "id": "predictor-zero",
+    "title": "Validation zero",
+    "source": "docs/baseline_comparison.md",
+    "scope": "1,893,820 fixed validation targets",
+    "series": [
+      "zero"
+    ],
+    "unit": "fraction",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "training"
+  },
+  {
+    "id": "predictor-within_3",
+    "title": "Validation within 3",
+    "source": "docs/baseline_comparison.md",
+    "scope": "1,893,820 fixed validation targets",
+    "series": [
+      "within_3"
+    ],
+    "unit": "fraction",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "training"
+  },
+  {
+    "id": "predictor-safe_fraction_t3",
+    "title": "Validation safe fraction t3",
+    "source": "docs/baseline_comparison.md",
+    "scope": "1,893,820 fixed validation targets",
+    "series": [
+      "safe_fraction_t3"
+    ],
+    "unit": "fraction",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "training"
+  },
+  {
+    "id": "predictor-error_entropy",
+    "title": "Validation error entropy",
+    "source": "docs/baseline_comparison.md",
+    "scope": "1,893,820 fixed validation targets",
+    "series": [
+      "error_entropy"
+    ],
+    "unit": "bits",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "training"
+  },
+  {
+    "id": "gpu-latency",
+    "title": "Synchronized predictor latency",
+    "source": "docs/baseline_comparison.md",
+    "scope": "50 post-warmup iterations; 64 resident patches",
+    "series": [
+      "milliseconds_per_batch"
+    ],
+    "unit": "ms/batch",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "training"
+  },
+  {
+    "id": "rate-acceptance",
+    "title": "Acceptance by requested payload rate",
+    "source": "docs/independent_test_results.md",
+    "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+    "series": [
+      "acceptance"
+    ],
+    "unit": "fraction",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "rate-psnr",
+    "title": "Primary rate\u2013distortion: PSNR",
+    "source": "docs/independent_test_results.md",
+    "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+    "series": [
+      "psnr"
+    ],
+    "unit": "dB",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "rate-ssim",
+    "title": "Primary rate\u2013distortion: SSIM",
+    "source": "docs/independent_test_results.md",
+    "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+    "series": [
+      "ssim"
+    ],
+    "unit": "SSIM",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "rate-mse",
+    "title": "Primary rate\u2013distortion: MSE",
+    "source": "docs/independent_test_results.md",
+    "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+    "series": [
+      "mse"
+    ],
+    "unit": "intensity\u00b2",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "rate-rmse",
+    "title": "Primary rate\u2013distortion: RMSE",
+    "source": "docs/independent_test_results.md",
+    "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+    "series": [
+      "rmse"
+    ],
+    "unit": "intensity",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "rate-user_bpp",
+    "title": "Realized user BPP",
+    "source": "docs/independent_test_results.md",
+    "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+    "series": [
+      "user_bpp"
+    ],
+    "unit": "bits/pixel",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "rate-metadata_bpp",
+    "title": "Recovery metadata cost",
+    "source": "docs/independent_test_results.md",
+    "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+    "series": [
+      "metadata_bpp"
+    ],
+    "unit": "bits/pixel",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "rate-file_growth_bytes",
+    "title": "Actual PNG file growth",
+    "source": "docs/independent_test_results.md",
+    "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+    "series": [
+      "file_growth_bytes"
+    ],
+    "unit": "bytes",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "rate-embed_seconds",
+    "title": "Embedding runtime",
+    "source": "docs/independent_test_results.md",
+    "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+    "series": [
+      "embed_seconds"
+    ],
+    "unit": "seconds",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "rate-extract_seconds",
+    "title": "Reopened PNG recovery runtime",
+    "source": "docs/independent_test_results.md",
+    "scope": "1,789 primary requests per rate; quality conditional on acceptance",
+    "series": [
+      "extract_seconds"
+    ],
+    "unit": "seconds",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "heldout-class-max_user_bpp",
+    "title": "Primary capacity by class",
+    "source": "docs/day4_classwise_analysis.md",
+    "scope": "1,789 primary covers at 0.10 user BPP",
+    "series": [
+      "max_user_bpp"
+    ],
+    "unit": "bits/pixel",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "heldout-class-psnr",
+    "title": "PSNR by class",
+    "source": "docs/day4_classwise_analysis.md",
+    "scope": "1,789 primary covers at 0.10 user BPP",
+    "series": [
+      "psnr"
+    ],
+    "unit": "dB",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "heldout-class-ssim",
+    "title": "SSIM by class",
+    "source": "docs/day4_classwise_analysis.md",
+    "scope": "1,789 primary covers at 0.10 user BPP",
+    "series": [
+      "ssim"
+    ],
+    "unit": "SSIM",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "heldout-class-mse",
+    "title": "MSE by class",
+    "source": "docs/day4_classwise_analysis.md",
+    "scope": "1,789 primary covers at 0.10 user BPP",
+    "series": [
+      "mse"
+    ],
+    "unit": "intensity\u00b2",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "heldout-class-metadata_png_bytes",
+    "title": "Metadata by class",
+    "source": "docs/day4_classwise_analysis.md",
+    "scope": "1,789 primary covers at 0.10 user BPP",
+    "series": [
+      "metadata_png_bytes"
+    ],
+    "unit": "bytes",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "heldout-class-acceptance",
+    "title": "Acceptance by class",
+    "source": "docs/day4_classwise_analysis.md",
+    "scope": "1,789 primary covers at 0.10 user BPP",
+    "series": [
+      "acceptance"
+    ],
+    "unit": "fraction",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "regions-area_by_region",
+    "title": "Primary area by region",
+    "source": "docs/day4_regionwise_analysis.md",
+    "scope": "Accepted primary requests at 0.10 user BPP",
+    "series": [
+      "LIA",
+      "MIA",
+      "HIA"
+    ],
+    "unit": "pixels",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "regions-mae_by_region",
+    "title": "Primary mae by region",
+    "source": "docs/day4_regionwise_analysis.md",
+    "scope": "Accepted primary requests at 0.10 user BPP",
+    "series": [
+      "LIA",
+      "MIA",
+      "HIA"
+    ],
+    "unit": "intensity",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "regions-safe_by_region",
+    "title": "Primary safe by region",
+    "source": "docs/day4_regionwise_analysis.md",
+    "scope": "Accepted primary requests at 0.10 user BPP",
+    "series": [
+      "LIA",
+      "MIA",
+      "HIA"
+    ],
+    "unit": "bits",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "regions-payload_by_region",
+    "title": "Primary payload by region",
+    "source": "docs/day4_regionwise_analysis.md",
+    "scope": "Accepted primary requests at 0.10 user BPP",
+    "series": [
+      "LIA",
+      "MIA",
+      "HIA"
+    ],
+    "unit": "bits",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "regions-modified_by_region",
+    "title": "Primary modified by region",
+    "source": "docs/day4_regionwise_analysis.md",
+    "scope": "Accepted primary requests at 0.10 user BPP",
+    "series": [
+      "LIA",
+      "MIA",
+      "HIA"
+    ],
+    "unit": "pixels",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "regions-prediction_mae_by_region",
+    "title": "Primary prediction mae by region",
+    "source": "docs/day4_regionwise_analysis.md",
+    "scope": "Accepted primary requests at 0.10 user BPP",
+    "series": [
+      "LIA",
+      "MIA",
+      "HIA"
+    ],
+    "unit": "intensity",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "evaluation"
+  },
+  {
+    "id": "matched-max_user_bpp",
+    "title": "Matched max user bpp",
+    "source": "docs/day4_predictor_comparison.md",
+    "scope": "36 matched covers per method at 0.10 user BPP",
+    "series": [
+      "max_user_bpp"
+    ],
+    "unit": "bits/pixel",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "comparison"
+  },
+  {
+    "id": "matched-psnr",
+    "title": "Matched psnr",
+    "source": "docs/day4_predictor_comparison.md",
+    "scope": "36 matched covers per method at 0.10 user BPP",
+    "series": [
+      "psnr"
+    ],
+    "unit": "dB",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "comparison"
+  },
+  {
+    "id": "matched-ssim",
+    "title": "Matched ssim",
+    "source": "docs/day4_predictor_comparison.md",
+    "scope": "36 matched covers per method at 0.10 user BPP",
+    "series": [
+      "ssim"
+    ],
+    "unit": "SSIM",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "comparison"
+  },
+  {
+    "id": "matched-mse",
+    "title": "Matched mse",
+    "source": "docs/day4_predictor_comparison.md",
+    "scope": "36 matched covers per method at 0.10 user BPP",
+    "series": [
+      "mse"
+    ],
+    "unit": "intensity\u00b2",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "comparison"
+  },
+  {
+    "id": "matched-metadata_png_bytes",
+    "title": "Matched metadata png bytes",
+    "source": "docs/day4_predictor_comparison.md",
+    "scope": "36 matched covers per method at 0.10 user BPP",
+    "series": [
+      "metadata_png_bytes"
+    ],
+    "unit": "bytes",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "comparison"
+  },
+  {
+    "id": "matched-prediction_mae",
+    "title": "Matched prediction mae",
+    "source": "docs/day4_predictor_comparison.md",
+    "scope": "36 matched covers per method at 0.10 user BPP",
+    "series": [
+      "prediction_mae"
+    ],
+    "unit": "intensity levels",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "comparison"
+  },
+  {
+    "id": "matched-prediction_rmse",
+    "title": "Matched prediction rmse",
+    "source": "docs/day4_predictor_comparison.md",
+    "scope": "36 matched covers per method at 0.10 user BPP",
+    "series": [
+      "prediction_rmse"
+    ],
+    "unit": "intensity levels",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "comparison"
+  },
+  {
+    "id": "matched-prediction_entropy",
+    "title": "Matched prediction entropy",
+    "source": "docs/day4_predictor_comparison.md",
+    "scope": "36 matched covers per method at 0.10 user BPP",
+    "series": [
+      "prediction_entropy"
+    ],
+    "unit": "bits",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "comparison"
+  },
+  {
+    "id": "matched-embed_seconds",
+    "title": "Matched embed seconds",
+    "source": "docs/day4_predictor_comparison.md",
+    "scope": "36 matched covers per method at 0.10 user BPP",
+    "series": [
+      "embed_seconds"
+    ],
+    "unit": "seconds",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "comparison"
+  },
+  {
+    "id": "matched-extract_seconds",
+    "title": "Matched extract seconds",
+    "source": "docs/day4_predictor_comparison.md",
+    "scope": "36 matched covers per method at 0.10 user BPP",
+    "series": [
+      "extract_seconds"
+    ],
+    "unit": "seconds",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "comparison"
+  },
+  {
+    "id": "matched-file_growth_bytes",
+    "title": "Matched file growth bytes",
+    "source": "docs/day4_predictor_comparison.md",
+    "scope": "36 matched covers per method at 0.10 user BPP",
+    "series": [
+      "file_growth_bytes"
+    ],
+    "unit": "bytes",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "comparison"
+  },
+  {
+    "id": "paired-mse",
+    "title": "Paired MSE difference and bootstrap bounds",
+    "source": "docs/day4_statistical_analysis.md",
+    "scope": "36 matched similarity groups; 2,000 bootstrap draws",
+    "series": [
+      "mean_difference",
+      "lower",
+      "upper"
+    ],
+    "unit": "intensity\u00b2",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "comparison"
+  },
+  {
+    "id": "day3-psnr",
+    "title": "Development method PSNR",
+    "source": "docs/rdh_baseline_comparison.md",
+    "scope": "24 development validation covers per method at requested 0.10 BPP",
+    "series": [
+      "psnr"
+    ],
+    "unit": "dB",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "day3"
+  },
+  {
+    "id": "day3-ssim",
+    "title": "Development method SSIM",
+    "source": "docs/rdh_baseline_comparison.md",
+    "scope": "24 development validation covers per method at requested 0.10 BPP",
+    "series": [
+      "ssim"
+    ],
+    "unit": "SSIM",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "day3"
+  },
+  {
+    "id": "day3-metadata_bytes",
+    "title": "Development PNG recovery overhead",
+    "source": "docs/rdh_baseline_comparison.md",
+    "scope": "24 development validation covers per method at requested 0.10 BPP",
+    "series": [
+      "metadata_bytes"
+    ],
+    "unit": "bytes",
+    "chart": "bar",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "day3"
+  },
+  {
+    "id": "day3-region-fit",
+    "title": "Reference-only region fit silhouette",
+    "source": "docs/region_classification.md",
+    "scope": "5,760 training blocks per fitted size",
+    "series": [
+      "silhouette"
+    ],
+    "unit": "silhouette",
+    "chart": "line",
+    "privacy": "reviewed aggregate",
+    "export": "aggregate CSV",
+    "page": "day3"
+  }
+]

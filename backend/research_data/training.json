@@ -1,0 +1,1061 @@
+{
+  "charts": [
+    {
+      "id": "train-loss",
+      "title": "Dual CNN training and validation loss",
+      "source": "docs/day_02_report.md",
+      "scope": "Dual CNN: 20 epochs; validation minimum MAE at epoch 17",
+      "rows": [
+        {
+          "name": 1,
+          "train_loss": 0.02954298,
+          "val_loss": 0.00234889
+        },
+        {
+          "name": 2,
+          "train_loss": 0.00210758,
+          "val_loss": 0.00204155
+        },
+        {
+          "name": 3,
+          "train_loss": 0.00194436,
+          "val_loss": 0.00198711
+        },
+        {
+          "name": 4,
+          "train_loss": 0.00166324,
+          "val_loss": 0.00193102
+        },
+        {
+          "name": 5,
+          "train_loss": 0.00178607,
+          "val_loss": 0.00187659
+        },
+        {
+          "name": 6,
+          "train_loss": 0.00173612,
+          "val_loss": 0.00181321
+        },
+        {
+          "name": 7,
+          "train_loss": 0.00174777,
+          "val_loss": 0.00176572
+        },
+        {
+          "name": 8,
+          "train_loss": 0.00171273,
+          "val_loss": 0.00172409
+        },
+        {
+          "name": 9,
+          "train_loss": 0.00162193,
+          "val_loss": 0.00167214
+        },
+        {
+          "name": 10,
+          "train_loss": 0.00156042,
+          "val_loss": 0.00164857
+        },
+        {
+          "name": 11,
+          "train_loss": 0.00153874,
+          "val_loss": 0.00162211
+        },
+        {
+          "name": 12,
+          "train_loss": 0.00165413,
+          "val_loss": 0.00161669
+        },
+        {
+          "name": 13,
+          "train_loss": 0.00165556,
+          "val_loss": 0.00159598
+        },
+        {
+          "name": 14,
+          "train_loss": 0.00139434,
+          "val_loss": 0.00158853
+        },
+        {
+          "name": 15,
+          "train_loss": 0.0014952,
+          "val_loss": 0.00157875
+        },
+        {
+          "name": 16,
+          "train_loss": 0.00145089,
+          "val_loss": 0.00157793
+        },
+        {
+          "name": 17,
+          "train_loss": 0.00148213,
+          "val_loss": 0.00155652
+        },
+        {
+          "name": 18,
+          "train_loss": 0.00157646,
+          "val_loss": 0.00158523
+        },
+        {
+          "name": 19,
+          "train_loss": 0.0014049,
+          "val_loss": 0.00155791
+        },
+        {
+          "name": 20,
+          "train_loss": 0.00149387,
+          "val_loss": 0.0015608
+        }
+      ],
+      "series": [
+        "train_loss",
+        "val_loss"
+      ],
+      "unit": "Smooth L1",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "train-mae",
+      "title": "Dual CNN validation integer MAE",
+      "source": "docs/day_02_report.md",
+      "scope": "Dual CNN: 20 epochs; validation minimum MAE at epoch 17",
+      "rows": [
+        {
+          "name": 1,
+          "val_mae": 1.69886684
+        },
+        {
+          "name": 2,
+          "val_mae": 1.29551647
+        },
+        {
+          "name": 3,
+          "val_mae": 1.25860641
+        },
+        {
+          "name": 4,
+          "val_mae": 1.21390523
+        },
+        {
+          "name": 5,
+          "val_mae": 1.17858931
+        },
+        {
+          "name": 6,
+          "val_mae": 1.13196502
+        },
+        {
+          "name": 7,
+          "val_mae": 1.12246993
+        },
+        {
+          "name": 8,
+          "val_mae": 1.1117065
+        },
+        {
+          "name": 9,
+          "val_mae": 1.05015313
+        },
+        {
+          "name": 10,
+          "val_mae": 1.03332682
+        },
+        {
+          "name": 11,
+          "val_mae": 0.99472864
+        },
+        {
+          "name": 12,
+          "val_mae": 1.00087073
+        },
+        {
+          "name": 13,
+          "val_mae": 0.97213516
+        },
+        {
+          "name": 14,
+          "val_mae": 0.97212512
+        },
+        {
+          "name": 15,
+          "val_mae": 0.96477173
+        },
+        {
+          "name": 16,
+          "val_mae": 0.97477479
+        },
+        {
+          "name": 17,
+          "val_mae": 0.93664762
+        },
+        {
+          "name": 18,
+          "val_mae": 1.00678153
+        },
+        {
+          "name": 19,
+          "val_mae": 0.95307738
+        },
+        {
+          "name": 20,
+          "val_mae": 0.96512974
+        }
+      ],
+      "series": [
+        "val_mae"
+      ],
+      "unit": "intensity levels",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "train-rmse",
+      "title": "Dual CNN validation integer RMSE",
+      "source": "docs/day_02_report.md",
+      "scope": "Dual CNN: 20 epochs; validation minimum MAE at epoch 17",
+      "rows": [
+        {
+          "name": 1,
+          "val_rmse": 3.6585051
+        },
+        {
+          "name": 2,
+          "val_rmse": 3.50303533
+        },
+        {
+          "name": 3,
+          "val_rmse": 3.4745169
+        },
+        {
+          "name": 4,
+          "val_rmse": 3.4402276
+        },
+        {
+          "name": 5,
+          "val_rmse": 3.4037385
+        },
+        {
+          "name": 6,
+          "val_rmse": 3.36271684
+        },
+        {
+          "name": 7,
+          "val_rmse": 3.32799885
+        },
+        {
+          "name": 8,
+          "val_rmse": 3.2966131
+        },
+        {
+          "name": 9,
+          "val_rmse": 3.26294428
+        },
+        {
+          "name": 10,
+          "val_rmse": 3.24548545
+        },
+        {
+          "name": 11,
+          "val_rmse": 3.22802935
+        },
+        {
+          "name": 12,
+          "val_rmse": 3.22291252
+        },
+        {
+          "name": 13,
+          "val_rmse": 3.21004872
+        },
+        {
+          "name": 14,
+          "val_rmse": 3.20379935
+        },
+        {
+          "name": 15,
+          "val_rmse": 3.19686006
+        },
+        {
+          "name": 16,
+          "val_rmse": 3.19454119
+        },
+        {
+          "name": 17,
+          "val_rmse": 3.18156617
+        },
+        {
+          "name": 18,
+          "val_rmse": 3.19597982
+        },
+        {
+          "name": 19,
+          "val_rmse": 3.1808482
+        },
+        {
+          "name": 20,
+          "val_rmse": 3.18167637
+        }
+      ],
+      "series": [
+        "val_rmse"
+      ],
+      "unit": "intensity levels",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "train-lr",
+      "title": "Learning rate by epoch",
+      "source": "docs/day_02_report.md",
+      "scope": "Dual CNN: 20 epochs; validation minimum MAE at epoch 17",
+      "rows": [
+        {
+          "name": 1,
+          "lr": 0.001
+        },
+        {
+          "name": 2,
+          "lr": 0.001
+        },
+        {
+          "name": 3,
+          "lr": 0.001
+        },
+        {
+          "name": 4,
+          "lr": 0.001
+        },
+        {
+          "name": 5,
+          "lr": 0.001
+        },
+        {
+          "name": 6,
+          "lr": 0.001
+        },
+        {
+          "name": 7,
+          "lr": 0.001
+        },
+        {
+          "name": 8,
+          "lr": 0.001
+        },
+        {
+          "name": 9,
+          "lr": 0.001
+        },
+        {
+          "name": 10,
+          "lr": 0.001
+        },
+        {
+          "name": 11,
+          "lr": 0.001
+        },
+        {
+          "name": 12,
+          "lr": 0.001
+        },
+        {
+          "name": 13,
+          "lr": 0.001
+        },
+        {
+          "name": 14,
+          "lr": 0.001
+        },
+        {
+          "name": 15,
+          "lr": 0.001
+        },
+        {
+          "name": 16,
+          "lr": 0.001
+        },
+        {
+          "name": 17,
+          "lr": 0.001
+        },
+        {
+          "name": 18,
+          "lr": 0.001
+        },
+        {
+          "name": 19,
+          "lr": 0.001
+        },
+        {
+          "name": 20,
+          "lr": 0.0005
+        }
+      ],
+      "series": [
+        "lr"
+      ],
+      "unit": "AdamW rate",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "train-time",
+      "title": "Epoch runtime",
+      "source": "docs/day_02_report.md",
+      "scope": "Dual CNN: 20 epochs; validation minimum MAE at epoch 17",
+      "rows": [
+        {
+          "name": 1,
+          "seconds": 21.8463992
+        },
+        {
+          "name": 2,
+          "seconds": 22.7081521
+        },
+        {
+          "name": 3,
+          "seconds": 22.5344984
+        },
+        {
+          "name": 4,
+          "seconds": 21.3260329
+        },
+        {
+          "name": 5,
+          "seconds": 21.1970881
+        },
+        {
+          "name": 6,
+          "seconds": 23.335593
+        },
+        {
+          "name": 7,
+          "seconds": 27.2543159
+        },
+        {
+          "name": 8,
+          "seconds": 56.2260763
+        },
+        {
+          "name": 9,
+          "seconds": 56.230865
+        },
+        {
+          "name": 10,
+          "seconds": 59.2842783
+        },
+        {
+          "name": 11,
+          "seconds": 58.2044089
+        },
+        {
+          "name": 12,
+          "seconds": 58.0926172
+        },
+        {
+          "name": 13,
+          "seconds": 58.6698662
+        },
+        {
+          "name": 14,
+          "seconds": 59.0516871
+        },
+        {
+          "name": 15,
+          "seconds": 59.0528572
+        },
+        {
+          "name": 16,
+          "seconds": 47.7299202
+        },
+        {
+          "name": 17,
+          "seconds": 37.5033413
+        },
+        {
+          "name": 18,
+          "seconds": 22.5441929
+        },
+        {
+          "name": 19,
+          "seconds": 22.765006
+        },
+        {
+          "name": 20,
+          "seconds": 19.0343597
+        }
+      ],
+      "series": [
+        "seconds"
+      ],
+      "unit": "seconds",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "train-gpu",
+      "title": "Peak GPU tensor allocations",
+      "source": "docs/day_02_report.md",
+      "scope": "Dual CNN: 20 epochs; validation minimum MAE at epoch 17",
+      "rows": [
+        {
+          "name": 1,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 2,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 3,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 4,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 5,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 6,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 7,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 8,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 9,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 10,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 11,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 12,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 13,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 14,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 15,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 16,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 17,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 18,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 19,
+          "gpu_bytes": 48428544
+        },
+        {
+          "name": 20,
+          "gpu_bytes": 48428544
+        }
+      ],
+      "series": [
+        "gpu_bytes"
+      ],
+      "unit": "bytes",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "train-coverage",
+      "title": "Cumulative training coverage",
+      "source": "docs/day_02_report.md",
+      "scope": "Dual CNN: 20 epochs; validation minimum MAE at epoch 17",
+      "rows": [
+        {
+          "name": 1,
+          "training_images_cumulative": 3072
+        },
+        {
+          "name": 2,
+          "training_images_cumulative": 5512
+        },
+        {
+          "name": 3,
+          "training_images_cumulative": 7408
+        },
+        {
+          "name": 4,
+          "training_images_cumulative": 8881
+        },
+        {
+          "name": 5,
+          "training_images_cumulative": 10056
+        },
+        {
+          "name": 6,
+          "training_images_cumulative": 10986
+        },
+        {
+          "name": 7,
+          "training_images_cumulative": 11690
+        },
+        {
+          "name": 8,
+          "training_images_cumulative": 12253
+        },
+        {
+          "name": 9,
+          "training_images_cumulative": 12700
+        },
+        {
+          "name": 10,
+          "training_images_cumulative": 13026
+        },
+        {
+          "name": 11,
+          "training_images_cumulative": 13314
+        },
+        {
+          "name": 12,
+          "training_images_cumulative": 13532
+        },
+        {
+          "name": 13,
+          "training_images_cumulative": 13705
+        },
+        {
+          "name": 14,
+          "training_images_cumulative": 13826
+        },
+        {
+          "name": 15,
+          "training_images_cumulative": 13935
+        },
+        {
+          "name": 16,
+          "training_images_cumulative": 14009
+        },
+        {
+          "name": 17,
+          "training_images_cumulative": 14074
+        },
+        {
+          "name": 18,
+          "training_images_cumulative": 14141
+        },
+        {
+          "name": 19,
+          "training_images_cumulative": 14182
+        },
+        {
+          "name": 20,
+          "training_images_cumulative": 14209
+        }
+      ],
+      "series": [
+        "training_images_cumulative"
+      ],
+      "unit": "images",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "train-exact",
+      "title": "Validation exact pixel predictions",
+      "source": "docs/day_02_report.md",
+      "scope": "Dual CNN: 20 epochs; validation minimum MAE at epoch 17",
+      "rows": [
+        {
+          "name": 1,
+          "val_zero": 0.24805314
+        },
+        {
+          "name": 2,
+          "val_zero": 0.46568259
+        },
+        {
+          "name": 3,
+          "val_zero": 0.47632563
+        },
+        {
+          "name": 4,
+          "val_zero": 0.49562524
+        },
+        {
+          "name": 5,
+          "val_zero": 0.5046958
+        },
+        {
+          "name": 6,
+          "val_zero": 0.52417706
+        },
+        {
+          "name": 7,
+          "val_zero": 0.51300599
+        },
+        {
+          "name": 8,
+          "val_zero": 0.50525499
+        },
+        {
+          "name": 9,
+          "val_zero": 0.5471312
+        },
+        {
+          "name": 10,
+          "val_zero": 0.55400724
+        },
+        {
+          "name": 11,
+          "val_zero": 0.58282413
+        },
+        {
+          "name": 12,
+          "val_zero": 0.5738671
+        },
+        {
+          "name": 13,
+          "val_zero": 0.59471755
+        },
+        {
+          "name": 14,
+          "val_zero": 0.59150606
+        },
+        {
+          "name": 15,
+          "val_zero": 0.594547
+        },
+        {
+          "name": 16,
+          "val_zero": 0.58376139
+        },
+        {
+          "name": 17,
+          "val_zero": 0.61396965
+        },
+        {
+          "name": 18,
+          "val_zero": 0.55346548
+        },
+        {
+          "name": 19,
+          "val_zero": 0.59793909
+        },
+        {
+          "name": 20,
+          "val_zero": 0.58669726
+        }
+      ],
+      "series": [
+        "val_zero"
+      ],
+      "unit": "fraction",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "lr-tuning",
+      "title": "Controlled learning-rate trials",
+      "source": "docs/day_02_report.md",
+      "scope": "Three trials, 3 epochs each; fixed validation patches",
+      "rows": [
+        {
+          "name": 0.0005,
+          "mae": 2.1410002
+        },
+        {
+          "name": 0.001,
+          "mae": 1.64975658
+        },
+        {
+          "name": 0.002,
+          "mae": 1.75131322
+        }
+      ],
+      "series": [
+        "mae"
+      ],
+      "unit": "MAE",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "predictor-mae",
+      "title": "Validation mae",
+      "source": "docs/baseline_comparison.md",
+      "scope": "1,893,820 fixed validation targets",
+      "rows": [
+        {
+          "name": "dual",
+          "mae": 0.93664762
+        },
+        {
+          "name": "single_branch",
+          "mae": 0.91718379
+        },
+        {
+          "name": "mean",
+          "mae": 1.17769482
+        },
+        {
+          "name": "median",
+          "mae": 0.98804955
+        },
+        {
+          "name": "directional",
+          "mae": 1.02418762
+        }
+      ],
+      "series": [
+        "mae"
+      ],
+      "unit": "intensity levels",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "predictor-rmse",
+      "title": "Validation rmse",
+      "source": "docs/baseline_comparison.md",
+      "scope": "1,893,820 fixed validation targets",
+      "rows": [
+        {
+          "name": "dual",
+          "rmse": 3.18156617
+        },
+        {
+          "name": "single_branch",
+          "rmse": 3.15517835
+        },
+        {
+          "name": "mean",
+          "rmse": 3.5088073
+        },
+        {
+          "name": "median",
+          "rmse": 3.39559745
+        },
+        {
+          "name": "directional",
+          "rmse": 3.55951597
+        }
+      ],
+      "series": [
+        "rmse"
+      ],
+      "unit": "intensity levels",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "predictor-zero",
+      "title": "Validation zero",
+      "source": "docs/baseline_comparison.md",
+      "scope": "1,893,820 fixed validation targets",
+      "rows": [
+        {
+          "name": "dual",
+          "zero": 0.61396965
+        },
+        {
+          "name": "single_branch",
+          "zero": 0.61825728
+        },
+        {
+          "name": "mean",
+          "zero": 0.55768077
+        },
+        {
+          "name": "median",
+          "zero": 0.60072341
+        },
+        {
+          "name": "directional",
+          "zero": 0.59503068
+        }
+      ],
+      "series": [
+        "zero"
+      ],
+      "unit": "fraction",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "predictor-within_3",
+      "title": "Validation within 3",
+      "source": "docs/baseline_comparison.md",
+      "scope": "1,893,820 fixed validation targets",
+      "rows": [
+        {
+          "name": "dual",
+          "within_3": 0.94775375
+        },
+        {
+          "name": "single_branch",
+          "within_3": 0.94885628
+        },
+        {
+          "name": "mean",
+          "within_3": 0.92756545
+        },
+        {
+          "name": "median",
+          "within_3": 0.94453433
+        },
+        {
+          "name": "directional",
+          "within_3": 0.94249242
+        }
+      ],
+      "series": [
+        "within_3"
+      ],
+      "unit": "fraction",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "predictor-safe_fraction_t3",
+      "title": "Validation safe fraction t3",
+      "source": "docs/baseline_comparison.md",
+      "scope": "1,893,820 fixed validation targets",
+      "rows": [
+        {
+          "name": "dual",
+          "safe_fraction_t3": 0.94649597
+        },
+        {
+          "name": "single_branch",
+          "safe_fraction_t3": 0.94782028
+        },
+        {
+          "name": "mean",
+          "safe_fraction_t3": 0.92614979
+        },
+        {
+          "name": "median",
+          "safe_fraction_t3": 0.94350572
+        },
+        {
+          "name": "directional",
+          "safe_fraction_t3": 0.94147754
+        }
+      ],
+      "series": [
+        "safe_fraction_t3"
+      ],
+      "unit": "fraction",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "predictor-error_entropy",
+      "title": "Validation error entropy",
+      "source": "docs/baseline_comparison.md",
+      "scope": "1,893,820 fixed validation targets",
+      "rows": [
+        {
+          "name": "dual",
+          "error_entropy": 2.0900954
+        },
+        {
+          "name": "single_branch",
+          "error_entropy": 2.05935895
+        },
+        {
+          "name": "mean",
+          "error_entropy": 2.39474233
+        },
+        {
+          "name": "median",
+          "error_entropy": 2.15254514
+        },
+        {
+          "name": "directional",
+          "error_entropy": 2.18616379
+        }
+      ],
+      "series": [
+        "error_entropy"
+      ],
+      "unit": "bits",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "gpu-latency",
+      "title": "Synchronized predictor latency",
+      "source": "docs/baseline_comparison.md",
+      "scope": "50 post-warmup iterations; 64 resident patches",
+      "rows": [
+        {
+          "name": "mean",
+          "milliseconds_per_batch": 0.22036224
+        },
+        {
+          "name": "median",
+          "milliseconds_per_batch": 0.79644287
+        },
+        {
+          "name": "directional",
+          "milliseconds_per_batch": 0.51146366
+        },
+        {
+          "name": "dual-main",
+          "milliseconds_per_batch": 1.59721466
+        },
+        {
+          "name": "local-baseline",
+          "milliseconds_per_batch": 1.22267647
+        },
+        {
+          "name": "context-ablation",
+          "milliseconds_per_batch": 0.86308861
+        }
+      ],
+      "series": [
+        "milliseconds_per_batch"
+      ],
+      "unit": "ms/batch",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    }
+  ]
+}

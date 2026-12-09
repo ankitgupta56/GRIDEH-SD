@@ -1,0 +1,528 @@
+"""GRIDEH-SD versioned HTTP interface."""
+
+import io
+import json
+import logging
+import math
+import os
+from contextlib import asynccontextmanager
+from dataclasses import asdict
+
+import numpy as np
+from fastapi import APIRouter, FastAPI, Request
+from fastapi.exceptions import RequestValidationError
+from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import Response
+from pydantic import ValidationError
+from starlette.datastructures import UploadFile
+from starlette.formparsers import MultiPartParser
+
+from grideh.payloads.envelope import MAGIC, deserialize, image_payload, text_payload
+from grideh.payloads.reports import (
+    ApprovedReport,
+    Report,
+    approve,
+    generate_synthetic_report,
+    report_payload,
+)
+from grideh.payloads.service import embed_typed, fit_payload, png_bytes
+from grideh.rdh.codec import KEY, decode_header, prepare, recover_png
+
+from .assets import ROOT, SAMPLES, Registry, sample, sample_png, secret_sample
+from .imaging import analyze, change_metrics, details, file_png
+from .schemas import Approval, Generate, Options, Result
+from .security import MAX_FILE, Boundary, File, Problem, Store, WorkPool, bad_png, decode_png
+
+MultiPartParser.spool_max_size = MAX_FILE
+PREFIX = "/api/v1"
+LOGGER = logging.getLogger("grideh.app")
+FORM = {
+    "requestBody": {
+        "content": {
+            "multipart/form-data": {
+                "schema": {
+                    "type": "object",
+                    "properties": {
+                        "cover": {"type": "string", "format": "binary"},
+                        "secret": {"type": "string", "format": "binary"},
+                        "stego": {"type": "string", "format": "binary"},
+                        "sample": {"type": "string"},
+                        "options": {"type": "string", "description": "JSON Options object"},
+                        "text": {"type": "string"},
+                        "approval_id": {"type": "string"},
+                        "artifact": {"type": "string"},
+                        "role": {"type": "string"},
+                    },
+                }
+            }
+        }
+    }
+}
+
+
+def file_url(store, owner, value):
+    return f"{PREFIX}/artifacts/{store.put(owner, value)}"
+
+
+def finite(value):
+    if isinstance(value, float) and not math.isfinite(value):
+        return None
+    if isinstance(value, dict):
+        return {key: finite(item) for key, item in value.items()}
+    if isinstance(value, (tuple, list)):
+        return [finite(item) for item in value]
+    return value
+
+
+async def fields(request):
+    async with request.form(max_files=3, max_fields=10, max_part_size=MAX_FILE) as form:
+        values = {}
+        for name, value in form.multi_items():
+            if name in values:
+                raise Problem(
+                    "INVALID_INPUT", "A form field was repeated.", "Send each field once."
+                )
+            if isinstance(value, UploadFile):
+                value = await value.read(MAX_FILE + 1)
+                if len(value) > MAX_FILE:
+                    raise Problem(
+                        "UPLOAD_LIMIT", "The PNG exceeds 4 MiB.", "Use a smaller PNG.", 413
+                    )
+            values[name] = value
+    return values
+
+
+def options(values):
+    try:
+        return Options.model_validate_json(values.get("options", "{}"))
+    except (ValueError, TypeError) as error:
+        raise Problem(
+            "INVALID_OPTIONS",
+            "The model, policy or thresholds are invalid.",
+            "Use a listed predictor and thresholds from 0 to 8.",
+        ) from error
+
+
+def load_cover(values):
+    if isinstance(values.get("cover"), bytes):
+        data = values["cover"]
+        pixels, _, _ = decode_png(data, ("L",))
+        return pixels, data
+    pixels = sample(values.get("sample", "smooth"))
+    return pixels, png_bytes(pixels)
+
+
+def create_app(mode=None, registry=None, store=None):
+    mode = mode or os.getenv("GRIDEH_APP_MODE", "local")
+    if mode not in ("local", "demo"):
+        raise ValueError("GRIDEH_APP_MODE must be local or demo")
+    device = os.getenv("GRIDEH_DEVICE", "cuda")
+    if device not in ("cpu", "cuda"):
+        raise ValueError("GRIDEH_DEVICE must be cpu or cuda")
+    registry = registry or Registry(mode, device=device)
+    store = store or Store()
+    pool = WorkPool()
+    defaults = (
+        "http://127.0.0.1:5173,http://localhost:5173,http://127.0.0.1:4173,http://localhost:4173"
+    )
+    origins = [
+        origin.strip()
+        for origin in os.getenv("GRIDEH_ORIGINS", defaults).split(",")
+        if origin.strip()
+    ]
+    if "*" in origins:
+        raise ValueError("Wildcard origins are not supported")
+
+    @asynccontextmanager
+    async def lifespan(_app):
+        yield
+        pool.pool.shutdown(wait=False, cancel_futures=True)
+
+    app = FastAPI(title="GRIDEH-SD research service", version="0.5.0", lifespan=lifespan)
+    app.add_middleware(Boundary, origins=origins)
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=origins,
+        allow_credentials=True,
+        allow_methods=["GET", "POST"],
+        allow_headers=["Content-Type"],
+    )
+    routes = APIRouter(prefix=PREFIX)
+
+    @app.exception_handler(Problem)
+    async def handle_problem(_request, error):
+        return error.response()
+
+    @app.exception_handler(RequestValidationError)
+    async def handle_validation(_request, _error):
+        return Problem(
+            "INVALID_INPUT",
+            "One or more fields are invalid.",
+            "Check the form and submit supported values.",
+            422,
+        ).response()
+
+    @app.exception_handler(Exception)
+    async def handle_internal(_request, _error):
+        LOGGER.error("Operation failed with an internal error")
+        return Problem(
+            "INTERNAL",
+            "The operation could not be completed.",
+            "Check the local service configuration and try again.",
+            500,
+        ).response()
+
+    def restrict(values):
+        if mode == "demo" and any(isinstance(value, bytes) for value in values.values()):
+            raise Problem(
+                "DEMO_UPLOAD_DISABLED",
+                "Uploads are disabled in synthetic demo mode.",
+                "Use a synthetic cover and secret, or start local research mode.",
+                403,
+            )
+
+    @routes.get("/health")
+    async def health():
+        return {"status": "ok", "mode": mode, "region_ready": registry.regions is not None}
+
+    @routes.get("/capabilities")
+    async def capabilities():
+        return {
+            "mode": mode,
+            "uploads": mode == "local",
+            "arbitrary_extraction": mode == "local",
+            "gemini": mode == "local"
+            and bool(os.getenv("GEMINI_API_KEY") and os.getenv("GRIDEH_GEMINI_MODEL")),
+            "max_upload_bytes": MAX_FILE,
+            "max_side": 1024,
+            "protocol": "GRDH PNG v1",
+            "envelope": "GRPL v1",
+            "expires_seconds": store.ttl,
+            "default": Options().model_dump(),
+        }
+
+    @routes.get("/models")
+    async def models():
+        return registry.list_models()
+
+    @routes.get("/demo/samples")
+    async def samples():
+        return [
+            {"id": key, "title": title, "image": f"{PREFIX}/demo/samples/{key}"}
+            for key, title in SAMPLES.items()
+        ]
+
+    @routes.get("/demo/samples/{name}")
+    async def demo_image(name: str):
+        return Response(await pool.run(lambda: sample_png(name)), media_type="image/png")
+
+    @routes.get("/demo/secrets/{name}")
+    async def demo_secret(name: str):
+        return Response(
+            await pool.run(lambda: png_bytes(secret_sample(name))), media_type="image/png"
+        )
+
+    @routes.post("/images/inspect", openapi_extra=FORM)
+    async def inspect_image(request: Request):
+        values = await fields(request)
+        restrict(values)
+        role = values.get("role", "cover")
+        if role == "secret":
+            if isinstance(values.get("secret"), bytes):
+                array, _, native = await pool.run(
+                    lambda: decode_png(values["secret"], ("L", "RGB", "RGBA"))
+                )
+                return details(array, native, len(values["secret"]))
+            array = secret_sample(values.get("secret_sample", "glyph"))
+            return details(array, "L" if array.ndim == 2 else "RGB", len(png_bytes(array)))
+        array, data = await pool.run(lambda: load_cover(values))
+        return details(array, "L", len(data))
+
+    @routes.post("/regions/analyze", response_model=Result, openapi_extra=FORM)
+    async def regions(request: Request):
+        values = await fields(request)
+        restrict(values)
+        owner = request.state.session
+
+        def operation():
+            cover, _ = load_cover(values)
+            result, images = analyze(cover, registry.config(options(values)))
+            result["artifacts"] = {
+                name: file_url(store, owner, file_png(data, name)) for name, data in images.items()
+            }
+            return result
+
+        return await pool.run(operation)
+
+    def get_envelope(kind, values, selected, owner):
+        if kind == "text":
+            text = values.get("text", "")
+            if not isinstance(text, str) or len(text) > 200_000:
+                raise Problem(
+                    "INVALID_PAYLOAD",
+                    "Text exceeds the input limit.",
+                    "Use a shorter UTF-8 message.",
+                )
+            return text_payload(text, compress=selected.compress)
+        if kind == "image":
+            if isinstance(values.get("secret"), bytes):
+                secret, _, _ = decode_png(values["secret"], ("L", "RGB", "RGBA"))
+            else:
+                secret = secret_sample(values.get("secret_sample", "glyph"))
+            return image_payload(secret, compress=selected.compress)
+        if kind == "report":
+            try:
+                approved = store.get(owner, str(values.get("approval_id", "")), ApprovedReport)
+            except Problem as error:
+                raise Problem(
+                    "REPORT_APPROVAL",
+                    "A valid approval is required.",
+                    "Review and approve the report in this session.",
+                    409,
+                ) from error
+            return report_payload(approved, compress=selected.compress)
+        raise Problem(
+            "PAYLOAD_TYPE", "Unknown payload type.", "Choose text, image, or report.", 404
+        )
+
+    async def payload_action(request, kind, execute):
+        values = await fields(request)
+        restrict(values)
+        owner = request.state.session
+
+        def operation():
+            selected = options(values)
+            config = registry.config(selected)
+            cover, data = load_cover(values)
+            try:
+                envelope = get_envelope(kind, values, selected, owner)
+            except (ValueError, UnicodeError) as error:
+                raise Problem(
+                    "INVALID_PAYLOAD",
+                    "The payload is unsupported.",
+                    "Check dimensions, encoding, and payload size.",
+                ) from error
+            if not execute:
+                result = fit_payload(cover, envelope, config)[0]
+                return finite(result)
+            prepared = prepare(cover, config.assets.predictor, config.assets.regions)
+            result, marked = embed_typed(
+                cover, envelope, config, original_size=len(data), prepared=prepared
+            )
+            if marked is None:
+                return finite(result)
+            result["recovered_psnr_infinite"] = math.isinf(result["recovered_psnr"])
+            metrics, previews = change_metrics(cover, marked, prepared.regions, prepared.prediction)
+            token = store.put(owner, file_png(marked, "grideh-stego", "stego"))
+            result["stego_id"] = token
+            result["artifacts"] = {
+                "stego": f"{PREFIX}/artifacts/{token}",
+                "original": file_url(store, owner, file_png(data, "original")),
+            }
+            result["artifacts"].update(
+                {
+                    key: file_url(store, owner, file_png(value, key))
+                    for key, value in previews.items()
+                }
+            )
+            return finite(result | metrics)
+
+        try:
+            return await pool.run(operation)
+        except ValidationError as error:
+            raise Problem(
+                "INVALID_INPUT",
+                "The operation settings are invalid.",
+                "Check the selected model and thresholds.",
+            ) from error
+
+    @routes.post("/capacity/{kind}", response_model=Result, openapi_extra=FORM)
+    async def capacity(kind: str, request: Request):
+        return await payload_action(request, kind, False)
+
+    @routes.post("/embed/{kind}", response_model=Result, openapi_extra=FORM)
+    async def embedding(kind: str, request: Request):
+        return await payload_action(request, kind, True)
+
+    @routes.post("/reports/generate")
+    async def generate_report(request: Request, fields: Generate):
+        if fields.provider == "gemini" and (
+            mode != "local"
+            or not fields.consent
+            or not os.getenv("GEMINI_API_KEY")
+            or not os.getenv("GRIDEH_GEMINI_MODEL")
+        ):
+            raise Problem(
+                "EXTERNAL_UNAVAILABLE",
+                "External generation is unavailable or not approved.",
+                "Use offline mode or configure Gemini and explicitly consent.",
+                403,
+            )
+        try:
+            report = await pool.run(
+                lambda: generate_synthetic_report(
+                    fields.scenario,
+                    fields.label,
+                    length=fields.length,
+                    provider=fields.provider,
+                    allow_external=fields.consent,
+                )
+            )
+        except (ValueError, RuntimeError) as error:
+            raise Problem(
+                "REPORT_PROVIDER",
+                "The report provider did not return a usable report.",
+                "Retry offline or check the external provider settings.",
+                502,
+            ) from error
+        return {"report_id": store.put(request.state.session, report), "report": asdict(report)}
+
+    @routes.post("/reports/approve")
+    async def approve_report(request: Request, fields: Approval):
+        if not fields.confirmed:
+            raise Problem(
+                "REPORT_APPROVAL",
+                "Explicit report review is required.",
+                "Review the report and confirm approval.",
+                409,
+            )
+        current = store.get(request.state.session, fields.report_id, Report)
+        return {"approval_id": store.put(request.state.session, approve(current, confirmed=True))}
+
+    @routes.post("/extract", response_model=Result, openapi_extra=FORM)
+    async def extraction(request: Request):
+        values = await fields(request)
+        restrict(values)
+        owner = request.state.session
+
+        def operation():
+            if isinstance(values.get("stego"), bytes):
+                data = values["stego"]
+            else:
+                item = store.get(owner, str(values.get("artifact", "")), File)
+                if item.purpose != "stego":
+                    raise Problem(
+                        "ARTIFACT_TYPE", "Select a marked PNG.", "Embed or upload a stego PNG."
+                    )
+                data = item.data
+            _, info, _ = decode_png(data, ("L",))
+            if KEY not in info:
+                raise Problem(
+                    "MISSING_METADATA",
+                    "The GRDH recovery chunk is missing.",
+                    "Use the untouched stego download.",
+                )
+            try:
+                header, _ = decode_header(info[KEY])
+            except (ValueError, TypeError) as error:
+                raise bad_png(True) from error
+            assets = registry.from_header(header)
+            try:
+                pixels, envelope = recover_png(io.BytesIO(data), assets.predictor, assets.regions)
+                content = deserialize(envelope) if envelope.startswith(MAGIC) else None
+                value = content.value() if content else envelope
+            except (OSError, ValueError, TypeError) as error:
+                raise bad_png(True) from error
+            kind = content.kind if content else "binary"
+            raw = content.raw if content else envelope
+            payload = File(raw, "application/octet-stream", "payload.bin")
+            response = {
+                "success": True,
+                "kind": kind,
+                "payload_bytes": len(raw),
+                "checksum_consistent": True,
+                "independent_cover_match": None,
+                "independent_payload_match": None,
+            }
+            if kind == "image":
+                payload = file_png(png_bytes(value), "recovered-secret")
+                response["image"] = details(value, content.metadata["mode"], len(payload.data))
+            elif kind == "text":
+                payload = File(raw, "text/plain; charset=utf-8", "recovered-text.txt")
+                response["text"] = value
+            elif kind == "report":
+                payload = File(raw, "application/json", "recovered-report.json")
+                response["report"] = asdict(value)
+            if isinstance(values.get("cover"), bytes):
+                original, _, _ = decode_png(values["cover"], ("L",))
+                response["independent_cover_match"] = bool(np.array_equal(original, pixels))
+            if kind == "image" and isinstance(values.get("secret"), bytes):
+                original, _, _ = decode_png(values["secret"], ("L", "RGB", "RGBA"))
+                response["independent_payload_match"] = bool(np.array_equal(original, value))
+            if kind == "text" and isinstance(values.get("text"), str):
+                response["independent_payload_match"] = values["text"] == value
+            response["artifacts"] = {
+                "recovered_cover": file_url(
+                    store, owner, file_png(png_bytes(pixels), "recovered-cover")
+                ),
+                "payload": file_url(store, owner, payload),
+            }
+            response["metadata"] = {
+                key: header.get(key)
+                for key in (
+                    "shape",
+                    "mode",
+                    "label",
+                    "thresholds",
+                    "payload_bytes",
+                    "map_bytes",
+                )
+            }
+            return response
+
+        return await pool.run(operation)
+
+    @routes.get("/artifacts/{token}")
+    async def download(request: Request, token: str):
+        value = store.get(request.state.session, token, File)
+        return Response(
+            value.data,
+            media_type=value.media,
+            headers={"Content-Disposition": f'inline; filename="{value.name}"'},
+        )
+
+    @routes.get("/research/{section}")
+    async def research(section: str):
+        if section not in {
+            "overview",
+            "dataset",
+            "training",
+            "evaluation",
+            "comparison",
+            "gallery",
+            "day3",
+        }:
+            raise Problem(
+                "RESEARCH_SECTION", "Unknown research section.", "Choose a listed dashboard.", 404
+            )
+        path = ROOT / "backend/research_data" / f"{section}.json"
+        if not path.is_file():
+            return {
+                "charts": [],
+                "message": "Verified aggregates are unavailable in this installation.",
+            }
+        return json.loads(path.read_text(encoding="utf-8"))
+
+    @routes.get("/research/figure/{figure_id}")
+    async def research_figure(figure_id: str):
+        registry_file = ROOT / "backend/research_data/gallery.json"
+        collection = (
+            json.loads(registry_file.read_text(encoding="utf-8")) if registry_file.is_file() else {}
+        )
+        for item in collection.get("figures", []):
+            if item["id"] == figure_id:
+                path = ROOT / "backend/research_data/figures" / f"{figure_id}.png"
+                if path.is_file():
+                    return Response(path.read_bytes(), media_type="image/png")
+        raise Problem(
+            "FIGURE_UNAVAILABLE",
+            "The approved figure is unavailable.",
+            "Open a listed aggregate figure.",
+            404,
+        )
+
+    app.include_router(routes)
+    return app
+
+
+app = create_app()

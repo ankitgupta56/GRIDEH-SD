@@ -1,0 +1,947 @@
+{
+  "charts": [
+    {
+      "id": "split-by-class",
+      "title": "Dataset split by supplied label",
+      "source": "docs/day_01_report.md",
+      "scope": "17,897 eligible images",
+      "rows": [
+        {
+          "name": "Glioma",
+          "train": 4924,
+          "validation": 616,
+          "test": 615
+        },
+        {
+          "name": "Meningioma",
+          "train": 4655,
+          "validation": 582,
+          "test": 582
+        },
+        {
+          "name": "Pituitary tumor",
+          "train": 4739,
+          "validation": 592,
+          "test": 592
+        }
+      ],
+      "series": [
+        "train",
+        "validation",
+        "test"
+      ],
+      "unit": "images",
+      "chart": "stack",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "eligible-class",
+      "title": "Eligible covers by class",
+      "source": "docs/day_01_report.md",
+      "scope": "17,897 eligible images",
+      "rows": [
+        {
+          "name": "Glioma",
+          "images": 6155
+        },
+        {
+          "name": "Meningioma",
+          "images": 5819
+        },
+        {
+          "name": "Pituitary tumor",
+          "images": 5923
+        }
+      ],
+      "series": [
+        "images"
+      ],
+      "unit": "images",
+      "chart": "donut",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "cleaning",
+      "title": "Logical exclusions by reason",
+      "source": "docs/day_01_report.md",
+      "scope": "1,333 exclusions",
+      "rows": [
+        {
+          "name": "byte duplicate",
+          "images": 887
+        },
+        {
+          "name": "label quarantine",
+          "images": 87
+        },
+        {
+          "name": "pixel duplicate",
+          "images": 330
+        },
+        {
+          "name": "privacy quarantine",
+          "images": 25
+        },
+        {
+          "name": "unsupported",
+          "images": 4
+        }
+      ],
+      "series": [
+        "images"
+      ],
+      "unit": "images",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "resolutions",
+      "title": "Training cover resolution",
+      "source": "docs/eda_report.md",
+      "scope": "14,318 training covers",
+      "rows": [
+        {
+          "name": "512",
+          "images": 11265
+        },
+        {
+          "name": "614",
+          "images": 2976
+        },
+        {
+          "name": "256",
+          "images": 63
+        },
+        {
+          "name": "307",
+          "images": 14
+        }
+      ],
+      "series": [
+        "images"
+      ],
+      "unit": "images",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "historical",
+      "title": "Historical partition",
+      "source": "docs/eda_report.md",
+      "scope": "14,318 training covers",
+      "rows": [
+        {
+          "name": "train",
+          "images": 13674
+        },
+        {
+          "name": "val",
+          "images": 644
+        }
+      ],
+      "series": [
+        "images"
+      ],
+      "unit": "images",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "quality_flags",
+      "title": "Training quality flags",
+      "source": "docs/eda_report.md",
+      "scope": "14,318 training covers",
+      "rows": [
+        {
+          "name": "std",
+          "images": 260
+        },
+        {
+          "name": "contrast",
+          "images": 1712
+        },
+        {
+          "name": "sharpness",
+          "images": 2815
+        },
+        {
+          "name": "foreground",
+          "images": 1513
+        },
+        {
+          "name": "border_mean",
+          "images": 0
+        },
+        {
+          "name": "mean",
+          "images": 0
+        }
+      ],
+      "series": [
+        "images"
+      ],
+      "unit": "images",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "class-mean",
+      "title": "Class average intensity",
+      "source": "docs/eda_report.md",
+      "scope": "14,318 training covers",
+      "rows": [
+        {
+          "name": "Glioma",
+          "mean": 41.658447
+        },
+        {
+          "name": "Meningioma",
+          "mean": 65.26407
+        },
+        {
+          "name": "Pituitary tumor",
+          "mean": 63.005658
+        }
+      ],
+      "series": [
+        "mean"
+      ],
+      "unit": "intensity",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "class-entropy",
+      "title": "Class entropy",
+      "source": "docs/eda_report.md",
+      "scope": "14,318 training covers",
+      "rows": [
+        {
+          "name": "Glioma",
+          "entropy": 4.356949
+        },
+        {
+          "name": "Meningioma",
+          "entropy": 4.986334
+        },
+        {
+          "name": "Pituitary tumor",
+          "entropy": 5.347893
+        }
+      ],
+      "series": [
+        "entropy"
+      ],
+      "unit": "bits",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "class-sharpness",
+      "title": "Class Laplacian variance",
+      "source": "docs/eda_report.md",
+      "scope": "14,318 training covers",
+      "rows": [
+        {
+          "name": "Glioma",
+          "sharpness": 13.17858
+        },
+        {
+          "name": "Meningioma",
+          "sharpness": 379.059476
+        },
+        {
+          "name": "Pituitary tumor",
+          "sharpness": 156.398667
+        }
+      ],
+      "series": [
+        "sharpness"
+      ],
+      "unit": "variance",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "class-foreground",
+      "title": "Class foreground occupancy",
+      "source": "docs/eda_report.md",
+      "scope": "14,318 training covers",
+      "rows": [
+        {
+          "name": "Glioma",
+          "foreground": 0.886402
+        },
+        {
+          "name": "Meningioma",
+          "foreground": 0.849491
+        },
+        {
+          "name": "Pituitary tumor",
+          "foreground": 0.892747
+        }
+      ],
+      "series": [
+        "foreground"
+      ],
+      "unit": "fraction",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "class-corr_h",
+      "title": "Horizontal adjacent-pixel correlation",
+      "source": "docs/eda_report.md",
+      "scope": "360 group-aware samples",
+      "rows": [
+        {
+          "name": "Glioma",
+          "corr_h": 0.987687
+        },
+        {
+          "name": "Meningioma",
+          "corr_h": 0.986921
+        },
+        {
+          "name": "Pituitary tumor",
+          "corr_h": 0.985904
+        }
+      ],
+      "series": [
+        "corr_h"
+      ],
+      "unit": "correlation",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "class-edge_density",
+      "title": "Sobel edge density",
+      "source": "docs/eda_report.md",
+      "scope": "360 group-aware samples",
+      "rows": [
+        {
+          "name": "Glioma",
+          "edge_density": 0.044624
+        },
+        {
+          "name": "Meningioma",
+          "edge_density": 0.146908
+        },
+        {
+          "name": "Pituitary tumor",
+          "edge_density": 0.130232
+        }
+      ],
+      "series": [
+        "edge_density"
+      ],
+      "unit": "fraction",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "class-high_frequency",
+      "title": "High-band spectral power",
+      "source": "docs/eda_report.md",
+      "scope": "360 group-aware samples",
+      "rows": [
+        {
+          "name": "Glioma",
+          "high_frequency": 0.003876
+        },
+        {
+          "name": "Meningioma",
+          "high_frequency": 0.006365
+        },
+        {
+          "name": "Pituitary tumor",
+          "high_frequency": 0.002855
+        }
+      ],
+      "series": [
+        "high_frequency"
+      ],
+      "unit": "power fraction",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "class-mean_mae",
+      "title": "Classical reference-mean MAE",
+      "source": "docs/eda_report.md",
+      "scope": "14,318 training covers",
+      "rows": [
+        {
+          "name": "Glioma",
+          "mean_mae": 0.43257
+        },
+        {
+          "name": "Meningioma",
+          "mean_mae": 1.696369
+        },
+        {
+          "name": "Pituitary tumor",
+          "mean_mae": 1.274572
+        }
+      ],
+      "series": [
+        "mean_mae"
+      ],
+      "unit": "intensity levels",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "class-median_mae",
+      "title": "Classical reference-median MAE",
+      "source": "docs/eda_report.md",
+      "scope": "14,318 training covers",
+      "rows": [
+        {
+          "name": "Glioma",
+          "median_mae": 0.388218
+        },
+        {
+          "name": "Meningioma",
+          "median_mae": 1.352081
+        },
+        {
+          "name": "Pituitary tumor",
+          "median_mae": 1.080748
+        }
+      ],
+      "series": [
+        "median_mae"
+      ],
+      "unit": "intensity levels",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "class-mean_safe_bpp_3",
+      "title": "Theoretical safe targets at threshold 3",
+      "source": "docs/eda_report.md",
+      "scope": "14,318 training covers",
+      "rows": [
+        {
+          "name": "Glioma",
+          "mean_safe_bpp_3": 0.490981
+        },
+        {
+          "name": "Meningioma",
+          "mean_safe_bpp_3": 0.438728
+        },
+        {
+          "name": "Pituitary tumor",
+          "mean_safe_bpp_3": 0.45168
+        }
+      ],
+      "series": [
+        "mean_safe_bpp_3"
+      ],
+      "unit": "candidate BPP",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "spectra",
+      "title": "Radial training spectra",
+      "source": "docs/eda_report.md",
+      "scope": "120 training covers per class",
+      "rows": [
+        {
+          "name": 0.0,
+          "Glioma": 0.83496308,
+          "Meningioma": 0.85518545,
+          "Pituitary tumor": 0.7679981
+        },
+        {
+          "name": 0.022,
+          "Glioma": 0.08625492,
+          "Meningioma": 0.07508986,
+          "Pituitary tumor": 0.11853908
+        },
+        {
+          "name": 0.044,
+          "Glioma": 0.02965452,
+          "Meningioma": 0.0256105,
+          "Pituitary tumor": 0.04440095
+        },
+        {
+          "name": 0.066,
+          "Glioma": 0.01579577,
+          "Meningioma": 0.01284958,
+          "Pituitary tumor": 0.02447923
+        },
+        {
+          "name": 0.088,
+          "Glioma": 0.00982871,
+          "Meningioma": 0.00761426,
+          "Pituitary tumor": 0.01447716
+        },
+        {
+          "name": 0.11,
+          "Glioma": 0.00665979,
+          "Meningioma": 0.00512038,
+          "Pituitary tumor": 0.00962236
+        },
+        {
+          "name": 0.133,
+          "Glioma": 0.00488652,
+          "Meningioma": 0.00387387,
+          "Pituitary tumor": 0.00686135
+        },
+        {
+          "name": 0.155,
+          "Glioma": 0.00334369,
+          "Meningioma": 0.00292228,
+          "Pituitary tumor": 0.00479602
+        },
+        {
+          "name": 0.177,
+          "Glioma": 0.00215537,
+          "Meningioma": 0.00216215,
+          "Pituitary tumor": 0.00306237
+        },
+        {
+          "name": 0.199,
+          "Glioma": 0.00137938,
+          "Meningioma": 0.00161046,
+          "Pituitary tumor": 0.00173584
+        },
+        {
+          "name": 0.221,
+          "Glioma": 0.00093228,
+          "Meningioma": 0.00123955,
+          "Pituitary tumor": 0.00094069
+        },
+        {
+          "name": 0.243,
+          "Glioma": 0.00064331,
+          "Meningioma": 0.00093976,
+          "Pituitary tumor": 0.00057241
+        },
+        {
+          "name": 0.265,
+          "Glioma": 0.00046223,
+          "Meningioma": 0.00073785,
+          "Pituitary tumor": 0.00040355
+        },
+        {
+          "name": 0.287,
+          "Glioma": 0.00035523,
+          "Meningioma": 0.00061754,
+          "Pituitary tumor": 0.00030614
+        },
+        {
+          "name": 0.309,
+          "Glioma": 0.00029925,
+          "Meningioma": 0.00053287,
+          "Pituitary tumor": 0.00024306
+        },
+        {
+          "name": 0.331,
+          "Glioma": 0.00025674,
+          "Meningioma": 0.00047395,
+          "Pituitary tumor": 0.00019965
+        },
+        {
+          "name": 0.354,
+          "Glioma": 0.00022462,
+          "Meningioma": 0.00043062,
+          "Pituitary tumor": 0.00016749
+        },
+        {
+          "name": 0.376,
+          "Glioma": 0.00020354,
+          "Meningioma": 0.0003913,
+          "Pituitary tumor": 0.00014423
+        },
+        {
+          "name": 0.398,
+          "Glioma": 0.00018737,
+          "Meningioma": 0.0003629,
+          "Pituitary tumor": 0.00012961
+        },
+        {
+          "name": 0.42,
+          "Glioma": 0.00017251,
+          "Meningioma": 0.00034556,
+          "Pituitary tumor": 0.00012026
+        },
+        {
+          "name": 0.442,
+          "Glioma": 0.00017427,
+          "Meningioma": 0.00033092,
+          "Pituitary tumor": 0.00011285
+        },
+        {
+          "name": 0.464,
+          "Glioma": 0.00018277,
+          "Meningioma": 0.00032578,
+          "Pituitary tumor": 0.00011084
+        },
+        {
+          "name": 0.486,
+          "Glioma": 0.00017314,
+          "Meningioma": 0.00030095,
+          "Pituitary tumor": 9.878e-05
+        },
+        {
+          "name": 0.508,
+          "Glioma": 0.00013093,
+          "Meningioma": 0.0001921,
+          "Pituitary tumor": 5.916e-05
+        },
+        {
+          "name": 0.53,
+          "Glioma": 0.00011102,
+          "Meningioma": 0.00014411,
+          "Pituitary tumor": 4.5e-05
+        },
+        {
+          "name": 0.552,
+          "Glioma": 8.669e-05,
+          "Meningioma": 0.00011074,
+          "Pituitary tumor": 3.567e-05
+        },
+        {
+          "name": 0.575,
+          "Glioma": 6.424e-05,
+          "Meningioma": 8.49e-05,
+          "Pituitary tumor": 2.734e-05
+        },
+        {
+          "name": 0.597,
+          "Glioma": 6.005e-05,
+          "Meningioma": 6.496e-05,
+          "Pituitary tumor": 2.09e-05
+        },
+        {
+          "name": 0.619,
+          "Glioma": 4.059e-05,
+          "Meningioma": 4.711e-05,
+          "Pituitary tumor": 1.529e-05
+        },
+        {
+          "name": 0.641,
+          "Glioma": 2.898e-05,
+          "Meningioma": 3.201e-05,
+          "Pituitary tumor": 1.027e-05
+        },
+        {
+          "name": 0.663,
+          "Glioma": 2.123e-05,
+          "Meningioma": 1.883e-05,
+          "Pituitary tumor": 6.01e-06
+        },
+        {
+          "name": 0.685,
+          "Glioma": 8.85e-06,
+          "Meningioma": 6.7e-06,
+          "Pituitary tumor": 2.03e-06
+        }
+      ],
+      "series": [
+        "Glioma",
+        "Meningioma",
+        "Pituitary tumor"
+      ],
+      "unit": "relative energy",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "cluster-silhouette",
+      "title": "Training K-means silhouette",
+      "source": "docs/clustering_methodology.md",
+      "scope": "14,318 training covers; silhouette sample 1,500",
+      "rows": [
+        {
+          "name": 2,
+          "silhouette": 0.56463318
+        },
+        {
+          "name": 3,
+          "silhouette": 0.57000916
+        },
+        {
+          "name": 4,
+          "silhouette": 0.52376423
+        },
+        {
+          "name": 5,
+          "silhouette": 0.5373997
+        },
+        {
+          "name": 6,
+          "silhouette": 0.51034726
+        },
+        {
+          "name": 7,
+          "silhouette": 0.52612383
+        },
+        {
+          "name": 8,
+          "silhouette": 0.52363365
+        },
+        {
+          "name": 9,
+          "silhouette": 0.4615213
+        },
+        {
+          "name": 10,
+          "silhouette": 0.46701633
+        }
+      ],
+      "series": [
+        "silhouette"
+      ],
+      "unit": "score",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "cluster-inertia",
+      "title": "Training K-means inertia",
+      "source": "docs/clustering_methodology.md",
+      "scope": "14,318 training covers; silhouette sample 1,500",
+      "rows": [
+        {
+          "name": 2,
+          "inertia": 58986.26524634
+        },
+        {
+          "name": 3,
+          "inertia": 32720.27547626
+        },
+        {
+          "name": 4,
+          "inertia": 23695.88611153
+        },
+        {
+          "name": 5,
+          "inertia": 18242.51683336
+        },
+        {
+          "name": 6,
+          "inertia": 15744.36944123
+        },
+        {
+          "name": 7,
+          "inertia": 13544.21359171
+        },
+        {
+          "name": 8,
+          "inertia": 11498.90963768
+        },
+        {
+          "name": 9,
+          "inertia": 9911.99258546
+        },
+        {
+          "name": 10,
+          "inertia": 8582.59183615
+        }
+      ],
+      "series": [
+        "inertia"
+      ],
+      "unit": "sum of squared distances",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "cluster-davies_bouldin",
+      "title": "Training K-means davies bouldin",
+      "source": "docs/clustering_methodology.md",
+      "scope": "14,318 training covers; silhouette sample 1,500",
+      "rows": [
+        {
+          "name": 2,
+          "davies_bouldin": 0.77794384
+        },
+        {
+          "name": 3,
+          "davies_bouldin": 0.65951943
+        },
+        {
+          "name": 4,
+          "davies_bouldin": 0.68114286
+        },
+        {
+          "name": 5,
+          "davies_bouldin": 0.67672905
+        },
+        {
+          "name": 6,
+          "davies_bouldin": 0.86015353
+        },
+        {
+          "name": 7,
+          "davies_bouldin": 0.86554527
+        },
+        {
+          "name": 8,
+          "davies_bouldin": 0.81484246
+        },
+        {
+          "name": 9,
+          "davies_bouldin": 0.80940777
+        },
+        {
+          "name": 10,
+          "davies_bouldin": 0.76769233
+        }
+      ],
+      "series": [
+        "davies_bouldin"
+      ],
+      "unit": "index",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "cluster-stability_ari",
+      "title": "Training K-means stability ari",
+      "source": "docs/clustering_methodology.md",
+      "scope": "14,318 training covers; silhouette sample 1,500",
+      "rows": [
+        {
+          "name": 2,
+          "stability_ari": 1.0
+        },
+        {
+          "name": 3,
+          "stability_ari": 1.0
+        },
+        {
+          "name": 4,
+          "stability_ari": 1.0
+        },
+        {
+          "name": 5,
+          "stability_ari": 1.0
+        },
+        {
+          "name": 6,
+          "stability_ari": 0.99988677
+        },
+        {
+          "name": 7,
+          "stability_ari": 0.99815113
+        },
+        {
+          "name": 8,
+          "stability_ari": 0.99968047
+        },
+        {
+          "name": 9,
+          "stability_ari": 0.98922323
+        },
+        {
+          "name": 10,
+          "stability_ari": 0.99836571
+        }
+      ],
+      "series": [
+        "stability_ari"
+      ],
+      "unit": "adjusted Rand index",
+      "chart": "line",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "cluster-share",
+      "title": "Training texture cluster occupancy",
+      "source": "docs/clustering_methodology.md",
+      "scope": "14,318 training covers",
+      "rows": [
+        {
+          "name": "0",
+          "images": 2106
+        },
+        {
+          "name": "1",
+          "images": 9834
+        },
+        {
+          "name": "2",
+          "images": 2378
+        }
+      ],
+      "series": [
+        "images"
+      ],
+      "unit": "images",
+      "chart": "donut",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    },
+    {
+      "id": "pca",
+      "title": "Training PCA explained variance",
+      "source": "docs/eda_report.md",
+      "scope": "14,318 training covers",
+      "rows": [
+        {
+          "name": 1,
+          "fraction": 0.65005813
+        },
+        {
+          "name": 2,
+          "fraction": 0.23017164
+        },
+        {
+          "name": 3,
+          "fraction": 0.06770638
+        },
+        {
+          "name": 4,
+          "fraction": 0.0281176
+        },
+        {
+          "name": 5,
+          "fraction": 0.01730402
+        },
+        {
+          "name": 6,
+          "fraction": 0.00596435
+        },
+        {
+          "name": 7,
+          "fraction": 0.00067787
+        }
+      ],
+      "series": [
+        "fraction"
+      ],
+      "unit": "fraction",
+      "chart": "bar",
+      "privacy": "reviewed aggregate",
+      "export": "aggregate CSV"
+    }
+  ]
+}
