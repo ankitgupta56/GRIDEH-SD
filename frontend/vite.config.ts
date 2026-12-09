@@ -7,5 +7,4 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   server: { proxy: { '/api': target } },
   preview: { proxy: { '/api': target } },
-  build: { rollupOptions: { output: { manualChunks: { charts: ['recharts'] } } } },
 })

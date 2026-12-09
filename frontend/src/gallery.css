@@ -1,0 +1,48 @@
+.historical-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
+  gap: 1rem;
+  margin-block: 1rem;
+}
+.historical-thumbnail {
+  display: grid;
+  gap: .5rem;
+  text-align: left;
+  min-width: 0;
+}
+.historical-thumbnail img, .thumbnail-unavailable {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 18 / 11;
+  object-fit: contain;
+  background: var(--surface);
+  border-radius: .45rem;
+}
+.thumbnail-unavailable {
+  display: grid;
+  place-items: center;
+}
+.historical-viewer {
+  margin-block: 1rem;
+  overflow: auto;
+}
+.historical-viewer img {
+  display: block;
+  max-height: 70vh;
+  max-width: 100%;
+  object-fit: contain;
+  margin-inline: auto;
+}
+.historical-viewer:fullscreen {
+  background: var(--surface);
+  color: var(--text);
+}
+.historical-viewer dt { font-weight: 600; }
+.historical-viewer dd { margin-block-end: .6rem; }
+.region-legend { margin-block: 1rem; }
+.low-interest { color: #138353; }
+.medium-interest { color: #a96c06; }
+.high-interest { color: #cf4052; }
+[data-theme='dark'] .low-interest { color: #4ddaa3; }
+[data-theme='dark'] .medium-interest { color: #ffc15a; }
+[data-theme='dark'] .high-interest { color: #ff8894; }

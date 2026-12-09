@@ -1,3 +1,4 @@
+import { Failure } from './feedback'
 import { lazy, Suspense, useEffect, useState, type ChangeEvent } from 'react'
 import { useMutation, useQuery } from '@tanstack/react-query'
 import { Check, Download, ScanLine, UploadCloud } from 'lucide-react'
@@ -11,7 +12,7 @@ function useFileUrl(file?:File) {
   useEffect(()=>{if(!file){setUrl('');return}const next=URL.createObjectURL(file);setUrl(next);return ()=>URL.revokeObjectURL(next)},[file])
   return url
 }
-export function Failure({error}:{error:unknown}) { return error ? <p className="notice error" role="alert">{error instanceof Error?error.message:String(error)}</p>:null }
+
 function FileInput({label,file,onChange}:{label:string;file?:File;onChange:(file?:File)=>void}) {
   return <label className="upload" onDragOver={e=>e.preventDefault()} onDrop={e=>{e.preventDefault();onChange(e.dataTransfer.files[0])}}>
     <UploadCloud size={20}/><span>{file?.name??label}</span><input aria-label={label} type="file" accept="image/png,.png" onChange={(e:ChangeEvent<HTMLInputElement>)=>onChange(e.target.files?.[0])}/>
