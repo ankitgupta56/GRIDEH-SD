@@ -114,7 +114,7 @@
       "unit": "Smooth L1",
       "chart": "line",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "train-mae",
@@ -209,7 +209,7 @@
       "unit": "intensity levels",
       "chart": "line",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "train-rmse",
@@ -304,7 +304,7 @@
       "unit": "intensity levels",
       "chart": "line",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "train-lr",
@@ -399,7 +399,7 @@
       "unit": "AdamW rate",
       "chart": "line",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "train-time",
@@ -494,7 +494,7 @@
       "unit": "seconds",
       "chart": "line",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "train-gpu",
@@ -589,7 +589,7 @@
       "unit": "bytes",
       "chart": "line",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "train-coverage",
@@ -684,7 +684,7 @@
       "unit": "images",
       "chart": "line",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "train-exact",
@@ -779,7 +779,7 @@
       "unit": "fraction",
       "chart": "line",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "lr-tuning",
@@ -806,7 +806,7 @@
       "unit": "MAE",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "predictor-mae",
@@ -841,7 +841,7 @@
       "unit": "intensity levels",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "predictor-rmse",
@@ -876,7 +876,7 @@
       "unit": "intensity levels",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "predictor-zero",
@@ -911,7 +911,7 @@
       "unit": "fraction",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "predictor-within_3",
@@ -946,7 +946,7 @@
       "unit": "fraction",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "predictor-safe_fraction_t3",
@@ -981,7 +981,7 @@
       "unit": "fraction",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "predictor-error_entropy",
@@ -1016,7 +1016,7 @@
       "unit": "bits",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "gpu-latency",
@@ -1055,7 +1055,7 @@
       "unit": "ms/batch",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     }
   ]
 }

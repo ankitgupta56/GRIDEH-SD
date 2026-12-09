@@ -21,7 +21,7 @@
       "unit": "requests",
       "chart": "donut",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "integrity",
@@ -48,7 +48,7 @@
       "unit": "requests",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     }
   ],
   "counts": {

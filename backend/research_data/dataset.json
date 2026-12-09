@@ -33,7 +33,7 @@
       "unit": "images",
       "chart": "stack",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "eligible-class",
@@ -60,7 +60,7 @@
       "unit": "images",
       "chart": "donut",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "cleaning",
@@ -95,7 +95,7 @@
       "unit": "images",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "resolutions",
@@ -126,7 +126,7 @@
       "unit": "images",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "historical",
@@ -149,7 +149,7 @@
       "unit": "images",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "quality_flags",
@@ -188,7 +188,7 @@
       "unit": "images",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "class-mean",
@@ -215,7 +215,7 @@
       "unit": "intensity",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "class-entropy",
@@ -242,7 +242,7 @@
       "unit": "bits",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "class-sharpness",
@@ -269,7 +269,7 @@
       "unit": "variance",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "class-foreground",
@@ -296,7 +296,7 @@
       "unit": "fraction",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "class-corr_h",
@@ -323,7 +323,7 @@
       "unit": "correlation",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "class-edge_density",
@@ -350,7 +350,7 @@
       "unit": "fraction",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "class-high_frequency",
@@ -377,7 +377,7 @@
       "unit": "power fraction",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "class-mean_mae",
@@ -404,7 +404,7 @@
       "unit": "intensity levels",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "class-median_mae",
@@ -431,7 +431,7 @@
       "unit": "intensity levels",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "class-mean_safe_bpp_3",
@@ -458,7 +458,7 @@
       "unit": "candidate BPP",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "spectra",
@@ -667,7 +667,7 @@
       "unit": "relative energy",
       "chart": "line",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "cluster-silhouette",
@@ -718,7 +718,7 @@
       "unit": "score",
       "chart": "line",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "cluster-inertia",
@@ -769,7 +769,7 @@
       "unit": "sum of squared distances",
       "chart": "line",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "cluster-davies_bouldin",
@@ -820,7 +820,7 @@
       "unit": "index",
       "chart": "line",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "cluster-stability_ari",
@@ -871,7 +871,7 @@
       "unit": "adjusted Rand index",
       "chart": "line",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "cluster-share",
@@ -898,7 +898,7 @@
       "unit": "images",
       "chart": "donut",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "pca",
@@ -941,7 +941,7 @@
       "unit": "fraction",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     }
   ]
 }

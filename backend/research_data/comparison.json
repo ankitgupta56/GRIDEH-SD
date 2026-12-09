@@ -49,7 +49,7 @@
       "unit": "bits/pixel",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "matched-psnr",
@@ -100,7 +100,7 @@
       "unit": "dB",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "matched-ssim",
@@ -151,7 +151,7 @@
       "unit": "SSIM",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "matched-mse",
@@ -202,7 +202,7 @@
       "unit": "intensity\u00b2",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "matched-metadata_png_bytes",
@@ -253,7 +253,7 @@
       "unit": "bytes",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "matched-prediction_mae",
@@ -304,7 +304,7 @@
       "unit": "intensity levels",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "matched-prediction_rmse",
@@ -355,7 +355,7 @@
       "unit": "intensity levels",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "matched-prediction_entropy",
@@ -406,7 +406,7 @@
       "unit": "bits",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "matched-embed_seconds",
@@ -457,7 +457,7 @@
       "unit": "seconds",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "matched-extract_seconds",
@@ -508,7 +508,7 @@
       "unit": "seconds",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "matched-file_growth_bytes",
@@ -559,7 +559,7 @@
       "unit": "bytes",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     },
     {
       "id": "paired-mse",
@@ -624,7 +624,7 @@
       "unit": "intensity\u00b2",
       "chart": "bar",
       "privacy": "reviewed aggregate",
-      "export": "aggregate CSV"
+      "export": "aggregate CSV and chart PNG"
     }
   ]
 }
