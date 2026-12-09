@@ -10,7 +10,7 @@
     "unit": "requests",
     "chart": "donut",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "overview"
   },
   {
@@ -24,7 +24,7 @@
     "unit": "requests",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "overview"
   },
   {
@@ -40,7 +40,7 @@
     "unit": "images",
     "chart": "stack",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -54,7 +54,7 @@
     "unit": "images",
     "chart": "donut",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -68,7 +68,7 @@
     "unit": "images",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -82,7 +82,7 @@
     "unit": "images",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -96,7 +96,7 @@
     "unit": "images",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -110,7 +110,7 @@
     "unit": "images",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -124,7 +124,7 @@
     "unit": "intensity",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -138,7 +138,7 @@
     "unit": "bits",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -152,7 +152,7 @@
     "unit": "variance",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -166,7 +166,7 @@
     "unit": "fraction",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -180,7 +180,7 @@
     "unit": "correlation",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -194,7 +194,7 @@
     "unit": "fraction",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -208,7 +208,7 @@
     "unit": "power fraction",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -222,7 +222,7 @@
     "unit": "intensity levels",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -236,7 +236,7 @@
     "unit": "intensity levels",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -250,7 +250,7 @@
     "unit": "candidate BPP",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -266,7 +266,7 @@
     "unit": "relative energy",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -280,7 +280,7 @@
     "unit": "score",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -294,7 +294,7 @@
     "unit": "sum of squared distances",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -308,7 +308,7 @@
     "unit": "index",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -322,7 +322,7 @@
     "unit": "adjusted Rand index",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -336,7 +336,7 @@
     "unit": "images",
     "chart": "donut",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -350,7 +350,7 @@
     "unit": "fraction",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "dataset"
   },
   {
@@ -365,7 +365,7 @@
     "unit": "Smooth L1",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "training"
   },
   {
@@ -379,7 +379,7 @@
     "unit": "intensity levels",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "training"
   },
   {
@@ -393,7 +393,7 @@
     "unit": "intensity levels",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "training"
   },
   {
@@ -407,7 +407,7 @@
     "unit": "AdamW rate",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "training"
   },
   {
@@ -421,7 +421,7 @@
     "unit": "seconds",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "training"
   },
   {
@@ -435,7 +435,7 @@
     "unit": "bytes",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "training"
   },
   {
@@ -449,7 +449,7 @@
     "unit": "images",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "training"
   },
   {
@@ -463,7 +463,7 @@
     "unit": "fraction",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "training"
   },
   {
@@ -477,7 +477,7 @@
     "unit": "MAE",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "training"
   },
   {
@@ -491,7 +491,7 @@
     "unit": "intensity levels",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "training"
   },
   {
@@ -505,7 +505,7 @@
     "unit": "intensity levels",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "training"
   },
   {
@@ -519,7 +519,7 @@
     "unit": "fraction",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "training"
   },
   {
@@ -533,7 +533,7 @@
     "unit": "fraction",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "training"
   },
   {
@@ -547,7 +547,7 @@
     "unit": "fraction",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "training"
   },
   {
@@ -561,7 +561,7 @@
     "unit": "bits",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "training"
   },
   {
@@ -575,7 +575,7 @@
     "unit": "ms/batch",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "training"
   },
   {
@@ -589,7 +589,7 @@
     "unit": "fraction",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -603,7 +603,7 @@
     "unit": "dB",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -617,7 +617,7 @@
     "unit": "SSIM",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -631,7 +631,7 @@
     "unit": "intensity\u00b2",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -645,7 +645,7 @@
     "unit": "intensity",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -659,7 +659,7 @@
     "unit": "bits/pixel",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -673,7 +673,7 @@
     "unit": "bits/pixel",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -687,7 +687,7 @@
     "unit": "bytes",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -701,7 +701,7 @@
     "unit": "seconds",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -715,7 +715,7 @@
     "unit": "seconds",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -729,7 +729,7 @@
     "unit": "bits/pixel",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -743,7 +743,7 @@
     "unit": "dB",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -757,7 +757,7 @@
     "unit": "SSIM",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -771,7 +771,7 @@
     "unit": "intensity\u00b2",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -785,7 +785,7 @@
     "unit": "bytes",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -799,7 +799,7 @@
     "unit": "fraction",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -815,7 +815,7 @@
     "unit": "pixels",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -831,7 +831,7 @@
     "unit": "intensity",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -847,7 +847,7 @@
     "unit": "bits",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -863,7 +863,7 @@
     "unit": "bits",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -879,7 +879,7 @@
     "unit": "pixels",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -895,7 +895,7 @@
     "unit": "intensity",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "evaluation"
   },
   {
@@ -909,7 +909,7 @@
     "unit": "bits/pixel",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "comparison"
   },
   {
@@ -923,7 +923,7 @@
     "unit": "dB",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "comparison"
   },
   {
@@ -937,7 +937,7 @@
     "unit": "SSIM",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "comparison"
   },
   {
@@ -951,7 +951,7 @@
     "unit": "intensity\u00b2",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "comparison"
   },
   {
@@ -965,7 +965,7 @@
     "unit": "bytes",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "comparison"
   },
   {
@@ -979,7 +979,7 @@
     "unit": "intensity levels",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "comparison"
   },
   {
@@ -993,7 +993,7 @@
     "unit": "intensity levels",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "comparison"
   },
   {
@@ -1007,7 +1007,7 @@
     "unit": "bits",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "comparison"
   },
   {
@@ -1021,7 +1021,7 @@
     "unit": "seconds",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "comparison"
   },
   {
@@ -1035,7 +1035,7 @@
     "unit": "seconds",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "comparison"
   },
   {
@@ -1049,7 +1049,7 @@
     "unit": "bytes",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "comparison"
   },
   {
@@ -1065,7 +1065,7 @@
     "unit": "intensity\u00b2",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "comparison"
   },
   {
@@ -1079,7 +1079,7 @@
     "unit": "dB",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "day3"
   },
   {
@@ -1093,7 +1093,7 @@
     "unit": "SSIM",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "day3"
   },
   {
@@ -1107,7 +1107,7 @@
     "unit": "bytes",
     "chart": "bar",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "day3"
   },
   {
@@ -1121,7 +1121,7 @@
     "unit": "silhouette",
     "chart": "line",
     "privacy": "reviewed aggregate",
-    "export": "aggregate CSV",
+    "export": "aggregate CSV and chart PNG",
     "page": "day3"
   }
 ]

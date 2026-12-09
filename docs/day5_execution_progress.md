@@ -34,4 +34,5 @@
 | 23 Startup | Local and demo Windows launchers passed HTTP readiness and shutdown checks. |
 | 24 Outputs | Verified 27 browser screenshots and machine-readable reports in local artifact directories. |
 | 25 Documentation | Twelve Day 5 documents and this progress file recorded. |
-| 26–27 Publication and acceptance | Final source review, remote verification and acceptance recorded in the execution report. |
+| 26 Publication | Three reviewed commits pushed and matched against the 178-file GitHub tree. Follow-up chart PNG export passed all eight Chromium workflows. |
+| 27 Acceptance | Core workflows and publication verified. Historical raster gallery thumbnails and live Gemini verification remain open. |

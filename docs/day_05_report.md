@@ -41,8 +41,8 @@ Use the [local setup](local_setup.md) instructions. The local frontend
 runs at `http://127.0.0.1:5173` and its API specification at
 `http://127.0.0.1:8000/docs`. The demo uses ports 4173 and 8001.
 
-The gallery redraws approved aggregates. Historical raster figures and
-chart PNG export are outside the verified gallery scope. Live Gemini and
+The gallery redraws approved aggregates and exports chart PNG and CSV
+files. Historical raster figures remain outside the gallery. Live Gemini and
 additional browser engines were outside the test run. The local build and
 validation provide the starting point for the documented
 [deployment prerequisites](day6_deployment_readiness.md).

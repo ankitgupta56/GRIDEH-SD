@@ -11,7 +11,7 @@ validation performance, Day 3 region fit and embedding validation, and
 Day 4 full-primary and matched test comparisons. Figures distinguish
 classical pixel prediction from tumor classification.
 
-Aggregate curves are exposed as Recharts views with data tables and CSV
-exports. The collection excludes patient-level rows and original private
+Aggregate curves are exposed as Recharts views with data tables and PNG
+and CSV exports. The collection excludes patient-level rows and original private
 figure crops. The build script extracts specific permitted aggregate
 columns and never writes group identifiers or source paths to public JSON.

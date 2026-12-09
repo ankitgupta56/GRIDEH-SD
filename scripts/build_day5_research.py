@@ -29,7 +29,7 @@ def emit(section, identifier, title, source, scope, rows, series, unit, chart="b
             "unit": unit,
             "chart": chart,
             "privacy": "reviewed aggregate",
-            "export": "aggregate CSV",
+            "export": "aggregate CSV and chart PNG",
         }
     )
 

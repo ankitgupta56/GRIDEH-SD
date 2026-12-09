@@ -8,7 +8,7 @@ workflows use procedural inputs and previously computed research aggregates.
 | Existing research preflight | 42 passed |
 | Full Python suite | 47 passed, including five new API tests |
 | Frontend unit tests | 3 passed |
-| Playwright Chromium | 8 passed, 0 skipped, 28.6 seconds |
+| Playwright Chromium | 8 passed, 0 skipped, 31.1 seconds |
 | All six predictors through the local API | Exact synthetic cover and text recovery |
 | TypeScript, ESLint and production build | Passed |
 | Pinned API dependency audit and npm audit | 0 known vulnerabilities reported in each |
@@ -17,7 +17,7 @@ workflows use procedural inputs and previously computed research aggregates.
 Browser coverage includes Unicode text, RGB image and fictional report round
 trips, approval, malformed and oversized input rejection, computed region
 maps, real dual CNN inference, native PNG upload, keyboard navigation, both
-themes and desktop, tablet and mobile viewports. API checks also cover
+themes, desktop, tablet and mobile viewports, and chart PNG download. API checks also cover
 session isolation, expiry, invalid options, origin checks and independent
 cover and image payload comparison.
 
