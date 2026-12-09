@@ -52,3 +52,26 @@ The region models, frozen selected policy and checkpoint fingerprints are
 saved under the ignored Day 3 results directory. The fit runner uses only
 training images. The validation runner checks test-manifest isolation
 without opening test images.
+
+## Day 4
+
+Use the same environment and private installed assets. In PowerShell from
+the repository root, run the gate, freeze the protocol, and only then open
+the approved test split:
+
+```powershell
+$p = ".\.venv\Scripts\python.exe"
+& $p -m pytest
+& $p -m scripts.verify_day2
+& $p -m scripts.run_day4_payloads
+& $p -m scripts.run_day4_test_evaluation --freeze
+& $p -m scripts.run_day4_test_evaluation
+& $p -m scripts.build_day4_examples
+& $p -m scripts.summarize_day4
+& $p -m scripts.plot_day4
+```
+
+Stop at any failed command. The private frozen record must stay unchanged
+for resume. Do not overwrite the developmental gate artifacts during an
+active frozen test run. If rerunning development after completion, archive
+the original independent experiment separately first.

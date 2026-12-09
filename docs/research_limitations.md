@@ -24,3 +24,11 @@ can be substantial. The format requires matching globally installed model and
 region assets. It does not preserve the source PNG encoding, tolerate metadata
 stripping or lossy changes, or provide encryption or authentication. Full-model
 prediction reproducibility is tied to the controlled device and software.
+
+Day 4 typed image recovery preserves supported decoded native uint8 pixels
+and mode metadata. It does not reconstruct arbitrary EXIF or the original
+encoded file. Large or high-entropy secrets can exceed capacity, including
+the same-size native MRI attempts in the development experiment. Offline
+reports are fictional templates, with no live external AI generation in
+the reported results. Test cohort comparison results do not authorize
+reselecting the frozen primary method.
