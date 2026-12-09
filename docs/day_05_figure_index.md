@@ -26,3 +26,8 @@ filters, fullscreen and download, file errors, chart exports, the region
 legend and procedural recovery, responsive layouts, themes, offline report
 review and extraction, and exact Unicode recovery. The new manifest is
 `artifacts/results/day5/completion/screenshot-manifest.json`.
+
+The `gemini-live-followup/` subdirectory contains two Chromium evidence
+renders. One displays the validated report presented for review. The other
+shows the actual original, stego, and recovered procedural images alongside
+the measured recovery metrics.

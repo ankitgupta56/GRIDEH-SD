@@ -53,3 +53,9 @@
   were verified. One explicitly authorized fictional generation attempt
   returned HTTP 502 with `REPORT_PROVIDER`. No report was produced for
   user approval or recovery. No retry was sent.
+- A separately authorized request to `gemini-3.5-flash-lite` returned
+  HTTP 200. The user approved the exact validated fictional report before
+  capacity estimation and embedding. The recovered report and cover were
+  independently compared with their originals and matched exactly.
+- Final checks passed 62 Python tests, 3 frontend unit tests and 11 Chromium
+  workflows. Day 5 acceptance is complete.

@@ -22,7 +22,7 @@ pattern and bounded length. The demo profile disables Gemini.
 
 Controlled mocks verify consent rejection, absent configuration, invalid key,
 unsupported model, throttling, timeout, network failure and invalid response.
-One authorized live request was attempted with configured credentials.
-The application returned HTTP 502 with `REPORT_PROVIDER` and no report.
-The sanitized error does not identify the provider or network cause.
-Another live attempt requires separate authorization.
+The initial authorized request returned HTTP 502 with `REPORT_PROVIDER`.
+One separately authorized request using `gemini-3.5-flash-lite` succeeded.
+After explicit user approval, report and cover recovery matched exactly.
+Future live requests require separate authorization.

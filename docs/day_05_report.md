@@ -31,7 +31,7 @@ research dashboards register 79 aggregate views, with 2 overview, 23
 dataset, 16 training, 22 evaluation, 12 comparison and 4 Day 3 views.
 Operational previews and region maps are in addition to that count.
 
-The [testing report](day5_testing_report.md) records 56 Python, 3 frontend
+The [testing report](day5_testing_report.md) records 62 Python, 3 frontend
 and 11 Chromium tests in the completion pass. The
 [figure index](day_05_figure_index.md) maps the original 27 screenshots and
 19 completion captures. Verification JSON, test reports and audits are under
@@ -51,3 +51,8 @@ See the [completion acceptance record](day5_final_acceptance.md),
 [bundle measurements](frontend_performance.md), and
 [deployment prerequisites](day6_deployment_readiness.md). Completion evidence
 is stored under `artifacts/results/day5/completion/`.
+
+Day 5 is complete. The separately authorized Gemini follow-up generated a
+schema-valid fictional report, which was explicitly approved, embedded,
+and extracted. All 489 report bytes and 102,400 procedural cover pixels
+matched their originals.

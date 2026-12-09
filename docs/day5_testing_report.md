@@ -54,3 +54,25 @@ The subsequent single authorized live Gemini test returned HTTP 502
 transport details. Since generation returned no report, the remaining
 live-report steps were not run. The offline report round trip remains
 verified. See `gemini-live/verification.json` under the completion results.
+
+## Authorized Gemini follow-up
+
+One request using `gemini-3.5-flash-lite` returned HTTP 200. After schema
+and disclaimer validation and the user's explicit approval, the report
+was embedded in a 320 × 320 procedural cover and extracted.
+
+| Measurement | Value |
+|---|---:|
+| Recovered cover pixel mismatches | 0 / 102,400 |
+| Recovered report bit errors and bit error rate | 0 / 3,912 and 0 |
+| Stego PSNR, SSIM, MSE versus original | 66.059 dB, 0.999804, 0.016113 |
+| Recovered cover PSNR, SSIM, MSE versus original | Infinite, 1.000000, 0 |
+| Capacity | 421 / 6,315 bytes (6.67%) |
+| Generation | 1,494.73 ms |
+| Approval, capacity, embedding, extraction | 4.38, 18.96, 37.75, 38.11 ms |
+| Sum of measured API operations, excluding review wait | 1,593.93 ms |
+
+The final regression run passed 62 Python, 3 frontend unit, and 11 Chromium
+tests. Ruff, pip check, ESLint, TypeScript, and the production build passed.
+The live workflow evidence is in
+`artifacts/results/day5/completion/gemini-live-followup/`.
