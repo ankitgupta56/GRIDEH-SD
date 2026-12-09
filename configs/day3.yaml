@@ -1,0 +1,15 @@
+seed: 42
+region_sides: [8, 16, 32]
+training_images_per_class: 60
+training_blocks_per_image: 32
+validation_images_per_class: 8
+rates: [0.01, 0.05, 0.10, 0.20, 0.30, max]
+thresholds: [0, 1, 2, 3, 4, 5, 8]
+protect_hia: true
+frozen_for_day4:
+  protocol: grdh-png-v1
+  predictor: median
+  region_side: 8
+  mode: uniform
+  thresholds: [1, 1, -1]
+  local_region_asset: artifacts/results/day3/region_8.json
