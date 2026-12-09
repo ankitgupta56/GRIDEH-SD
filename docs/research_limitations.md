@@ -16,3 +16,11 @@
   near half-integer boundaries can differ across backends or execution shapes.
 - Provisional expansion statistics exclude overhead and cannot establish net
   payload capacity, exact cover recovery, or exact payload recovery.
+
+Day 3 measures exact pixel and byte-payload recovery on synthetic covers and a
+small development validation subset. Its LIA/MIA/HIA regions are computational.
+Per-image recovery metadata is inside the lossless PNG and its storage overhead
+can be substantial. The format requires matching globally installed model and
+region assets. It does not preserve the source PNG encoding, tolerate metadata
+stripping or lossy changes, or provide encryption or authentication. Full-model
+prediction reproducibility is tied to the controlled device and software.

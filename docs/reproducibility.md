@@ -32,3 +32,23 @@ Use a new run ID for a different training configuration.
 The test manifest is read for fingerprint, path and overlap verification.
 Test images are excluded from the Day 2 loader allowlist. Train and validation
 file bytes are checked against the original audit by the EDA runner.
+
+## Day 3
+
+Run from the project root using the same virtual environment and the private
+Day 2 checkpoints:
+
+```powershell
+& $p -m pytest tests/unit/test_rdh.py
+& $p -m scripts.verify_day2
+& $p -m scripts.fit_region_classifier
+& $p -m scripts.run_rdh_synthetic
+& $p -m scripts.run_rdh_validation
+& $p -m scripts.plot_day3
+```
+
+Use the approved validation manifest and config from the repository.
+The region models, frozen selected policy and checkpoint fingerprints are
+saved under the ignored Day 3 results directory. The fit runner uses only
+training images. The validation runner checks test-manifest isolation
+without opening test images.

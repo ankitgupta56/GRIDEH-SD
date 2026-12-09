@@ -81,3 +81,11 @@ model reached integer MAE 0.937, the local-only CNN 0.917, and the classical
 reference median 0.988. See the [Day 2 report](docs/day_02_report.md) and
 [EDA report](docs/eda_report.md). These validation experiments did not open
 test images or perform reversible embedding.
+
+## Day 3 research
+
+The GRDH PNG protocol recovered the original pixel array and payload bytes
+from all 1,176 accepted validation embeddings. Another 24 requests were
+rejected for capacity. The recovery map is carried in PNG metadata. The
+[Day 3 report](docs/day_03_report.md) describes the matched comparisons,
+measured overhead, frozen policy and limitations.
