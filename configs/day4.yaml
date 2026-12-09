@@ -1,0 +1,26 @@
+protocol: grdh-png-v1
+envelope: grpl-v1
+region_side: 8
+primary: A
+seed: 42
+primary_coverage: all
+secondary_per_class: 12
+primary_workers: 3
+rates: [0.01, 0.025, 0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.40, max]
+ablation_rates: [0.10, max]
+methods:
+  A: [median, uniform, 1, false]
+  B: [local, uniform, 1, false]
+  C: [dual, uniform, 1, false]
+  D: [median, region, 3, false]
+  E: [local, region, 3, false]
+  F: [dual, region, 3, false]
+  G: [local, class, 4, false]
+  H: [dual, class, 4, false]
+  I: [local, region, 3, true]
+statistics:
+  bootstrap_draws: 2000
+  bootstrap_unit: enforced_similarity_group
+  paired_comparisons: same_cover_same_rate_jointly_accepted
+  confidence_level: 0.95
+failure_policy: retain_capacity_rejections_and_stop_on_integrity_or_recovery_failure

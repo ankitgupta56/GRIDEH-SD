@@ -62,6 +62,7 @@ artifacts/checkpoints/**
 artifacts/logs/**
 artifacts/figures/**
 artifacts/results/**
+/artifacts/examples/
 !artifacts/checkpoints/.gitkeep
 !artifacts/logs/.gitkeep
 !artifacts/figures/.gitkeep
