@@ -35,7 +35,7 @@ jobs:
         run: |
           ruff check
           ruff format --check
-          python -m pytest -q tests/integration/test_day5_api.py tests/integration/test_day5_completion.py tests/integration/test_day6_public.py
+          python -m pytest -q tests/integration/test_day5_api.py tests/integration/test_day5_completion.py tests/integration/test_day6_public.py tests/integration/test_day61_gemini.py
       - name: Frontend lint, TypeScript, unit tests and build
         working-directory: frontend
         run: |

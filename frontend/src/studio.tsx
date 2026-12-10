@@ -3,7 +3,7 @@ import { lazy, Suspense, useEffect, useState, type ChangeEvent } from 'react'
 import { useMutation, useQuery } from '@tanstack/react-query'
 import { Check, Download, ScanLine, UploadCloud } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { api, defaults, download, json, n, post, utf8Size, type Capabilities, type Model, type Options, type Result, type Sample } from './api'
+import { api, defaults, download, geminiStatus, json, n, post, utf8Size, type Capabilities, type Model, type Options, type Result, type Sample } from './api'
 import { ChartView, Histogram } from './charts'
 const Surface = lazy(()=>import('./surface'))
 
@@ -83,6 +83,10 @@ function ResultCard({result}:{result:Result}) {
     </>}
   </section>
 }
+type Draft = {report_id:string; report:Record<string,string>; fallback?:boolean; fit?:{
+  fits:boolean; required_bytes:number; available_bytes:number; findings_utf8_bytes:number; shortened:boolean
+}}
+
 export function Studio({kind}:{kind:'text'|'image'|'report'}) {
   const state=useInputs()
   const [text,setText]=useState('Reversible research demo · नमस्ते')
@@ -94,8 +98,23 @@ export function Studio({kind}:{kind:'text'|'image'|'report'}) {
   const [provider,setProvider]=useState('offline')
   const [consent,setConsent]=useState(false)
   const [approval,setApproval]=useState('')
-  const generation=useMutation({mutationFn:()=>json<{report_id:string;report:Record<string,string>}>('/reports/generate',{scenario,length,provider,label:state.options.label,consent}),onMutate:()=>setApproval('')})
-  const review=useMutation({mutationFn:()=>json<{approval_id:string}>('/reports/approve',{report_id:generation.data?.report_id,confirmed:true}),onSuccess:data=>setApproval(data.approval_id)})
+  const [draft,setDraft]=useState<Draft>()
+  const [findings,setFindings]=useState('')
+  const coverage={sample:state.sample,options:state.options}
+  function applyDraft(value:Draft) {
+    setDraft(value)
+    setFindings(value.report.findings)
+    setApproval('')
+  }
+  const generation=useMutation({mutationFn:()=>json<Draft>('/reports/generate',
+    {scenario,length,provider,label:state.options.label,consent,...coverage}),
+    onMutate:()=>{setApproval('');setDraft(undefined)},onSuccess:value=>{
+      applyDraft(value)
+      if(provider==='gemini') void state.capability.refetch()
+    }})
+  const edit=useMutation({mutationFn:()=>json<Draft>('/reports/edit',
+    {report_id:draft?.report_id,findings,...coverage}),onSuccess:applyDraft})
+  const review=useMutation({mutationFn:()=>json<{approval_id:string}>('/reports/approve',{report_id:draft?.report_id,confirmed:true}),onSuccess:data=>setApproval(data.approval_id)})
   const work=useMutation({mutationFn:(stage:'capacity'|'embed')=>post<Result>('/'+stage+'/'+kind,{...state.data,text:kind==='text'?text:undefined,secret,secret_sample:secretSample,approval_id:approval||undefined})})
   const secretInfo=useQuery({queryKey:['secret',secret,secretSample],queryFn:()=>post<Record<string,unknown>>('/images/inspect',{role:'secret',secret,secret_sample:secretSample}),enabled:kind==='image'})
   const title={text:'Text-in-Image',image:'Image-in-Image',report:'Synthetic Report'}[kind]
@@ -112,18 +131,25 @@ export function Studio({kind}:{kind:'text'|'image'|'report'}) {
     </>}
     {kind==='report'&&<>
       <p className="notice">SYNTHETIC AI-GENERATED REPORT — FOR RESEARCH DEMONSTRATION ONLY — NOT FOR CLINICAL USE.</p>
+      <p role="status">{geminiStatus(state.capability.data)}</p>
       <div className="fields"><label>Scenario<select value={scenario} onChange={e=>setScenario(e.target.value)}>{['uniform','banded','speckled'].map(s=><option key={s}>{s}</option>)}</select></label>
       <label>Sentences<input type="number" min="1" max="24" value={length} onChange={e=>setLength(Number(e.target.value))}/></label>
       <label>Provider<select value={provider} onChange={e=>setProvider(e.target.value)}><option value="offline">Offline fictional template</option><option value="gemini" disabled={!state.capability.data?.gemini}>Gemini</option></select></label></div>
       {provider==='gemini'&&<label><input type="checkbox" checked={consent} onChange={e=>setConsent(e.target.checked)}/> Consent to send fictional scenario fields only</label>}
-      <button onClick={()=>generation.mutate()} disabled={generation.isPending}>Generate report</button>
-      <Failure error={generation.error||review.error}/>
-      {generation.data&&<><div className="report"><p>{generation.data.report.method} · {generation.data.report.report_id}</p><p>{generation.data.report.findings}</p><p>{generation.data.report.impression}</p></div>
-      <button onClick={()=>review.mutate()} disabled={review.isPending||!!approval}>{approval?'Report approved':'I reviewed and approve this report'}</button></>}
+      <button onClick={()=>generation.mutate()} disabled={generation.isPending || (provider==='gemini'&&!consent)}>Generate report</button>
+      <Failure error={generation.error||edit.error||review.error}/>
+      {draft&&<><div className="report"><p>{draft.report.method} · {draft.report.report_id}</p><p>{draft.report.impression}</p></div>
+      {draft.fallback&&<p role="status">Gemini could not generate this report. An offline template was used.</p>}
+      <label>Fictional findings<textarea value={findings} maxLength={1000} onChange={event=>{setFindings(event.target.value);setApproval('')}}/></label>
+      <p>{utf8Size(findings)} UTF-8 bytes in findings</p>
+      {draft.fit&&<p>{draft.fit.required_bytes} of {draft.fit.available_bytes} payload bytes on the checked cover.
+        {draft.fit.shortened&&' The draft was shortened to fit.'}</p>}
+      {findings!==draft.report.findings&&<button onClick={()=>edit.mutate()} disabled={edit.isPending||!findings.trim()}>Save fictional edits</button>}
+      <button onClick={()=>review.mutate()} disabled={review.isPending||!!approval||findings!==draft.report.findings}>{approval?'Report approved':'I reviewed and approve this report'}</button></>}
     </>}</section></div>
     <Settings state={state}/>
-    <div className="toolbar"><button onClick={()=>work.mutate('capacity')} disabled={work.isPending||(kind==='report'&&!approval)}>Check capacity</button>
-    <button className="primary" onClick={()=>work.mutate('embed')} disabled={work.isPending||(kind==='report'&&!approval)}>Embed and verify</button>
+    <div className="toolbar"><button onClick={()=>work.mutate('capacity')} disabled={work.isPending||(kind==='report'&&(!approval||findings!==draft?.report.findings))}>Check capacity</button>
+    <button className="primary" onClick={()=>work.mutate('embed')} disabled={work.isPending||(kind==='report'&&(!approval||findings!==draft?.report.findings))}>Embed and verify</button>
     {work.isPending&&<span role="status">Processing and checking recovery…</span>}</div>
     <Failure error={work.error}/>{work.data&&<ResultCard result={work.data}/>}</>
 }

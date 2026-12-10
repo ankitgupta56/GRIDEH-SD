@@ -1,0 +1,64 @@
+GRIDEH-SD | DAY 6.1 EXECUTION REPORT
+Status: PARTIAL pending Render configuration and authorized live verification.
+
+IMPLEMENTATION
+
+The production profile recognizes an explicitly configured public Gemini feature.
+Procedural scenario selection and consent gate the provider call. The server
+validates structured output, applies the mandatory fictional disclaimer, and
+fits or shortens the UTF-8 draft against the actual reversible embedding budget.
+Editing stays on the application server and requires explicit approval of the
+edited draft. The existing RDH engine performs embedding and exact recovery.
+Offline fictional templates remain available and serve as the provider fallback.
+
+The administrator dashboard uses a PBKDF2-SHA256 password verifier, an expiring
+Secure, HttpOnly, SameSite-Strict cookie, a login budget, and the existing exact
+HTTPS Origin policy. Status and configuration changes require authentication.
+Key replacement checks Google model metadata, retains the existing key after
+rejection, and switches in memory after validation and activation. The identifier
+is random and independent of the key. Audit events exclude key material.
+
+Runtime configuration, counters and admin sessions reset when the Render worker
+restarts, redeploys or spins down. Durable settings belong in the Render
+environment. The app never receives a Render management credential.
+
+The app tracks application-observed requests. It has no view into the Google
+project's remaining quota. HTTP 429 enters a cooldown and does not retry.
+Short transient failures can trigger one bounded retry. Credential replacement
+does not reset project quota or bypass the application cooldown.
+
+VERIFICATION
+
+The full Python suite passed 73 tests, with one upstream TestClient warning.
+Ruff checks and formatting, ESLint, three frontend unit tests and the
+production build passed. The frontend bundle and sanitized JSON evidence
+scan found no matching credential patterns.
+
+The Docker build and default-off container smoke passed. Unicode text, RGB
+image and offline report fixtures independently recovered with zero cover
+pixel mismatches and zero payload bit errors. Existing application browser
+regressions passed all eleven scenarios. Two new mocked Chromium scenarios
+passed and captured the masked admin screen, Gemini draft review and offline
+fallback. The API regressions cover unauthorized requests, session expiration,
+invalid and valid replacement, restart behavior, fallback, timeout and quota
+cases, capacity shortening, approved edited payload recovery and redaction.
+
+Evidence:
+  artifacts/results/day61/python.xml
+  artifacts/results/day61/docker-smoke.json
+  artifacts/results/day61/browser/
+  artifacts/results/day61/browser-mock.json
+  artifacts/figures/day61/mocked/
+  docs/day61_gemini.md (architecture, replacement, quota diagrams and setup)
+
+HOSTING AND REMAINING ACCEPTANCE
+
+Existing Day 6 service: https://grideh-sd-demo.onrender.com
+The verified Day 6 deployment predates Day 6.1. No new live Gemini generation
+or hosted credential activation was performed during local verification.
+Require user configuration in Render, the verified GitHub Actions result,
+Free service deployment, explicit authorization for a minimal live test,
+hosted admin/key-rotation verification, and hosted exact approved report recovery
+before marking Day 6.1 complete.
+
+No paid service, new datasets, training, or Day 7 work was initiated.

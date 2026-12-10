@@ -32,12 +32,38 @@ class Generate(BaseModel):
     length: int = Field(default=3, ge=1, le=24, strict=True)
     provider: Literal["offline", "gemini"] = "offline"
     consent: bool = False
+    sample: Literal["smooth", "rings", "blocks"] | None = None
+    options: Options | None = None
 
 
 class Approval(BaseModel):
     model_config = ConfigDict(extra="forbid")
     report_id: str = Field(min_length=20, max_length=40)
     confirmed: bool = False
+
+
+class EditReport(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    report_id: str = Field(min_length=20, max_length=40)
+    findings: str = Field(min_length=1, max_length=1000)
+    sample: Literal["smooth", "rings", "blocks"] | None = None
+    options: Options | None = None
+
+
+class AdminLogin(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    password: str = Field(min_length=1, max_length=256)
+
+
+class ReplacementKey(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    key: str = Field(min_length=20, max_length=128)
+    activate: bool = False
+
+
+class ProviderToggle(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    enabled: bool
 
 
 class Result(BaseModel):

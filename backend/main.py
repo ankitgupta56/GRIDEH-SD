@@ -5,15 +5,17 @@ import json
 import logging
 import math
 import os
+import re
 from contextlib import asynccontextmanager
-from dataclasses import asdict
+from dataclasses import asdict, replace
+from functools import partial
 from urllib.parse import urlsplit
 
 import numpy as np
 from fastapi import APIRouter, FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import Response
+from fastapi.responses import JSONResponse, Response
 from pydantic import ValidationError
 from starlette.datastructures import UploadFile
 from starlette.formparsers import MultiPartParser
@@ -21,6 +23,7 @@ from starlette.formparsers import MultiPartParser
 from grideh.payloads.envelope import MAGIC, deserialize, image_payload, text_payload
 from grideh.payloads.reports import (
     ApprovedReport,
+    GeminiFailure,
     Report,
     approve,
     generate_synthetic_report,
@@ -32,7 +35,17 @@ from grideh.rdh.codec import KEY, decode_header, prepare, recover_png
 from .assets import ROOT, SAMPLES, Registry, sample, sample_png, secret_sample
 from .gallery import Gallery
 from .imaging import analyze, change_metrics, details, file_png
-from .schemas import Approval, Generate, Options, Result
+from .public_gemini import ADMIN_COOKIE, ADMIN_TTL, PublicGemini
+from .schemas import (
+    AdminLogin,
+    Approval,
+    EditReport,
+    Generate,
+    Options,
+    ProviderToggle,
+    ReplacementKey,
+    Result,
+)
 from .security import MAX_FILE, Boundary, File, Problem, Store, WorkPool, bad_png, decode_png
 
 MultiPartParser.spool_max_size = MAX_FILE
@@ -125,6 +138,7 @@ def create_app(mode=None, registry=None, store=None):
     if production and (mode != "demo" or device != "cpu" or registry is not None):
         raise ValueError("Production requires the built-in CPU synthetic demo")
     registry = registry or Registry(mode, device=device)
+    public_gemini = PublicGemini() if production else None
     store = store or (Store(maximum=96, max_bytes=24 * 1024**2) if production else Store())
     pool = WorkPool()
     defaults = (
@@ -208,12 +222,17 @@ def create_app(mode=None, registry=None, store=None):
 
     @routes.get("/capabilities")
     async def capabilities():
+        gemini_state = public_gemini.state() if public_gemini else None
         return {
             "mode": mode,
             "uploads": mode == "local",
             "arbitrary_extraction": mode == "local",
-            "gemini": mode == "local"
+            "gemini": gemini_state == "available"
+            if production
+            else mode == "local"
             and bool(os.getenv("GEMINI_API_KEY") and os.getenv("GRIDEH_GEMINI_MODEL")),
+            "gemini_state": gemini_state,
+            "admin_configured": bool(public_gemini and public_gemini.password),
             "max_upload_bytes": MAX_FILE,
             "max_side": 1024,
             "protocol": "GRDH PNG v1",
@@ -367,28 +386,46 @@ def create_app(mode=None, registry=None, store=None):
 
     @routes.post("/reports/generate")
     async def generate_report(request: Request, fields: Generate):
-        if fields.provider == "gemini" and (
-            mode != "local"
-            or not fields.consent
-            or not os.getenv("GEMINI_API_KEY")
-            or not os.getenv("GRIDEH_GEMINI_MODEL")
-        ):
+        local_config = (
+            mode == "local" and os.getenv("GEMINI_API_KEY") and os.getenv("GRIDEH_GEMINI_MODEL")
+        )
+        public_config = public_gemini and public_gemini.password
+        if fields.provider == "gemini" and not (fields.consent and (local_config or public_config)):
             raise Problem(
                 "EXTERNAL_UNAVAILABLE",
                 "External generation is unavailable or not approved.",
                 "Use offline mode or configure Gemini and explicitly consent.",
                 403,
             )
-        try:
-            report = await pool.run(
-                lambda: generate_synthetic_report(
+
+        def operation():
+            provider = fields.provider
+            fallback = False
+            generator = None
+            if public_gemini and provider == "gemini":
+                generator = partial(public_gemini.generate, request.state.session)
+            try:
+                report = generate_synthetic_report(
                     fields.scenario,
-                    fields.label,
-                    length=fields.length,
-                    provider=fields.provider,
+                    "unknown" if production else fields.label,
+                    length=min(fields.length, 4) if production else fields.length,
+                    provider=provider,
                     allow_external=fields.consent,
+                    generator=generator,
                 )
-            )
+            except GeminiFailure:
+                if not public_gemini:
+                    raise
+                fallback = True
+                report = generate_synthetic_report(fields.scenario, length=1)
+            if production:
+                report, info = report_size(report, fields, shorten=True)
+            else:
+                info = None
+            return report, info, fallback
+
+        try:
+            report, info, fallback = await pool.run(operation)
         except (ValueError, RuntimeError) as error:
             raise Problem(
                 "REPORT_PROVIDER",
@@ -396,7 +433,111 @@ def create_app(mode=None, registry=None, store=None):
                 "Retry offline or check the external provider settings.",
                 502,
             ) from error
-        return {"report_id": store.put(request.state.session, report), "report": asdict(report)}
+        return {
+            "report_id": store.put(request.state.session, report),
+            "report": asdict(report),
+            "fit": info,
+            "fallback": fallback,
+        }
+
+    def report_size(report, fields, *, shorten=False):
+        selected = fields.options or Options()
+        cover = sample(fields.sample or "smooth")
+        config = registry.config(selected)
+        prepared = prepare(cover, config.assets.predictor, config.assets.regions)
+        maximum = 5 if shorten else 1
+        for attempt in range(maximum):
+            envelope = report_payload(approve(report, confirmed=True), compress=selected.compress)
+            fit = fit_payload(cover, envelope, config, prepared=prepared)[0]
+            if fit["success"] or attempt + 1 == maximum or len(report.findings) <= 24:
+                return report, {
+                    "fits": fit["success"],
+                    "required_bytes": fit["required_bytes"],
+                    "available_bytes": fit["available_pixel_bytes"],
+                    "findings_utf8_bytes": len(report.findings.encode("utf-8")),
+                    "shortened": attempt > 0,
+                }
+            trimmed = report.findings[: len(report.findings) // 2].rstrip()
+            report = replace(report, findings=trimmed + "…")
+        raise AssertionError("Report fit loop did not terminate")
+
+    @routes.post("/reports/edit")
+    async def edit_report(request: Request, fields: EditReport):
+        current = store.get(request.state.session, fields.report_id, Report)
+        findings = fields.findings.strip()
+        if not findings or re.search(r"AIza[A-Za-z0-9_-]{30,}", findings):
+            raise Problem("REPORT_EDIT", "Review the report text.", "Use fictional text only.", 422)
+        report = replace(current, findings=findings)
+        if production:
+            report, info = await pool.run(lambda: report_size(report, fields))
+        else:
+            info = None
+        return {
+            "report_id": store.put(request.state.session, report),
+            "report": asdict(report),
+            "fit": info,
+        }
+
+    if public_gemini:
+
+        def auth(request: Request):
+            token = request.cookies.get(ADMIN_COOKIE, "")
+            public_gemini.authorize(token)
+            return token
+
+        @routes.post("/admin/login")
+        async def admin_login(fields: AdminLogin):
+            token = await pool.run(lambda: public_gemini.login(fields.password))
+            response = JSONResponse({"authenticated": True})
+            response.set_cookie(
+                ADMIN_COOKIE,
+                token,
+                max_age=ADMIN_TTL,
+                secure=True,
+                httponly=True,
+                samesite="strict",
+                path="/api/v1/admin",
+            )
+            return response
+
+        @routes.post("/admin/logout")
+        async def admin_logout(request: Request):
+            public_gemini.logout(auth(request))
+            response = JSONResponse({"authenticated": False})
+            response.delete_cookie(
+                ADMIN_COOKIE, secure=True, httponly=True, samesite="strict", path="/api/v1/admin"
+            )
+            return response
+
+        @routes.get("/admin/status")
+        async def admin_status(request: Request):
+            auth(request)
+            return public_gemini.details()
+
+        @routes.post("/admin/provider")
+        async def admin_provider(request: Request, fields: ProviderToggle):
+            auth(request)
+            public_gemini.toggle(fields.enabled)
+            return public_gemini.details()
+
+        @routes.post("/admin/key")
+        async def admin_key(request: Request, fields: ReplacementKey):
+            token = auth(request)
+            valid = await pool.run(
+                lambda: public_gemini.replacement(token, fields.key, fields.activate)
+            )
+            if not valid:
+                raise Problem(
+                    "KEY_REJECTED",
+                    "Replacement validation failed.",
+                    "Check model access and credentials.",
+                    422,
+                )
+            return {
+                "validated": True,
+                "activated": fields.activate,
+                "key_identifier": public_gemini.details()["key_identifier"],
+            }
 
     @routes.post("/reports/approve")
     async def approve_report(request: Request, fields: Approval):

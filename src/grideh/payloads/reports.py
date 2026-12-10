@@ -11,6 +11,7 @@ import ssl
 import time
 from dataclasses import asdict, dataclass
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 
 from grideh.payloads.envelope import canonical_json, serialize
 
@@ -53,6 +54,20 @@ def _provider_category(raw):
     except (ValueError, TypeError, KeyError):
         pass
     return "unclassified"
+
+
+def _retry_after(value):
+    if not value or len(value) > 80:
+        return 0
+    if re.fullmatch(r"\d{1,6}", value):
+        return int(value)
+    try:
+        stamp = parsedate_to_datetime(value)
+        if stamp.tzinfo is None:
+            return 0
+        return max(0, int((stamp - datetime.now(timezone.utc)).total_seconds()) + 1)
+    except (ValueError, OverflowError, TypeError):
+        return 0
 
 
 def _provider_text(raw):
@@ -133,8 +148,11 @@ def report_payload(approved, *, compress=True):
     return serialize("report", content, compress=compress)
 
 
-def _gemini(scenario, length):
-    key, model = os.environ.get("GEMINI_API_KEY"), os.environ.get("GRIDEH_GEMINI_MODEL", "")
+def _gemini(scenario, length, *, credentials=None):
+    key, model = credentials or (
+        os.environ.get("GEMINI_API_KEY"),
+        os.environ.get("GRIDEH_GEMINI_MODEL", ""),
+    )
     safe_model = model if re.fullmatch(r"gemini-[a-zA-Z0-9.-]{1,80}", model) else None
     if key and safe_model and key in safe_model:
         safe_model = None
@@ -146,7 +164,18 @@ def _gemini(scenario, length):
         f"pattern, in {length} short sentences. Do not name patients, diagnose disease, "
         "interpret real images, or offer medical advice."
     )
-    body = canonical_json({"contents": [{"parts": [{"text": prompt}]}]})
+    payload = {"contents": [{"parts": [{"text": prompt}]}]}
+    if credentials is not None:
+        payload["generationConfig"] = {
+            "maxOutputTokens": 192,
+            "responseMimeType": "application/json",
+            "responseSchema": {
+                "type": "OBJECT",
+                "properties": {"findings": {"type": "STRING"}},
+                "required": ["findings"],
+            },
+        }
+    body = canonical_json(payload)
     connection = None
     try:
         if not key or not safe_model:
@@ -154,7 +183,7 @@ def _gemini(scenario, length):
         try:
             operation = "request"
             connection = http.client.HTTPSConnection(
-                "generativelanguage.googleapis.com", timeout=20
+                "generativelanguage.googleapis.com", timeout=7 if credentials else 20
             )
             connection.request(
                 "POST",
@@ -176,11 +205,25 @@ def _gemini(scenario, length):
         except (OSError, http.client.HTTPException):
             raise GeminiFailure(operation, "transport_error") from None
         if status != 200:
-            raise GeminiFailure("http_status", _provider_category(response_bytes))
+            failure = GeminiFailure("http_status", _provider_category(response_bytes))
+            header = getattr(response, "getheader", lambda _: None)("Retry-After")
+            failure.retry_after = _retry_after(header)
+            raise failure
         if len(response_bytes) > 128_000:
             raise GeminiFailure("response_body", "response_too_large")
-        return _provider_text(response_bytes)
+        text = _provider_text(response_bytes)
+        if credentials is None:
+            return text
+        try:
+            draft = json.loads(text)
+            findings = draft["findings"]
+            if set(draft) != {"findings"} or not isinstance(findings, str) or not findings.strip():
+                raise ValueError("Invalid draft fields")
+        except (ValueError, KeyError, TypeError):
+            raise GeminiFailure("response_parse", "invalid_response") from None
+        return findings.strip()
     except GeminiFailure as error:
+        error.status = status
         LOGGER.warning(
             "Gemini failure stage=%s upstream_http_status=%s category=%s model=%s elapsed_ms=%d",
             error.stage,
@@ -203,6 +246,7 @@ def generate_synthetic_report(
     provider="offline",
     generated_at=None,
     allow_external=False,
+    generator=None,
 ):
     if (
         scenario not in SCENARIOS
@@ -222,7 +266,7 @@ def generate_synthetic_report(
     elif provider == "gemini":
         if allow_external is not True:
             raise PermissionError("External generation requires explicit authorization")
-        details = _gemini(scenario, length)
+        details = (generator or _gemini)(scenario, length)
         method = "gemini"
     else:
         raise ValueError("Unknown synthetic report provider")

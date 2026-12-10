@@ -1,4 +1,11 @@
-export type Capabilities = { mode: 'local' | 'demo'; uploads: boolean; gemini: boolean; max_side: number; expires_seconds: number }
+export type Capabilities = { mode: 'local' | 'demo'; uploads: boolean; gemini: boolean; gemini_state?: string; admin_configured?: boolean; max_side: number; expires_seconds: number }
+export function geminiStatus(capabilities?: Capabilities) {
+  if (capabilities?.gemini) return 'Gemini available with explicit consent'
+  if (capabilities?.gemini_state === 'quota_exhausted') return 'Gemini quota or rate limit reached. Offline mode active.'
+  if (capabilities?.gemini_state === 'temporarily_unavailable') return 'Gemini temporarily unavailable. Offline mode active.'
+  if (capabilities?.gemini_state === 'disabled') return 'Gemini disabled by administrator. Offline mode active.'
+  return 'Offline mode active'
+}
 export type Model = { id: string; name: string; status: string; available: boolean; role: string; device: string }
 export type Sample = { id: string; title: string; image: string }
 export type Options = { predictor: string; policy: string; label: string; threshold: number; compress: boolean; allow_hia: boolean }

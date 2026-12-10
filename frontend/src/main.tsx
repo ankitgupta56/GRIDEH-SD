@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client'
 import { BrowserRouter, Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import { QueryClient, QueryClientProvider, useQuery } from '@tanstack/react-query'
 import { Activity, ArrowDownToLine, BarChart3, BookOpen, BrainCircuit, ChevronRight, Database, FlaskConical, Home, Image, Layers, LayoutDashboard, Menu, Moon, ScanLine, Settings, Sun, Type, X, FileText } from 'lucide-react'
-import { api, type Capabilities, type Model, type Research } from './api'
+import { api, geminiStatus, type Capabilities, type Model, type Research } from './api'
 import { Failure } from './feedback'
 import { StatCards } from './research-summary'
 
@@ -13,6 +13,7 @@ const Extraction = lazy(() => import('./studio').then(module => ({default:module
 const Regions = lazy(() => import('./studio').then(module => ({default:module.Regions})))
 const Dashboard = lazy(() => import('./dashboard'))
 const Gallery = lazy(() => import('./gallery'))
+const Admin = lazy(() => import('./admin'))
 import './style.css'
 
 const nav=[
@@ -39,7 +40,7 @@ function Models(){const m=useQuery({queryKey:['models'],queryFn:()=>api<Model[]>
   <section className="card workflow"><h2>Dual-Branch CNN · 3,385 parameters</h2><div className="steps">{Object.keys(notes).map(k=><button className={k===branch?'selected':''} onClick={()=>setBranch(k)} key={k}>{k}</button>)}</div><p>{notes[branch]}</p></section>
   <Failure error={m.error}/><section className="card"><div className="table-scroll"><table><thead><tr><th>Predictor</th><th>Role</th><th>Device</th><th>Availability</th></tr></thead><tbody>{m.data?.map(model=><tr key={model.id}><th>{model.name}</th><td>{model.role}</td><td>{model.device}</td><td>{model.status.replaceAll('_',' ')}</td></tr>)}</tbody></table></div></section><div className="chart-grid">{r.data?.charts.filter(c=>['predictor-mae','predictor-rmse','gpu-latency'].includes(c.id)).map(c=><ChartView key={c.id} chart={c}/>)}</div></>}
 function Methodology(){return <><header className="page-title"><span className="eyebrow">Protocol reference</span><h1>Research methodology</h1><p>Reference invariance, signed expansion and checked PNG recovery.</p></header><Workflow/><section className="card"><h2>Interpretation and limitations</h2><p>Recovery is conditional on acceptance. PNG metadata must be preserved and installed assets must match. Checksums detect inconsistency and do not authenticate senders.</p><p>LIA/MIA/HIA are computational categories. Dataset provenance and patient-level independence are unverified.</p><a href="https://github.com/ankitgupta56/GRIDEH-SD" target="_blank" rel="noreferrer">Read project documentation</a></section></>}
-function AppSettings(){const {data,error}=useQuery({queryKey:['capability'],queryFn:()=>api<Capabilities>('/capabilities')});return <><header className="page-title"><span className="eyebrow">Application settings</span><h1>Application information</h1></header><Failure error={error}/>{data&&<section className="card"><h2>{data.mode==='local'?'Local research mode':'Synthetic public-demo profile'}</h2><p>Native PNG maximum side: {data.max_side} pixels. Session artifact expiry: {data.expires_seconds} seconds.</p><p>{data.uploads?'Local uploads are enabled on this loopback instance.':'Arbitrary uploads and external extraction are disabled.'}</p><p>Gemini: {data.gemini?'configured; explicit consent required':'unavailable; offline templates available'}</p><a href="http://127.0.0.1:8000/docs">Local API documentation</a></section>}</>}
+function AppSettings(){const {data,error}=useQuery({queryKey:['capability'],queryFn:()=>api<Capabilities>('/capabilities')});return <><header className="page-title"><span className="eyebrow">Application settings</span><h1>Application information</h1></header><Failure error={error}/>{data&&<section className="card"><h2>{data.mode==='local'?'Local research mode':'Synthetic public-demo profile'}</h2><p>Native PNG maximum side: {data.max_side} pixels. Session artifact expiry: {data.expires_seconds} seconds.</p><p>{data.uploads?'Local uploads are enabled on this loopback instance.':'Arbitrary uploads and external extraction are disabled.'}</p><p>{geminiStatus(data)}</p>{data.mode==='local'&&<a href="http://127.0.0.1:8000/docs">Local API documentation</a>}{data.admin_configured&&<Link to="/admin">Gemini administration</Link>}</section>}</>}
 function App(){
   const location=useLocation()
   const [theme,setTheme]=useState(()=>localStorage.getItem('grideh-theme')==='light'?'light':'dark')
@@ -59,7 +60,7 @@ function App(){
   <main id="content"><Suspense fallback={<p role="status">Loading page?</p>}><Routes>
     <Route path="/" element={<HomePage/>}/>{['overview','dataset','training','evaluation','capacity'].map(key=><Route key={key} path={'/'+key} element={<Dashboard key={key} page={key}/>}/>)}
     <Route path="/text" element={<Studio key="text" kind="text"/>}/><Route path="/image" element={<Studio key="image" kind="image"/>}/><Route path="/report" element={<Studio key="report" kind="report"/>}/>
-    <Route path="/extract" element={<Extraction/>}/><Route path="/regions" element={<Regions/>}/><Route path="/models" element={<Models/>}/><Route path="/gallery" element={<Gallery/>}/><Route path="/methods" element={<Methodology/>}/><Route path="/settings" element={<AppSettings/>}/>
+    <Route path="/extract" element={<Extraction/>}/><Route path="/regions" element={<Regions/>}/><Route path="/models" element={<Models/>}/><Route path="/gallery" element={<Gallery/>}/><Route path="/methods" element={<Methodology/>}/><Route path="/settings" element={<AppSettings/>}/><Route path="/admin" element={<Admin/>}/>
     <Route path="*" element={<section className="card"><h1>Page unavailable</h1><Link to="/">Return home</Link></section>}/>
   </Routes></Suspense></main></div></div>
 }
