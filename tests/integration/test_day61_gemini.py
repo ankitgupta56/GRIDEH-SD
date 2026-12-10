@@ -14,7 +14,7 @@ ORIGIN = "https://demo.example.test"
 API = "/api/v1"
 PASSWORD = "fixture administrator password"
 INITIAL = "fixture-initial-credential-123"
-CANDIDATE = "fixture-replacement-credential-456"
+CANDIDATE = "AQ." + "fixture-replacement-credential-456"
 
 
 @pytest.fixture
@@ -63,6 +63,15 @@ def test_admin_replacement_validation_and_restart(production, caplog):
             assert not any(value in response for value in (PASSWORD, INITIAL, CANDIDATE))
     restarted = public_gemini.PublicGemini()
     assert restarted.key == INITIAL and restarted.enabled
+
+
+def test_auth_key_startup_and_header_injection_rejection(production, monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", CANDIDATE)
+    gateway = public_gemini.PublicGemini()
+    assert gateway.key == CANDIDATE
+    assert gateway.state() == "available"
+    monkeypatch.setenv("GEMINI_API_KEY", CANDIDATE + "\r\nInjected")
+    assert public_gemini.PublicGemini().state() == "offline"
 
 
 def test_admin_expiry_and_login_budget(production):

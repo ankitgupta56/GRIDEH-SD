@@ -21,7 +21,8 @@ LOGGER = logging.getLogger("grideh.public_gemini")
 ADMIN_COOKIE = "grideh_admin"
 ADMIN_TTL = 900
 MODEL = re.compile(r"gemini-[a-zA-Z0-9.-]{1,80}")
-KEY = re.compile(r"[a-zA-Z0-9_-]{20,128}")
+KEY = re.compile(r"(?=.{20,128}\Z)(?:AQ\.)?[a-zA-Z0-9_-]+")
+GOOGLE_KEY_PATTERN = re.compile(r"(?:AIza|AQ\.)[A-Za-z0-9_-]{30,}")
 
 
 def validate_key(key, model):
@@ -190,7 +191,7 @@ class PublicGemini:
                 credentials = self._reserve(owner)
                 try:
                     text = _gemini(scenario, min(length, 4), credentials=credentials)
-                    if credentials[0] in text:
+                    if credentials[0] in text or GOOGLE_KEY_PATTERN.search(text):
                         raise GeminiFailure("output", "invalid_response")
                 except GeminiFailure as error:
                     status = getattr(error, "status", None)

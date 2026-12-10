@@ -34,6 +34,7 @@ flowchart LR
    `GEMINI_API_KEY` directly, set `GRIDEH_GEMINI_MODEL=gemini-3.5-flash-lite`,
    and set `GRIDEH_PUBLIC_GEMINI=1` when authorized. Optionally set
    `GRIDEH_GEMINI_DAILY_BUDGET` from 1 to 100. The default is 15 attempts.
+   The service supports Google's current authorization-key format.
 4. Redeploy the reviewed commit to the existing Free service. The UI
    reports authorization and runtime availability in Settings. Sign in
    through **Gemini administration**. Use only fictional inputs.

@@ -1,0 +1,7 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "google-ai-authorization-key"
+description = "Google AI authorization API key"
+regex = '''\bAQ\.[A-Za-z0-9_-]{30,}\b'''

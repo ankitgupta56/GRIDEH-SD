@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SECRET = re.compile(
-    rb"AIza[A-Za-z0-9_-]{30,}|github_pat_[A-Za-z0-9_]{20,}|gh[pousr]_[A-Za-z0-9]{20,}"
+    rb"(?:AIza|AQ\.)[A-Za-z0-9_-]{30,}|github_pat_[A-Za-z0-9_]{20,}|gh[pousr]_[A-Za-z0-9]{20,}"
     rb"|-----BEGIN [A-Z ]*PRIVATE KEY-----"
 )
 AGGREGATES = ("comparison", "dataset", "day3", "evaluation", "overview", "registry", "training")

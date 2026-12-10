@@ -47,7 +47,7 @@ jobs:
         run: |
           pip-audit -r deployment/demo.requirements.txt
           npm --prefix frontend audit --audit-level=high
-          docker run --rm -v "$PWD:/repo:ro" -e GIT_CONFIG_COUNT=1 -e GIT_CONFIG_KEY_0=safe.directory -e GIT_CONFIG_VALUE_0=/repo ghcr.io/gitleaks/gitleaks:v8.28.0 git /repo --redact --no-banner
+          docker run --rm -v "$PWD:/repo:ro" -e GIT_CONFIG_COUNT=1 -e GIT_CONFIG_KEY_0=safe.directory -e GIT_CONFIG_VALUE_0=/repo ghcr.io/gitleaks/gitleaks:v8.28.0 git /repo --config /repo/.gitleaks.toml --redact --no-banner
       - name: Build and smoke test public container
         run: |
           python -m scripts.build_public_image

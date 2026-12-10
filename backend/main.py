@@ -5,7 +5,6 @@ import json
 import logging
 import math
 import os
-import re
 from contextlib import asynccontextmanager
 from dataclasses import asdict, replace
 from functools import partial
@@ -35,7 +34,7 @@ from grideh.rdh.codec import KEY, decode_header, prepare, recover_png
 from .assets import ROOT, SAMPLES, Registry, sample, sample_png, secret_sample
 from .gallery import Gallery
 from .imaging import analyze, change_metrics, details, file_png
-from .public_gemini import ADMIN_COOKIE, ADMIN_TTL, PublicGemini
+from .public_gemini import ADMIN_COOKIE, ADMIN_TTL, GOOGLE_KEY_PATTERN, PublicGemini
 from .schemas import (
     AdminLogin,
     Approval,
@@ -465,7 +464,7 @@ def create_app(mode=None, registry=None, store=None):
     async def edit_report(request: Request, fields: EditReport):
         current = store.get(request.state.session, fields.report_id, Report)
         findings = fields.findings.strip()
-        if not findings or re.search(r"AIza[A-Za-z0-9_-]{30,}", findings):
+        if not findings or GOOGLE_KEY_PATTERN.search(findings):
             raise Problem("REPORT_EDIT", "Review the report text.", "Use fictional text only.", 422)
         report = replace(current, findings=findings)
         if production:

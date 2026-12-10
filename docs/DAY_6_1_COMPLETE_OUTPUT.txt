@@ -54,11 +54,31 @@ Evidence:
 HOSTING AND REMAINING ACCEPTANCE
 
 Existing Day 6 service: https://grideh-sd-demo.onrender.com
-The verified Day 6 deployment predates Day 6.1. No new live Gemini generation
-or hosted credential activation was performed during local verification.
-Require user configuration in Render, the verified GitHub Actions result,
-Free service deployment, explicit authorization for a minimal live test,
-hosted admin/key-rotation verification, and hosted exact approved report recovery
-before marking Day 6.1 complete.
+Day 6.1 main commit: cbc4722412b8d37d45507113905932391fd29e4c
+GitHub Actions: SUCCESS
+https://github.com/ankitgupta56/GRIDEH-SD/actions/runs/48524260827
+Redacted Gitleaks history scan: no leaks found across 26 commits.
+The user confirmed deploying Day 6.1 to the existing Render Free service
+and signing into the administrator dashboard. A public HTTPS probe matched
+the Day 6.1 build entry asset, confirmed the administrator configuration,
+and received HTTP 401 for unauthenticated administrator status.
+Uploads and arbitrary extraction remained disabled. Public Gemini
+reported offline. The deployed validator rejected the separator in
+Google’s authorization-key format before making a provider request.
+The compatibility patch supports that format, rejects header injection,
+and scans the new key pattern in output and publication checks.
+The full compatibility regression passed 74 tests, including startup and
+mocked replacement using the current format. Hosted offline smoke passed
+all public security checks. Text, RGB and offline fictional report payloads
+recovered with zero bit errors and zero mismatches in each 102,400-pixel
+cover. Hosted evidence is in artifacts/results/day61/hosted-offline-smoke.json.
+
+A credential-shaped value appeared in the supplied IDE context. It was
+not used or included in the report. The administrator was asked to rotate
+it privately and update Render. Pending acceptance includes a Free redeploy
+of the compatibility build, public Gemini availability, live generation,
+review and exact approved report recovery. Hosted administrator key activation
+has not been verified with a real credential. No live generation was sent
+while the service reported offline.
 
 No paid service, new datasets, training, or Day 7 work was initiated.
