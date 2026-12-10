@@ -4,12 +4,14 @@ import asyncio
 import hashlib
 import hmac
 import io
+import json
+import re
 import secrets
 import threading
 import time
 from collections import OrderedDict, deque
 from concurrent.futures import ThreadPoolExecutor
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
 
 import numpy as np
 from PIL import Image, PngImagePlugin
@@ -85,23 +87,35 @@ class File:
 
 
 class Store:
-    def __init__(self, ttl=600, maximum=192, clock=time.monotonic):
+    def __init__(self, ttl=600, maximum=192, clock=time.monotonic, max_bytes=128 * 1024**2):
         self.ttl, self.maximum, self.clock = ttl, maximum, clock
+        self.max_bytes, self.bytes = max_bytes, 0
         self.items = OrderedDict()
         self.lock = threading.Lock()
+
+    def _remove(self, key):
+        self.bytes -= self.items.pop(key)[3]
 
     def _expire(self):
         now = self.clock()
         for key in [key for key, value in self.items.items() if value[0] <= now]:
-            del self.items[key]
+            self._remove(key)
 
     def put(self, owner, value):
+        size = (
+            len(value.data) if isinstance(value, File) else len(json.dumps(asdict(value)).encode())
+        )
+        if size > self.max_bytes:
+            raise Problem(
+                "ARTIFACT_LIMIT", "The artifact exceeds storage limits.", "Use less data.", 413
+            )
         with self.lock:
             self._expire()
-            while len(self.items) >= self.maximum:
-                self.items.popitem(last=False)
+            while len(self.items) >= self.maximum or self.bytes + size > self.max_bytes:
+                self._remove(next(iter(self.items)))
             token = secrets.token_urlsafe(24)
-            self.items[token] = (self.clock() + self.ttl, owner, value)
+            self.items[token] = (self.clock() + self.ttl, owner, value, size)
+            self.bytes += size
         return token
 
     def get(self, owner, token, type_):
@@ -147,8 +161,9 @@ class WorkPool:
 class Boundary:
     """Bound multipart bodies before parsing and issue signed browser sessions."""
 
-    def __init__(self, app, origins):
+    def __init__(self, app, origins, production=False):
         self.app, self.origins = app, set(origins)
+        self.production = production
         self.key = secrets.token_bytes(32)
         self.requests = OrderedDict()
         self.inflight = asyncio.Semaphore(8)
@@ -166,7 +181,8 @@ class Boundary:
         cookie = request.cookies.get(COOKIE, "").split(".")
         valid_cookie = (
             len(cookie) == 2
-            and len(cookie[0]) == 32
+            and re.fullmatch(r"[a-f0-9]{32}", cookie[0]) is not None
+            and re.fullmatch(r"[a-f0-9]{64}", cookie[1]) is not None
             and hmac.compare_digest(cookie[1], self.sign(cookie[0]))
         )
         token = cookie[0] if valid_cookie else secrets.token_hex(16)
@@ -187,12 +203,14 @@ class Boundary:
                     value = (
                         f"{COOKIE}={token}.{self.sign(token)}; HttpOnly; SameSite=Strict; Path=/api"
                     )
+                    if self.production:
+                        value += "; Secure"
                     headers.append((b"set-cookie", value.encode()))
             await send(message)
 
-        if request.method in ("POST", "PUT", "DELETE"):
+        if request.method in ("POST", "PUT", "PATCH", "DELETE"):
             origin = request.headers.get("origin")
-            if origin is not None and origin not in self.origins:
+            if (self.production or origin is not None) and origin not in self.origins:
                 await Problem(
                     "ORIGIN",
                     "This browser origin is not allowed.",
@@ -222,7 +240,8 @@ class Boundary:
                 try:
                     async with asyncio.timeout(15):
                         async for chunk in request.stream():
-                            if len(body) + len(chunk) > MAX_BODY:
+                            limit = 128 * 1024 if self.production else MAX_BODY
+                            if len(body) + len(chunk) > limit:
                                 raise Problem(
                                     "UPLOAD_LIMIT",
                                     "The request exceeds the upload limit.",

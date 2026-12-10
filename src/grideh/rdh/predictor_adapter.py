@@ -4,11 +4,8 @@ import hashlib
 from pathlib import Path
 
 import numpy as np
-import torch
 
-from grideh.data.day2 import EXPECTED
-from grideh.features.day2 import classical_predictions
-from grideh.models.predictor import Predictor, integer_prediction
+from grideh.features.classical import classical_predictions
 from grideh.preprocessing.checkerboard import model_input
 
 RUNS = {
@@ -23,6 +20,11 @@ class CanonicalPredictor:
         self.name, self.model, self.device = name, None, device
         fingerprint = f"grideh-full-v1:{name}"
         if name in RUNS:
+            import torch
+
+            from grideh.data.day2 import EXPECTED
+            from grideh.models.predictor import Predictor
+
             run, variant = RUNS[name]
             checkpoint = root / run / "best.pt"
             with checkpoint.open("rb") as stream:
@@ -59,6 +61,10 @@ class CanonicalPredictor:
                 _, estimates = classical_predictions(cover)
                 interior[mask] = estimates[self.name]
             return result
+        import torch
+
+        from grideh.models.predictor import integer_prediction
+
         data = torch.from_numpy(model_input(cover)[None]).to(self.device)
         with torch.inference_mode(), torch.autocast(self.device, enabled=False):
             return integer_prediction(self.model(data))[0].cpu().numpy()

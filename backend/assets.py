@@ -6,7 +6,6 @@ import threading
 from pathlib import Path
 
 import numpy as np
-import torch
 
 from grideh.payloads.service import Assets, Config, png_bytes
 from grideh.rdh.codec import Policy, policy_for
@@ -87,8 +86,11 @@ class Registry:
             return "available"
         if self.mode == "demo":
             return "disabled_in_demo"
-        if self.device == "cuda" and not torch.cuda.is_available():
-            return "device_unavailable"
+        if self.device == "cuda":
+            import torch
+
+            if not torch.cuda.is_available():
+                return "device_unavailable"
         if not self.checkpoint(name).is_file():
             return "checkpoint_missing"
         return "available"

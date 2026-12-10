@@ -59,11 +59,13 @@ def synthetic_panels():
 
 
 class Gallery:
-    def __init__(self, mode, root=ROOT):
+    def __init__(self, mode, root=ROOT, production=False):
         self.root = (root / "artifacts/figures").resolve()
         path = root / "backend/research_data/historical.json"
         entries = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else []
-        self.entries = {row["id"]: row for row in entries if mode in row["profiles"]}
+        self.entries = {
+            row["id"]: row for row in entries if not production and mode in row["profiles"]
+        }
         self.entries.update(
             {
                 f"synthetic-{key.lower()}": {

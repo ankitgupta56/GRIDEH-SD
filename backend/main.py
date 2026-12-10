@@ -7,6 +7,7 @@ import math
 import os
 from contextlib import asynccontextmanager
 from dataclasses import asdict
+from urllib.parse import urlsplit
 
 import numpy as np
 from fastapi import APIRouter, FastAPI, Request
@@ -114,14 +115,17 @@ def load_cover(values):
 
 
 def create_app(mode=None, registry=None, store=None):
+    production = os.getenv("GRIDEH_PRODUCTION") == "1"
     mode = mode or os.getenv("GRIDEH_APP_MODE", "local")
     if mode not in ("local", "demo"):
         raise ValueError("GRIDEH_APP_MODE must be local or demo")
     device = os.getenv("GRIDEH_DEVICE", "cuda")
     if device not in ("cpu", "cuda"):
         raise ValueError("GRIDEH_DEVICE must be cpu or cuda")
+    if production and (mode != "demo" or device != "cpu" or registry is not None):
+        raise ValueError("Production requires the built-in CPU synthetic demo")
     registry = registry or Registry(mode, device=device)
-    store = store or Store()
+    store = store or (Store(maximum=96, max_bytes=24 * 1024**2) if production else Store())
     pool = WorkPool()
     defaults = (
         "http://127.0.0.1:5173,http://localhost:5173,http://127.0.0.1:4173,http://localhost:4173"
@@ -133,14 +137,30 @@ def create_app(mode=None, registry=None, store=None):
     ]
     if "*" in origins:
         raise ValueError("Wildcard origins are not supported")
+    if production:
+        if len(origins) != 1:
+            raise ValueError("Production requires exactly one HTTPS origin")
+        origin = urlsplit(origins[0])
+        if (
+            origin.scheme != "https"
+            or not origin.hostname
+            or origin.username
+            or origins[0] != f"https://{origin.netloc}"
+        ):
+            raise ValueError("Production origin must be an exact HTTPS origin")
 
     @asynccontextmanager
     async def lifespan(_app):
         yield
         pool.pool.shutdown(wait=False, cancel_futures=True)
 
-    app = FastAPI(title="GRIDEH-SD research service", version="0.5.0", lifespan=lifespan)
-    app.add_middleware(Boundary, origins=origins)
+    app = FastAPI(
+        title="GRIDEH-SD research service",
+        version="0.5.0",
+        lifespan=lifespan,
+        openapi_url=None if production else "/openapi.json",
+    )
+    app.add_middleware(Boundary, origins=origins, production=production)
     app.add_middleware(
         CORSMiddleware,
         allow_origins=origins,
@@ -482,7 +502,7 @@ def create_app(mode=None, registry=None, store=None):
             headers={"Content-Disposition": f'inline; filename="{value.name}"'},
         )
 
-    gallery = Gallery(mode)
+    gallery = Gallery(mode, production=True) if production else Gallery(mode)
 
     @routes.get("/research/figures")
     def historical_figures():

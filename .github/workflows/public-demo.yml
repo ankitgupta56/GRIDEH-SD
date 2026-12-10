@@ -1,0 +1,61 @@
+name: Public demo verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install -r deployment/demo.requirements.txt httpx==0.29.0 pytest==9.2.0 ruff==0.17.6 pip-audit==2.10.0
+          python -m pip check
+      - name: Python lint and CPU tests
+        run: |
+          ruff check
+          ruff format --check
+          python -m pytest -q tests/integration/test_day5_api.py tests/integration/test_day5_completion.py tests/integration/test_day6_public.py
+      - name: Frontend lint, TypeScript, unit tests and build
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run lint
+          npm test
+          npm run build
+      - name: Dependency and secret audits
+        run: |
+          pip-audit -r deployment/demo.requirements.txt
+          npm --prefix frontend audit --audit-level=high
+          docker run --rm -v "$PWD:/repo:ro" -e GIT_CONFIG_COUNT=1 -e GIT_CONFIG_KEY_0=safe.directory -e GIT_CONFIG_VALUE_0=/repo ghcr.io/gitleaks/gitleaks:v8.28.0 git /repo --redact --no-banner
+      - name: Build and smoke test public container
+        run: |
+          python -m scripts.build_public_image
+          docker run --rm --entrypoint python grideh-sd-day6:local -c 'import importlib.util; from pathlib import Path; assert importlib.util.find_spec("torch") is None; assert not any(Path(p).exists() for p in ("/app/.env","/app/data","/app/artifacts","/app/backend/research_data/historical.json"))'
+          docker compose up -d
+          trap 'docker compose down' EXIT
+          for attempt in {1..30}; do
+            if curl -fsS http://127.0.0.1:8080/api/v1/health; then break; fi
+            sleep 2
+          done
+          python -m scripts.smoke_public_demo http://127.0.0.1:8080 --origin https://demo.example.test

@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: grideh-sd-demo
+    runtime: docker
+    plan: free
+    branch: main
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/v1/health
+    autoDeployTrigger: off
+    envVars:
+      - key: PORT
+        value: "8080"

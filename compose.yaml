@@ -1,0 +1,18 @@
+services:
+  demo:
+    image: grideh-sd-day6:local
+    environment:
+      GRIDEH_ORIGINS: ${GRIDEH_ORIGINS:-https://demo.example.test}
+    ports:
+      - "127.0.0.1:${GRIDEH_DEMO_PORT:-8080}:8080"
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp:size=32m
+    mem_limit: 512m
+    cpus: 1
+    pids_limit: 64
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
