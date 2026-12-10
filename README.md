@@ -2,6 +2,22 @@
 
 GRIDEH-SD is a research software project for investigating reversible data hiding (RDH) in medical images using multi-branch convolutional neural networks and class-aware spatial-domain embedding.
 
+## Live synthetic demo
+
+Try the [GRIDEH-SD demo](https://grideh-sd-demo.onrender.com) on Render Free.
+The same-origin Docker service runs a CPU-only synthetic profile behind
+Nginx. It supports Unicode text, procedural RGB secrets, offline fictional
+reports, computational region maps, and reviewed research dashboards.
+The hosted smoke test independently recovered all 102,400 cover pixels
+for each fixture and recorded zero report, text, and image bit errors.
+
+The public service disables arbitrary PNG uploads, CNN inference, Gemini,
+and private historical assets. Recovery requires preserving the PNG
+metadata. Computational regions have no validated role in tumour
+segmentation, and the dataset does not establish patient-level independence.
+See the [deployment report](docs/day_06_report.md) and
+[private local research setup](docs/local_setup.md).
+
 ## Project status
 
 Day 1 is complete. The Windows CUDA environment, read-only audit, logical cleaning, and

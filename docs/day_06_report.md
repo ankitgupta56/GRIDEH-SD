@@ -6,8 +6,10 @@ existing Windows research profile remains separate.
 
 The rebuilt image passed local smoke and independently recovered the
 original synthetic cover and text, RGB and offline report payloads with
-zero errors. The published configuration targets a Render Free Docker
-web service. Its HTTPS URL and live performance require a deployed service.
+zero errors. The same independent recovery checks passed on the Render
+Free deployment at [grideh-sd-demo.onrender.com](https://grideh-sd-demo.onrender.com).
+The secure demo supports the three classical predictors, procedural PNGs,
+offline fictional reports and reviewed research aggregates.
 
 - [Architecture](deployment_architecture.md)
 - [Render guide and hosting comparison](deployment_guide.md)

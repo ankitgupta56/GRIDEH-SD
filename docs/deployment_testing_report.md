@@ -40,3 +40,16 @@ $env:GRIDEH_BROWSER_SCREENSHOTS = '../artifacts/figures/day6/screenshots/researc
 The redirected regression run passed all eleven scenarios in 44.0 seconds,
 including synthetic input through the real local Dual-Branch CNN. It wrote
 its report and screenshots only to the configured Day 6 directories.
+
+The Render HTTPS API passed the same production smoke checks. The
+three procedural fixtures each recovered with the exact cover and payload
+counts in the table above. The HTTPS run tested cross-origin rejection,
+oversized request rejection, session isolation, and disabled Gemini, CNN
+and arbitrary-upload features. The result is saved as
+`artifacts/results/day6/deployment/public-smoke.json`.
+
+Both hosted Chromium scenarios passed in 49.8 seconds. The initial hosted
+run passed round-trip recovery but exceeded the gallery image deadline.
+The rerun gave the hosted figure time to decode and independently checked
+its native width. Its browser report and 27 screenshots are stored in the
+hosted evidence directories.

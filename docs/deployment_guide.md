@@ -1,5 +1,7 @@
 # Deploy the synthetic preview on Render
 
+Open the [live synthetic demo](https://grideh-sd-demo.onrender.com).
+
 1. In the [Render dashboard](https://dashboard.render.com/), choose **New**
    then **Blueprint** and select the authorized `ankitgupta56/GRIDEH-SD`
    repository on branch `main`.

@@ -85,3 +85,23 @@ The Day 5 research figures and measurements were untouched. The browser
 runner now accepts dedicated screenshot and report directories so reused
 regressions can write exclusively to Day 6 evidence.
 The redirected run passed all eleven existing Chromium scenarios.
+
+The [GitHub Actions run](https://github.com/ankitgupta56/GRIDEH-SD/actions/runs/48509729662)
+passed on `35f852d1219ec96e610b22f9f731973a12b94c3d`, including the CPU
+tests, audits, Docker build and image smoke. Local evidence totals
+include 27 production-profile screenshots and ten distinct gallery
+figures. The Render Free blueprint was ready in the user's dashboard.
+The remaining checkpoint is user confirmation of the deployment and
+the exact HTTPS URL, followed by hosted smoke, browser and performance
+verification.
+
+## Hosted acceptance
+
+The Render Free service went live at
+[grideh-sd-demo.onrender.com](https://grideh-sd-demo.onrender.com).
+Hosted HTTP redirected to HTTPS. The API passed independent exact
+text, image, and offline report recovery and production security checks.
+Both hosted Chromium scenarios passed in 49.8 seconds, producing 27
+hosted screens. The hosted smoke, browser report, performance samples,
+and figure manifest are recorded under `artifacts/results/day6/`.
+Day 6 is complete. Day 7 has not started.

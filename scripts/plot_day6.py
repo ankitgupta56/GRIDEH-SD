@@ -166,6 +166,44 @@ def main():
         local["warm_health_ms"],
         "Milliseconds",
     )
+    hosted_file = RESULTS / "deployment/public-smoke.json"
+    if hosted_file.is_file():
+        hosted = json.loads(hosted_file.read_text(encoding="utf-8"))
+        operations = [f"{kind}_{stage}" for kind in recovery for stage in stages]
+        figure, ax = plt.subplots(figsize=(10, 4.4))
+        offsets = list(range(len(operations)))
+        ax.bar(
+            [i - 0.18 for i in offsets],
+            [smoke["timings_ms"][key] for key in operations],
+            width=0.36,
+            label="Local container",
+            color="#168475",
+        )
+        ax.bar(
+            [i + 0.18 for i in offsets],
+            [hosted["timings_ms"][key] for key in operations],
+            width=0.36,
+            label="Render HTTPS",
+            color="#315469",
+        )
+        ax.set_xticks(
+            offsets, [key.replace("_", " ") for key in operations], rotation=30, ha="right"
+        )
+        ax.set(
+            ylabel="Milliseconds", title="One measured round trip for each payload and environment"
+        )
+        ax.legend()
+        save("local-hosted-operations", "Local and hosted operation times", figure, vector=True)
+        hosted_observations = performance / "hosted-observations.json"
+        if hosted_observations.is_file():
+            values = json.loads(hosted_observations.read_text(encoding="utf-8"))
+            bars(
+                "hosted-warm-health",
+                "Render warm health probes",
+                [f"Probe {i + 1}" for i in range(len(values["warm_health_ms"]))],
+                values["warm_health_ms"],
+                "Milliseconds",
+            )
     with (performance / "operations.csv").open("w", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(("endpoint", "local_ms"))
