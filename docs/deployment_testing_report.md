@@ -24,3 +24,7 @@ capacity rejection, all fifteen pages, both themes, responsive navigation,
 chart downloads and computational region figures. This exercised the
 actual Nginx CSP and Secure-cookie behavior. The test certificate was
 local only. Public HTTPS verification remains separate.
+
+The subsequent shutdown-focused image also passed exact-recovery smoke.
+Its stop returned exit code zero, and Uvicorn logged application shutdown
+completion. That run is stored as `artifacts/results/day6/final-local-smoke.json`.

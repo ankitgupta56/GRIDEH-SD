@@ -74,3 +74,7 @@ Browser navigation was paced to respect the existing shared request budget.
 The local smoke and observed resource samples generated the offline gallery.
 The public hosting checkpoint remains the Render dashboard deployment and
 verification of its actual HTTPS URL.
+
+The initial deployment and evidence commits were pushed. The local
+shutdown follow-up passed smoke and verified graceful termination.
+The container was stopped and its image and evidence were retained.

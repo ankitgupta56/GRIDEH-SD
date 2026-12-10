@@ -12,7 +12,11 @@ python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --workers 1 \
 backend=$!
 nginx -c /app/nginx.conf -g 'daemon off;' &
 edge=$!
-trap 'kill "$backend" "$edge" 2>/dev/null || true' EXIT
-trap 'exit 143' TERM
-trap 'exit 130' INT
+shutdown() {
+    kill -QUIT "$edge" 2>/dev/null || true
+    kill -TERM "$backend" 2>/dev/null || true
+    wait "$edge" "$backend" || true
+}
+trap shutdown EXIT
+trap 'exit 0' TERM INT
 wait -n "$backend" "$edge"

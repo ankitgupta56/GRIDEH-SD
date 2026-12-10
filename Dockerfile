@@ -23,4 +23,4 @@ COPY --from=frontend /build/dist /app/www
 USER 10001:10001
 EXPOSE 8080
 HEALTHCHECK --interval=30s --timeout=4s --start-period=20s CMD ["python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/api/v1/health', timeout=3).close()"]
-ENTRYPOINT ["/usr/bin/tini", "-g", "--", "/bin/bash", "/app/start.sh"]
+ENTRYPOINT ["/usr/bin/tini", "--", "/bin/bash", "/app/start.sh"]

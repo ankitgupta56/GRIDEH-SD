@@ -36,6 +36,7 @@ def smoke(url, origin):
         assert "strict-transport-security" in home.headers
         assert client.get("/.env").status_code == 404
         assert client.get("/artifacts/checkpoints/").status_code == 404
+        assert client.get("/api/v1/research/figure/%2e%2e%2f.env").status_code == 404
         caps = request("GET", "/api/v1/capabilities", "capabilities")
         assert caps.json()["mode"] == "demo"
         assert all(not caps.json()[key] for key in ("uploads", "gemini", "arbitrary_extraction"))
@@ -45,7 +46,16 @@ def smoke(url, origin):
             # The local proxy has no TLS terminator. Reuse the signed cookie explicitly.
             client.headers["Cookie"] = "grideh_session=" + caps.cookies["grideh_session"]
         assert client.post("/api/v1/reports/generate", json={}).status_code == 403
+        assert (
+            client.post(
+                "/api/v1/reports/generate", headers={"Origin": "https://outside.invalid"}, json={}
+            ).status_code
+            == 403
+        )
         client.headers["Origin"] = origin
+        assert (
+            client.post("/api/v1/reports/generate", content=b" " * (129 * 1024)).status_code == 413
+        )
         assert (
             client.post("/api/v1/reports/generate", json={"provider": "gemini"}).status_code == 403
         )
@@ -98,6 +108,8 @@ def smoke(url, origin):
                 data={"artifact": embedded["stego_id"]},
             ).json()
             assert recovered["checksum_consistent"]
+            with httpx.Client(base_url=url, timeout=10, trust_env=False) as unrelated:
+                assert unrelated.get(recovered["artifacts"]["recovered_cover"]).status_code == 404
             cover_out = pixels(recovered["artifacts"]["recovered_cover"])
             if kind == "image":
                 original = secret.tobytes()
