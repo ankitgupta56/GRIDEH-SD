@@ -2,8 +2,12 @@ import { defineConfig } from '@playwright/test'
 
 export default defineConfig({
   testDir: './e2e',
-  outputDir: '../artifacts/results/day5/completion/browser-output',
-  reporter: [['list'], ['json', { outputFile: '../artifacts/results/day5/completion/browser-report.json' }]],
+  outputDir: process.env.GRIDEH_BROWSER_RESULTS
+    ? process.env.GRIDEH_BROWSER_RESULTS + '/browser-output'
+    : '../artifacts/results/day5/completion/browser-output',
+  reporter: [['list'], ['json', { outputFile: process.env.GRIDEH_BROWSER_RESULTS
+    ? process.env.GRIDEH_BROWSER_RESULTS + '/browser-report.json'
+    : '../artifacts/results/day5/completion/browser-report.json' }]],
   workers: 1,
   timeout: 60000,
   use: {

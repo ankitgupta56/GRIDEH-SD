@@ -78,3 +78,10 @@ verification of its actual HTTPS URL.
 The initial deployment and evidence commits were pushed. The local
 shutdown follow-up passed smoke and verified graceful termination.
 The container was stopped and its image and evidence were retained.
+
+An interrupted run of the existing browser suite refreshed sixteen
+Day 5 gallery verification screenshots under their existing names.
+The Day 5 research figures and measurements were untouched. The browser
+runner now accepts dedicated screenshot and report directories so reused
+regressions can write exclusively to Day 6 evidence.
+The redirected run passed all eleven existing Chromium scenarios.

@@ -2,12 +2,12 @@ import { expect, test, type Page } from '@playwright/test'
 import { mkdir } from 'node:fs/promises'
 import { resolve } from 'node:path'
 
-const shots=resolve('../artifacts/results/day5/completion/regression-screenshots')
+const shots=resolve(process.env.GRIDEH_BROWSER_SCREENSHOTS ?? '../artifacts/results/day5/completion/regression-screenshots')
 async function shot(page:Page,name:string) {
   await mkdir(shots,{recursive:true})
   await expect(page.getByText('Service pending',{exact:true})).toHaveCount(0)
   await page.screenshot({path:resolve(shots,name+'.png'),animations:'disabled'})
-  if (['report-reviewed','report-extracted','text-exact'].includes(name)) {
+  if (!process.env.GRIDEH_BROWSER_SCREENSHOTS && ['report-reviewed','report-extracted','text-exact'].includes(name)) {
     const finalShots=resolve('../artifacts/figures/day5/completion')
     await mkdir(finalShots,{recursive:true})
     await page.screenshot({path:resolve(finalShots,name+'.png'),animations:'disabled'})

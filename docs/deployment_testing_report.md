@@ -28,3 +28,15 @@ local only. Public HTTPS verification remains separate.
 The subsequent shutdown-focused image also passed exact-recovery smoke.
 Its stop returned exit code zero, and Uvicorn logged application shutdown
 completion. That run is stored as `artifacts/results/day6/final-local-smoke.json`.
+
+To run the earlier browser workflows while keeping Day 6 evidence
+separate, set these variables from `frontend` before `npm.cmd run e2e`.
+
+```powershell
+$env:GRIDEH_BROWSER_RESULTS = '../artifacts/results/day6/testing/research-browser'
+$env:GRIDEH_BROWSER_SCREENSHOTS = '../artifacts/figures/day6/screenshots/research-regression'
+```
+
+The redirected regression run passed all eleven scenarios in 44.0 seconds,
+including synthetic input through the real local Dual-Branch CNN. It wrote
+its report and screenshots only to the configured Day 6 directories.

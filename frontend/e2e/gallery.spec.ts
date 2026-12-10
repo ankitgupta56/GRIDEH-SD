@@ -2,7 +2,7 @@ import { expect, test, type Page } from '@playwright/test'
 import { mkdir, readFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 
-const output = resolve('../artifacts/figures/day5/completion')
+const output = resolve(process.env.GRIDEH_BROWSER_SCREENSHOTS ?? '../artifacts/figures/day5/completion')
 async function shot(page: Page, name: string) {
   await mkdir(output, {recursive: true})
   await page.screenshot({path: resolve(output, name + '.png'), animations: 'disabled'})
