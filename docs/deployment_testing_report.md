@@ -1,0 +1,26 @@
+# Day 6 deployment verification
+
+The resumed image passed the same-origin HTTP smoke check through Nginx.
+The workstation suite passed 65 Python and three frontend unit tests.
+Ruff, dependency compatibility, ESLint, TypeScript, the production build,
+and the npm dependency audit passed. Python emitted the known upstream
+TestClient deprecation warning.
+
+| Procedural fixture | Recovered cover pixel errors | Payload bit errors |
+|---|---:|---:|
+| Unicode text | 0 / 102,400 | 0 / 392 |
+| RGB image | 0 / 102,400 | 0 / 13,824 |
+| Offline fictional report | 0 / 102,400 | 0 / 4,912 |
+
+The independent comparisons checked every byte or pixel after extraction.
+All recovered covers had MSE zero, SSIM one and infinite PSNR. The checks
+used the frozen research software and existing procedural assets. No
+independent MRI image was opened. Results are in
+`artifacts/results/day6/rebuilt-local-smoke.json`.
+
+Both production Chromium scenarios passed in 25.4 seconds through a
+loopback TLS proxy. They covered the three embedding and recovery paths,
+capacity rejection, all fifteen pages, both themes, responsive navigation,
+chart downloads and computational region figures. This exercised the
+actual Nginx CSP and Secure-cookie behavior. The test certificate was
+local only. Public HTTPS verification remains separate.
