@@ -13,6 +13,7 @@
 !deployment/start.sh
 !backend/
 !backend/*.py
+!backend/public_mri.png
 !backend/research_data/
 !backend/research_data/*.json
 backend/research_data/historical.json

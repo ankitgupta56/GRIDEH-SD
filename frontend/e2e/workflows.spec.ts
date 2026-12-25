@@ -13,7 +13,7 @@ async function shot(page:Page,name:string) {
     await page.screenshot({path:resolve(finalShots,name+'.png'),animations:'disabled'})
   }
 }
-async function sample(page:Page){await page.getByLabel('Synthetic sample').selectOption('smooth')}
+async function sample(page:Page){await page.getByLabel('Cover sample').selectOption('smooth')}
 
 test('Unicode embed, download, reopen and recover from native PNG', async ({page})=>{
   await page.goto('/text');await sample(page)
@@ -72,7 +72,7 @@ test('oversized payload and corrupt stego are rejected', async ({page})=>{
 })
 test('computed region map and real local CNN', async ({page})=>{
   await page.goto('/regions')
-  await page.getByLabel('Synthetic sample').selectOption('blocks')
+  await page.getByLabel('Cover sample').selectOption('blocks')
   await page.getByRole('button',{name:'Analyze regions'}).click()
   await expect(page.getByAltText('Computed region map')).toBeVisible()
   await page.getByLabel('Block grid').check()
@@ -89,7 +89,7 @@ test('computed region map and real local CNN', async ({page})=>{
 })
 test('demo blocks private uploads and supports synthetic extraction', async ({page})=>{
   await page.goto('http://127.0.0.1:4173/text');await sample(page)
-  await expect(page.getByText('Synthetic demo',{exact:true})).toBeVisible()
+  await expect(page.getByText('Public demo',{exact:true})).toBeVisible()
   await expect(page.getByLabel('Upload grayscale cover PNG')).toHaveCount(0)
   await page.getByRole('button',{name:'Embed and verify'}).click()
   await expect(page.getByText('Exact round trip verified')).toBeVisible()

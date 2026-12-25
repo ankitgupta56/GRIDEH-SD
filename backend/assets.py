@@ -12,7 +12,7 @@ from grideh.rdh.codec import Policy, policy_for
 from grideh.rdh.predictor_adapter import RUNS, CanonicalPredictor
 from grideh.rdh.regions import RegionModel
 
-from .security import Problem
+from .security import Problem, decode_png
 
 ROOT = Path(__file__).resolve().parents[1]
 NAMES = {
@@ -24,6 +24,7 @@ NAMES = {
     "context": "Context CNN",
 }
 SAMPLES = {
+    "dataset-mri": "Dataset brain MRI",
     "smooth": "Smooth reference field",
     "rings": "Ring phantom",
     "blocks": "Textured blocks",
@@ -33,7 +34,11 @@ DEMO_REGIONS = RegionModel(8, [0, 0, 0], [1, 1, 1], [[2, 2, 0.8], [10, 9, 0.8], 
 
 def sample(name):
     if name not in SAMPLES:
-        raise Problem("SAMPLE", "Unknown synthetic cover.", "Choose a listed sample.", 404)
+        raise Problem("SAMPLE", "Unknown cover sample.", "Choose a listed sample.", 404)
+    if name == "dataset-mri":
+        approved = Path(__file__).with_name("public_mri.png")
+        image, _, _ = decode_png(approved.read_bytes(), ("L",))
+        return image
     y, x = np.indices((320, 320))
     if name == "smooth":
         image = 54 + x // 8 + y // 10 + ((x // 48 + y // 54) % 2 == 0) * 4

@@ -1,7 +1,10 @@
 import json
+from io import BytesIO
 
 import numpy as np
+import pytest
 from fastapi.testclient import TestClient
+from PIL import Image
 
 from backend.assets import Registry
 from backend.main import create_app
@@ -9,6 +12,27 @@ from backend.security import File, Problem, Store
 from grideh.payloads.service import png_bytes
 
 BASE = "/api/v1"
+
+
+@pytest.mark.parametrize("kind", ["text", "image"])
+def test_dataset_mri_cover_round_trip(kind):
+    with TestClient(create_app("demo")) as client:
+        samples = {entry["id"]: entry for entry in client.get(BASE + "/demo/samples").json()}
+        source = client.get(samples["dataset-mri"]["image"])
+        assert source.headers["content-type"] == "image/png"
+        with Image.open(BytesIO(source.content)) as cover:
+            assert cover.mode == "L"
+            assert cover.size == (512, 512)
+            original = np.array(cover)
+
+        data = {"sample": "dataset-mri", "text": "MRI cover", "secret_sample": "color"}
+        assert client.post(f"{BASE}/capacity/{kind}", data=data).json()["success"]
+        embedded = client.post(f"{BASE}/embed/{kind}", data=data).json()
+        assert embedded["exact"]
+        result = client.post(BASE + "/extract", data={"artifact": embedded["stego_id"]}).json()
+        cover_png = client.get(result["artifacts"]["recovered_cover"]).content
+        with Image.open(BytesIO(cover_png)) as cover:
+            np.testing.assert_array_equal(np.array(cover), original)
 
 
 def test_demo_text_and_session_isolation():
@@ -74,7 +98,9 @@ def test_report_requires_session_approval_and_keeps_content():
     app = create_app("demo")
     other = TestClient(app)
     with TestClient(app) as client:
-        item = client.post(BASE + "/reports/generate", json={"scenario": "banded"}).json()
+        item = client.post(
+            BASE + "/reports/generate", json={"scenario": "banded", "sample": "dataset-mri"}
+        ).json()
         assert item["report"]["method"] == "offline_template"
         assert not client.post(BASE + "/embed/report", data={}).is_success
         assert (
@@ -97,7 +123,7 @@ def test_report_requires_session_approval_and_keeps_content():
         output = client.post(
             BASE + "/embed/report",
             data={
-                "sample": "smooth",
+                "sample": "dataset-mri",
                 "approval_id": approval,
             },
         ).json()

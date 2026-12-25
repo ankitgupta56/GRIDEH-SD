@@ -24,7 +24,7 @@ function useInputs() {
   const models=useQuery({queryKey:['models'],queryFn:()=>api<Model[]>('/models')})
   const samples=useQuery({queryKey:['samples'],queryFn:()=>api<Sample[]>('/demo/samples')})
   const [cover,setCover]=useState<File>()
-  const [sample,setSample]=useState('rings')
+  const [sample,setSample]=useState('dataset-mri')
   const [options,setOptions]=useState<Options>(defaults)
   const local=useFileUrl(cover)
   const data={cover,sample,options:JSON.stringify(options)}
@@ -35,7 +35,7 @@ function useInputs() {
 function Cover({state}:{state:ReturnType<typeof useInputs>}) {
   return <section className="card"><div className="card-heading"><h2>Cover image</h2><ScanLine size={18}/></div>
     {state.capability.data?.uploads&&<FileInput label="Upload grayscale cover PNG" file={state.cover} onChange={state.setCover}/>}
-    <label>Synthetic sample<select value={state.sample} onChange={e=>{state.setCover(undefined);state.setSample(e.target.value)}}>
+    <label>Cover sample<select value={state.sample} onChange={e=>{state.setCover(undefined);state.setSample(e.target.value)}}>
       {state.samples.data?.map(s=><option value={s.id} key={s.id}>{s.title}</option>)}
     </select></label>
     <Failure error={state.coverInfo.error}/>
@@ -166,7 +166,7 @@ export function Extraction() {
   const work=useMutation({mutationFn:()=>post<Result>('/extract',{stego,artifact,cover,secret,text:compareText?expected:undefined})})
   const a=work.data?.artifacts
   return <><header className="page-title"><span className="eyebrow">Recovery studio</span><h1>Extraction & recovery</h1><p>Use an untouched GRDH PNG and the installed compatible assets.</p></header>
-  <section className="card stack">{capability.data?.uploads?<><FileInput label="Upload stego PNG" file={stego} onChange={setStego}/><details><summary>Compare with originals</summary><FileInput label="Upload original cover" file={cover} onChange={setCover}/><FileInput label="Upload original secret" file={secret} onChange={setSecret}/><label><input type="checkbox" checked={compareText} onChange={e=>setCompareText(e.target.checked)}/> Compare text</label>{compareText&&<textarea aria-label="Original text" value={expected} onChange={e=>setExpected(e.target.value)}/>}</details></>:<p>Synthetic demo extraction is available for PNGs created in this session.</p>}
+  <section className="card stack">{capability.data?.uploads?<><FileInput label="Upload stego PNG" file={stego} onChange={setStego}/><details><summary>Compare with originals</summary><FileInput label="Upload original cover" file={cover} onChange={setCover}/><FileInput label="Upload original secret" file={secret} onChange={setSecret}/><label><input type="checkbox" checked={compareText} onChange={e=>setCompareText(e.target.checked)}/> Compare text</label>{compareText&&<textarea aria-label="Original text" value={expected} onChange={e=>setExpected(e.target.value)}/>}</details></>:<p>Public demo extraction is available for PNGs created in this session.</p>}
   <button className="primary" disabled={work.isPending||(!stego&&!artifact)} onClick={()=>work.mutate()}>Extract and recover</button>
   <Failure error={work.error}/>{work.isPending&&<p role="status">Verifying metadata and recovery…</p>}</section>
   {work.data&&<section className="card stack"><h2>Recovery verified</h2><p>Embedded checksums are consistent. This does not authenticate the sender.</p>

@@ -7,7 +7,7 @@ const output = resolve('../artifacts/figures/day6/screenshots', environment)
 
 async function shot(page:Page, name:string) {
   await mkdir(output,{recursive:true})
-  await expect(page.getByText('Synthetic demo',{exact:true})).toBeVisible()
+  await expect(page.getByText('Public demo',{exact:true})).toBeVisible()
   await page.screenshot({path:resolve(output,name+'.png'),animations:'disabled'})
 }
 
@@ -17,7 +17,10 @@ const settleBudget = (page:Page) => page.waitForTimeout(1300)
 test('production embedding and recovery workflows',async ({page})=>{
   for(const kind of ['text','image','report']){
     await page.goto('/'+kind)
-    await page.getByLabel('Synthetic sample').selectOption('smooth')
+    await expect(page.getByLabel('Cover sample')).toHaveValue('dataset-mri')
+    await expect(page.getByAltText('Selected cover')).toHaveAttribute(
+      'src', '/api/v1/demo/samples/dataset-mri',
+    )
     await expect(page.getByLabel('Upload grayscale cover PNG')).toHaveCount(0)
     if(kind==='text') await page.getByLabel('Message').fill('नमस्ते 🧪 Exact UTF-8')
     if(kind==='image') await page.getByLabel('Synthetic secret').selectOption('color')
@@ -49,7 +52,7 @@ test('production embedding and recovery workflows',async ({page})=>{
     await settleBudget(page)
   }
   await page.goto('/text')
-  await page.getByLabel('Synthetic sample').selectOption('smooth')
+  await page.getByLabel('Cover sample').selectOption('smooth')
   await page.getByLabel('Lossless compression').uncheck()
   await page.getByLabel('Message').fill('x'.repeat(20000))
   await page.getByRole('button',{name:'Embed and verify'}).click()
@@ -72,7 +75,7 @@ test('production navigation, figures, chart exports and responsive themes',async
     expect((await download).suggestedFilename()).toMatch(new RegExp('\\.'+ext.toLowerCase()+'$'))
   }
   await page.goto('/regions')
-  await page.getByLabel('Synthetic sample').selectOption('blocks')
+  await page.getByLabel('Cover sample').selectOption('blocks')
   await page.getByRole('button',{name:'Analyze regions'}).click()
   await expect(page.getByAltText('Computed region map')).toBeVisible()
   await shot(page,'computed-regions')

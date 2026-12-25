@@ -35,6 +35,7 @@ patient_identifiers.*
 *.mha
 *.mhd
 *.png
+!/backend/public_mri.png
 *.jpg
 *.jpeg
 *.tif

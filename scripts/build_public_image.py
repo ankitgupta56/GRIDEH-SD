@@ -1,4 +1,4 @@
-"""Send an explicit, asset-free build context to Docker over standard input."""
+"""Send allowlisted public build inputs to Docker over standard input."""
 
 import argparse
 import re
@@ -18,6 +18,7 @@ def files():
     sources = (
         "Dockerfile",
         ".dockerignore",
+        "backend/public_mri.png",
         "deployment/demo.requirements.txt",
         "deployment/nginx.conf",
         "deployment/start.sh",

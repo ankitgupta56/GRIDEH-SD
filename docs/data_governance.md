@@ -7,6 +7,11 @@ and original provenance remain independently unverified. Preserve any applicable
 restrictions if more specific documentation becomes available. The project prohibits
 redistribution.
 
+The owner approved one sampled grayscale PNG for the public demo on 26 December
+2026. This exception covers only `backend/public_mri.png`. The selected slice
+passed a Windows OCR text check and visual review, and has no PNG metadata
+reported by the image decoder. The rest of the dataset remains local.
+
 The raw directory is read-only input. Keep all images, image-level hashes, inventories,
 exclusions, similarity pairs, screening flags and split manifests local. Public documentation
 may use aggregate statistics.
