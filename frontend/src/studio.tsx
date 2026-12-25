@@ -3,7 +3,7 @@ import { lazy, Suspense, useEffect, useState, type ChangeEvent } from 'react'
 import { useMutation, useQuery } from '@tanstack/react-query'
 import { Check, Download, ScanLine, UploadCloud } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { api, defaultCoverSample, defaults, download, geminiStatus, json, n, post, utf8Size, type Capabilities, type Model, type Options, type Result, type Sample } from './api'
+import { api, defaults, download, geminiStatus, json, n, post, utf8Size, type Capabilities, type Model, type Options, type Result, type Sample } from './api'
 import { ChartView, Histogram } from './charts'
 const Surface = lazy(()=>import('./surface'))
 
@@ -24,7 +24,7 @@ function useInputs() {
   const models=useQuery({queryKey:['models'],queryFn:()=>api<Model[]>('/models')})
   const samples=useQuery({queryKey:['samples'],queryFn:()=>api<Sample[]>('/demo/samples')})
   const [cover,setCover]=useState<File>()
-  const [sample,setSample]=useState(defaultCoverSample)
+  const [sample,setSample]=useState('rings')
   const [options,setOptions]=useState<Options>(defaults)
   const local=useFileUrl(cover)
   const data={cover,sample,options:JSON.stringify(options)}

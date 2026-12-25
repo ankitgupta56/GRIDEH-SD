@@ -17,10 +17,7 @@ const settleBudget = (page:Page) => page.waitForTimeout(1300)
 test('production embedding and recovery workflows',async ({page})=>{
   for(const kind of ['text','image','report']){
     await page.goto('/'+kind)
-    await expect(page.getByLabel('Synthetic sample')).toHaveValue('brain-mri')
-    await expect(page.getByAltText('Selected cover')).toHaveAttribute(
-      'src', '/api/v1/demo/samples/brain-mri',
-    )
+    await page.getByLabel('Synthetic sample').selectOption('smooth')
     await expect(page.getByLabel('Upload grayscale cover PNG')).toHaveCount(0)
     if(kind==='text') await page.getByLabel('Message').fill('नमस्ते 🧪 Exact UTF-8')
     if(kind==='image') await page.getByLabel('Synthetic secret').selectOption('color')

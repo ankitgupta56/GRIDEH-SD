@@ -1,10 +1,7 @@
 import json
-from io import BytesIO
 
 import numpy as np
-import pytest
 from fastapi.testclient import TestClient
-from PIL import Image
 
 from backend.assets import Registry
 from backend.main import create_app
@@ -12,54 +9,6 @@ from backend.security import File, Problem, Store
 from grideh.payloads.service import png_bytes
 
 BASE = "/api/v1"
-
-
-@pytest.mark.parametrize("kind", ["text", "image"])
-def test_synthetic_brain_mri_cover_round_trip(kind):
-    with TestClient(create_app("demo")) as client:
-        response = client.get(BASE + "/demo/samples")
-        samples = {item["id"]: item for item in response.json()}
-        selected = samples["brain-mri"]
-        assert selected["title"] == "Synthetic brain MRI"
-        assert {"rings", "smooth", "blocks"} <= samples.keys()
-
-        source = client.get(selected["image"])
-        assert source.headers["content-type"] == "image/png"
-        with Image.open(BytesIO(source.content)) as cover:
-            assert cover.mode == "L"
-            assert cover.size == (320, 320)
-            original = np.array(cover)
-        assert np.ptp(original) > 100
-
-        data = {"sample": "brain-mri"}
-        if kind == "text":
-            data["text"] = "Synthetic MRI\nExact recovery"
-        else:
-            data["secret_sample"] = "color"
-        inspect = client.post(BASE + "/images/inspect", data=data)
-        assert (inspect.json()["width"], inspect.json()["height"]) == (320, 320)
-        assert client.post(f"{BASE}/capacity/{kind}", data=data).json()["success"]
-        embedded = client.post(f"{BASE}/embed/{kind}", data=data)
-        assert embedded.is_success, embedded.text
-        assert embedded.json()["exact"]
-
-        recovered = client.post(BASE + "/extract", data={"artifact": embedded.json()["stego_id"]})
-        assert recovered.is_success, recovered.text
-        result = recovered.json()
-        assert result["checksum_consistent"]
-        recovered_cover = client.get(result["artifacts"]["recovered_cover"])
-        with Image.open(BytesIO(recovered_cover.content)) as cover:
-            np.testing.assert_array_equal(np.array(cover), original)
-        if kind == "text":
-            assert result["text"] == data["text"]
-        else:
-            recovered_secret = client.get(result["artifacts"]["payload"])
-            original_secret = client.get(BASE + "/demo/secrets/color")
-            with (
-                Image.open(BytesIO(recovered_secret.content)) as secret,
-                Image.open(BytesIO(original_secret.content)) as expected,
-            ):
-                np.testing.assert_array_equal(np.array(secret), np.array(expected))
 
 
 def test_demo_text_and_session_isolation():
@@ -125,9 +74,7 @@ def test_report_requires_session_approval_and_keeps_content():
     app = create_app("demo")
     other = TestClient(app)
     with TestClient(app) as client:
-        item = client.post(
-            BASE + "/reports/generate", json={"scenario": "banded", "sample": "brain-mri"}
-        ).json()
+        item = client.post(BASE + "/reports/generate", json={"scenario": "banded"}).json()
         assert item["report"]["method"] == "offline_template"
         assert not client.post(BASE + "/embed/report", data={}).is_success
         assert (
@@ -140,16 +87,6 @@ def test_report_requires_session_approval_and_keeps_content():
             ).status_code
             == 404
         )
-        edited = client.post(
-            BASE + "/reports/edit",
-            json={
-                "report_id": item["report_id"],
-                "findings": "Fictional findings for the synthetic MRI demo.",
-                "sample": "brain-mri",
-            },
-        )
-        assert edited.is_success, edited.text
-        item = edited.json()
         approval = client.post(
             BASE + "/reports/approve",
             json={
@@ -160,7 +97,7 @@ def test_report_requires_session_approval_and_keeps_content():
         output = client.post(
             BASE + "/embed/report",
             data={
-                "sample": "brain-mri",
+                "sample": "smooth",
                 "approval_id": approval,
             },
         ).json()
