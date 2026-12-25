@@ -24,6 +24,7 @@ export type Result = {
   [key:string]: unknown;
 }
 export const defaults: Options = {predictor:'median', policy:'uniform', label:'unknown', threshold:1, compress:true, allow_hia:false}
+export const defaultCoverSample = 'brain-mri'
 export async function api<T>(path:string, init?:RequestInit): Promise<T> {
   const response = await fetch('/api/v1'+path, {credentials:'same-origin',signal:AbortSignal.timeout(40000),...init})
   const data = await response.json().catch(()=>null)

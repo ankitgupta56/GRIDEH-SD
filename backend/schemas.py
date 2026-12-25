@@ -4,6 +4,8 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
+DemoSample = Literal["brain-mri", "smooth", "rings", "blocks"]
+
 
 class Options(BaseModel):
     model_config = ConfigDict(extra="forbid")
@@ -32,7 +34,7 @@ class Generate(BaseModel):
     length: int = Field(default=3, ge=1, le=24, strict=True)
     provider: Literal["offline", "gemini"] = "offline"
     consent: bool = False
-    sample: Literal["smooth", "rings", "blocks"] | None = None
+    sample: DemoSample | None = None
     options: Options | None = None
 
 
@@ -46,7 +48,7 @@ class EditReport(BaseModel):
     model_config = ConfigDict(extra="forbid")
     report_id: str = Field(min_length=20, max_length=40)
     findings: str = Field(min_length=1, max_length=1000)
-    sample: Literal["smooth", "rings", "blocks"] | None = None
+    sample: DemoSample | None = None
     options: Options | None = None
 
 
